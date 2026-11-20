@@ -7,7 +7,7 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 from anyflow_ref2va_bench import Ref2VABench, export_far_prompts, generation_samples
-from anyflow_ref2va_bench.io import read_json, write_json
+from anyflow_ref2va_bench.io import file_hash, read_json, write_json
 from anyflow_ref2va_bench.protocol import METRICS, RANGES, api_scores, auto_scores, validate_checklist, validate_judgment
 from anyflow_ref2va_bench.records import validate_records
 
@@ -87,7 +87,7 @@ class PipelineTests(unittest.TestCase):
                                          {'type': 'image', 'label': '<Picture 1>', 'path': str(self.reference)}],
                                      video_path=key + '.mp4', seed=0, height=768, width=1344, num_frames=124, fps=24))
         self.bench = Ref2VABench(runtime={'weights_dir': str(self.root), 'teacher_dir': str(self.teacher), 'ffprobe': 'unused'})
-        self.options = dict(model='fixture', records=self.records, generation_config={'actual_nfe': 4}, mode='pipeline_validation')
+        self.options = dict(model='fixture', records=self.records, mode='pipeline_validation')
         self.output = self.root / 'evaluation'
 
     def prepare(self):
@@ -101,7 +101,7 @@ class PipelineTests(unittest.TestCase):
             key = record['id']
             write_json(self.output / 'checklists' / (key + '.json'), {'result': CHECKLIST})
             for metric, value in {'dover_tech': .15, 'aesthetic': 5, 'physics': 3, 'tdino': 1, 'api': JUDGMENT}.items():
-                write_json(self.output / 'scores' / metric / (key + '.json'), dict(id=key, signature=manifest['signature'], result=value))
+                write_json(self.output / 'scores' / metric / (key + '.json'), dict(id=key, signature=manifest['signature'], result=value, **({'teacher_sha256': file_hash(self.teacher / (key + '.mp4'))} if metric == 'tdino' else {})))
 
     def test_full_813_controller_collection_and_repeat_are_consistent(self):
         self.prepare()
@@ -174,12 +174,81 @@ class PipelineTests(unittest.TestCase):
                 self.assertAlmostEqual(a, b, places=10)
         self.assertLess(actual['item_coverage']['ir']['scored'], actual['item_coverage']['ir']['expected'])
 
-    def test_input_teacher_and_reference_changes_cannot_reuse_cache(self):
+    def test_organized_dataset_is_shared_by_generation_and_scoring(self):
+        index = {}
+        for record in self.records:
+            folder = self.root / 'cases' / record['id']
+            folder.mkdir(parents=True)
+            info = {key: record[key] for key in ('id', 'case_id', 'family', 'subtask', 'instruction')}
+            info['reference_mapping'] = None
+            references = [dict(record['references'][0], path='../../reference.jpg')]
+            write_json(folder / 'metadata.json', dict(references=references, ground_truth=None, benchmark=info))
+            index[record['id']] = dict(caption=record['caption'], asset='cases/' + record['id'])
+        write_json(self.root / 'meta.json', index)
+        runtime = dict(self.bench.runtime, metadata_path='unused.json', asset_root='unused')
+        bench = Ref2VABench(runtime=runtime, metadata_path=self.root / 'meta.json', asset_root=self.root)
+        self.assertEqual(runtime['metadata_path'], 'unused.json')
+        self.assertEqual(runtime['asset_root'], 'unused')
+        actual = bench.generation_samples()
+        expected = [dict(record, reference_mapping=None) for record in self.records]
+        self.assertEqual(actual, expected)
+        path = self.root / 'cases' / self.records[0]['id'] / 'metadata.json'
+        metadata = read_json(path)
+        metadata['benchmark']['id'] = 'wrong'
+        write_json(path, metadata)
+        with self.assertRaisesRegex(ValueError, 'ID differ'):
+            bench.generation_samples()
+
+    def test_input_and_reference_changes_cannot_reuse_cache(self):
         self.prepare()
         self.assertEqual(self.prepare(), read_json(self.output / 'evaluation_manifest.json')['signature'])
         self.reference.write_bytes(b'different reference')
         with self.assertRaisesRegex(ValueError, 'changed'):
             self.prepare()
+
+    def test_existing_videos_score_without_generation_metadata_or_teacher_for_auto(self):
+        for path in self.teacher.iterdir():
+            path.unlink()
+        self.teacher.rmdir()
+        with patch('anyflow_ref2va_bench.api.probe', return_value=dict(height=768, width=1344, num_frames=124, fps=24, has_audio=True)), \
+                patch.object(self.bench, 'generation_samples', return_value=self.records), \
+                patch.object(self.bench, '_task') as task:
+            report = self.bench.evaluate(self.samples, self.output, metrics=('dover_tech', 'aesthetic', 'physics'), **self.options)
+        self.assertEqual(task.call_count, 3)
+        self.assertEqual(report['expected'], 813)
+        self.assertNotIn('generation_config', read_json(self.output / 'evaluation_manifest.json'))
+        with patch('anyflow_ref2va_bench.api.probe', return_value=dict(height=768, width=1344, num_frames=124, fps=24, has_audio=True)), \
+                patch.object(self.bench, 'generation_samples', return_value=self.records):
+            with self.assertRaisesRegex(FileNotFoundError, 'T-DINO teacher'):
+                self.bench.prepare(self.samples, self.output, metrics=('tdino',), **self.options)
+
+    def test_teacher_changes_invalidate_tdino_without_invalidating_other_scores(self):
+        from anyflow_ref2va_bench.worker import main
+        signature = self.prepare()
+        self.populate_scores()
+        path = self.teacher / (self.records[0]['id'] + '.mp4')
+        path.unlink()
+        path.write_bytes(b'changed teacher')
+        self.assertEqual(signature, self.prepare())
+        with self.assertRaisesRegex(ValueError, 'T-DINO teacher changed'):
+            self.bench.collect(self.output)
+        with patch('sys.argv', ['worker', '--run', str(self.output), '--metric', 'tdino']), \
+                patch('anyflow_ref2va_bench.worker.gpu_scorer') as scorer:
+            with self.assertRaisesRegex(ValueError, 'Stale metric'):
+                main()
+        scorer.assert_not_called()
+
+    def test_default_cache_and_metric_specific_dependency_checks(self):
+        from anyflow_ref2va_bench.config import doctor
+        bench = Ref2VABench(cache_dir=self.root / 'cache')
+        self.assertEqual(bench.runtime['weights_dir'], str(self.root / 'cache/omnivbench_ref2va'))
+        checks = doctor(bench.runtime, metrics=('dover_tech',))['checks']
+        self.assertNotIn('api_key_present', checks)
+        self.assertNotIn('teacher_dir', checks)
+        checks = doctor(bench.runtime, metrics=('api',))['checks']
+        self.assertIn('api_key_present', checks)
+        self.assertNotIn('teacher_dir', checks)
+        self.assertNotIn('weights_dir', checks)
 
     def test_missing_scores_and_wrong_video_geometry_fail(self):
         self.prepare()

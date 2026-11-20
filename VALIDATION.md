@@ -36,3 +36,13 @@ manifest and signature alongside the current aggregation protocol/source hashes.
 All reports for this fixture explicitly have `evaluation_mode=pipeline_validation`
 and `benchmark_complete=false`. Raw responses, usage, frozen checklists, per-case
 scores, runtime and model/environment receipts remain local under ignored `runs/`.
+
+## Interface simplification
+
+The original real-run artifacts above are historical evidence. The current FAR
+adapter follows VABench: it passes video/output directories and a model label.
+Native generation no longer writes generation receipts or generation-config
+files and no longer hooks model forwards to count NFE. The library loads records
+internally, uses cache defaults without a mandatory runtime JSON and fingerprints
+T-DINO teachers separately from API/Auto scores. Regression tests now cover
+direct video scoring, metric-specific dependencies and teacher cache invalidation.

@@ -4,7 +4,7 @@ import json
 import os
 from pathlib import Path
 
-from .io import read_json, write_json
+from .io import file_hash, read_json, write_json
 from .records import read_jsonl
 
 
@@ -131,21 +131,28 @@ def main():
         from .judge import run_api
         run_api(run, cfg, records, manifest)
         return
-    pending = []
+    pending, teacher_hashes = [], {}
     for record in records:
         destination = run / 'scores' / args.metric / (record['id'] + '.json')
+        extra = {}
+        if args.metric == 'tdino':
+            teacher = Path(cfg['teacher_dir']) / (record['id'] + '.mp4')
+            canonical = str(teacher.resolve(strict=True))
+            if canonical not in teacher_hashes:
+                teacher_hashes[canonical] = file_hash(teacher)
+            extra['teacher_sha256'] = teacher_hashes[canonical]
         if destination.exists():
             old = read_json(destination)
-            if old['signature'] != manifest['signature']:
+            if old['signature'] != manifest['signature'] or any(old.get(k) != v for k, v in extra.items()):
                 raise ValueError(f'Stale metric: {destination}')
         else:
-            pending.append((record, destination))
+            pending.append((record, destination, extra))
     if not pending:
         return
     score = gpu_scorer(args.metric, cfg)
-    for record, destination in pending:
+    for record, destination, extra in pending:
         result = score(manifest['files'][record['id']]['path'], record)
-        write_json(destination, dict(id=record['id'], signature=manifest['signature'], result=result))
+        write_json(destination, dict(id=record['id'], signature=manifest['signature'], result=result, **extra))
         print(f'{args.metric} complete {record["id"]}: {result}', flush=True)
 
 

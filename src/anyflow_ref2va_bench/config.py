@@ -7,15 +7,21 @@ from .io import read_json, write_json
 from .vendor.prompts import JUDGE_MODEL
 
 
-def load_runtime(runtime=None):
+def load_runtime(runtime=None, cache_dir='experiments/pretrained_models'):
     if isinstance(runtime, dict):
         cfg = dict(runtime)
     else:
-        path = Path(runtime) if runtime else Path(os.environ.get('REF2VA_BENCH_CACHE', '~/.cache/anyflow2-ref2va-bench')).expanduser() / 'runtime.json'
-        cfg = read_json(path)
+        cfg = read_json(Path(runtime).expanduser()) if runtime else {}
     forbidden = {'api_key', 'token', 'nvidia_api_key', 'hf_token'}
     if forbidden & {key.lower() for key in cfg}:
         raise ValueError('Credentials belong in the environment, not runtime JSON')
+    weights = Path(cache_dir).expanduser().resolve() / 'omnivbench_ref2va'
+    cfg.setdefault('weights_dir', str(weights))
+    cfg.setdefault('dover_dir', str(Path(cfg['weights_dir']) / 'DOVER'))
+    cfg.setdefault('teacher_dir', str(Path(cfg['weights_dir']) / 'teacher'))
+    if not (cfg.get('omnivbench_root') and cfg.get('h3_captions')):
+        cfg.setdefault('metadata_path', str(Path('assets/benchmark/ref2va_bench/ref2va_bench_full_info.json').resolve()))
+        cfg.setdefault('asset_root', str(Path('datasets/omnivbench_ref2va_bench').resolve()))
     cfg.setdefault('worker_python', sys.executable)
     cfg.setdefault('python', {})
     cfg.setdefault('ffmpeg', shutil.which('ffmpeg'))
@@ -32,20 +38,31 @@ def setup(cache_dir):
     root.mkdir(parents=True, exist_ok=True)
     path = root / 'runtime.json'
     if not path.exists():
-        write_json(path, dict(worker_python=sys.executable, weights_dir=str(root / 'weights'),
-                              dover_dir=str(root / 'sources/DOVER'), teacher_dir=str(root / 'teacher'),
-                              omnivbench_root=str(root / 'OmniVBench'), h3_captions=str(root / 'h3/test.json')))
+        write_json(path, load_runtime(cache_dir=root))
     return path
 
 
-def doctor(cfg):
-    checks = {key: bool(cfg.get(key) and Path(cfg[key]).exists())
-              for key in ('worker_python', 'ffmpeg', 'ffprobe', 'weights_dir', 'dover_dir', 'teacher_dir', 'omnivbench_root', 'h3_captions')}
-    checks['api_key_present'] = bool(os.environ.get(cfg['api_key_env']))
-    if cfg.get('dover_dir'):
+def doctor(cfg, metrics='all'):
+    from .protocol import METRICS
+    metrics = METRICS if metrics == 'all' else tuple(metrics.split(',')) if isinstance(metrics, str) else tuple(metrics)
+    if not metrics or set(metrics) - set(METRICS):
+        raise ValueError('Unknown or empty metric selection')
+    keys = ['worker_python', 'ffmpeg', 'ffprobe']
+    keys += ['metadata_path', 'asset_root'] if cfg.get('metadata_path') else ['omnivbench_root', 'h3_captions']
+    if 'tdino' in metrics:
+        keys.append('teacher_dir')
+    if set(metrics) - {'api'}:
+        keys.append('weights_dir')
+    checks = {key: bool(cfg.get(key) and Path(cfg[key]).exists()) for key in keys}
+    if 'api' in metrics:
+        checks['api_key_present'] = bool(os.environ.get(cfg['api_key_env']))
+    if 'dover_tech' in metrics:
         checks['dover_weights'] = (Path(cfg['dover_dir']) / 'pretrained_weights/DOVER_plus_plus.pth').is_file()
-    if cfg.get('weights_dir'):
-        resources = read_json(Path(__file__).with_name('resources.json'))
-        for model, revision in resources['models'].items():
+    resources = read_json(Path(__file__).with_name('resources.json'))
+    models = {'tdino': 'facebook/dinov2-base', 'aesthetic': 'google/siglip-so400m-patch14-384',
+              'physics': 'CodeGoat24/UnifiedReward-2.0-qwen3vl-8b'}
+    for metric, model in models.items():
+        if metric in metrics:
+            revision = resources['models'][model]
             checks[model] = (Path(cfg['weights_dir']) / 'hf/hub' / ('models--' + model.replace('/', '--')) / 'snapshots' / revision / 'config.json').is_file()
     return {'checks': checks, 'ready': all(checks.values())}

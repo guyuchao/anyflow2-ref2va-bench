@@ -12,7 +12,7 @@ from pathlib import Path
 from .config import load_runtime
 from .io import digest, file_hash, read_json, write_json
 from .protocol import METRICS, PROTOCOL, api_scores, auto_scores, number
-from .records import generation_samples, read_jsonl, validate_records, write_jsonl
+from .records import generation_samples, records_from_dataset, read_jsonl, validate_records, write_jsonl
 
 
 def probe(path, ffprobe):
@@ -26,16 +26,25 @@ def probe(path, ffprobe):
 
 
 class Ref2VABench:
-    def __init__(self, *, runtime=None, devices=('cuda:0',)):
-        self.runtime = load_runtime(runtime)
+    def __init__(self, *, runtime=None, devices=('cuda:0',), metadata_path=None, asset_root=None, cache_dir='experiments/pretrained_models'):
+        self.runtime = load_runtime(runtime, cache_dir=cache_dir)
+        if metadata_path is not None:
+            self.runtime['metadata_path'] = str(Path(metadata_path).expanduser().resolve())
+        if asset_root is not None:
+            self.runtime['asset_root'] = str(Path(asset_root).expanduser().resolve())
         self.devices = tuple(devices.split(',')) if isinstance(devices, str) else tuple(devices)
         if not self.devices or len(set(self.devices)) != len(self.devices):
             raise ValueError('Provide distinct scoring devices')
 
     def generation_samples(self):
+        if self.runtime.get('metadata_path'):
+            return records_from_dataset(self.runtime['metadata_path'], self.runtime['asset_root'])
         return generation_samples(self.runtime['omnivbench_root'], self.runtime['h3_captions'])
 
-    def prepare(self, samples_dir, output_dir, records, *, model, generation_config, mode='full'):
+    def prepare(self, samples_dir, output_dir, records, *, model='model', metrics=METRICS, mode='full'):
+        metrics = METRICS if metrics == 'all' else tuple(metrics.split(',')) if isinstance(metrics, str) else tuple(metrics)
+        if not metrics or set(metrics) - set(METRICS):
+            raise ValueError('Unknown or empty metric selection')
         if mode not in ('full', 'pipeline_validation', 'diagnostic'):
             raise ValueError('Unknown evaluation mode')
         validate_records(records, full=mode != 'diagnostic')
@@ -62,11 +71,11 @@ class Ref2VABench:
                     checksums[canonical_ref] = file_hash(canonical_ref)
             files[r['id']] = dict(path=str(path), sha256=checksums[canonical], probe=info,
                                   reference_sha256=[checksums[str(Path(ref['path']).resolve())] for ref in r['references']])
-            teacher = Path(self.runtime['teacher_dir']) / (r['id'] + '.mp4')
-            teacher_key = str(teacher.resolve(strict=True))
-            if teacher_key not in checksums:
-                checksums[teacher_key] = file_hash(teacher)
-            files[r['id']]['teacher_sha256'] = checksums[teacher_key]
+            if 'tdino' in metrics:
+                teacher = Path(self.runtime['teacher_dir']) / (r['id'] + '.mp4')
+                if not teacher.is_file():
+                    raise FileNotFoundError(f'Missing T-DINO teacher video: {teacher}')
+
         code = {str(p.relative_to(Path(__file__).parent)): file_hash(p)
                 for p in sorted(Path(__file__).parent.rglob('*')) if p.suffix in ('.py', '.json')}
         script = "import importlib.metadata as m,json; print(json.dumps({d.metadata['Name']: d.version for d in m.distributions()},sort_keys=True))"
@@ -74,7 +83,7 @@ class Ref2VABench:
         for python in sorted({self.runtime['worker_python'], *self.runtime['python'].values()}):
             result = subprocess.run([python, '-c', script], check=True, text=True, capture_output=True)
             environments[python] = json.loads(result.stdout)
-        identity = dict(records=records, files=files, generation_config=generation_config, runtime=self.runtime,
+        identity = dict(records=records, files=files, runtime=self.runtime,
                         protocol=PROTOCOL, evaluator_sources=code, worker_environments=environments, evaluation_mode=mode, model=model)
         signature = digest(identity)
         state = output / 'evaluation_manifest.json'
@@ -110,7 +119,7 @@ class Ref2VABench:
             raise RuntimeError(f'{metric} shard {shard} failed ({result.returncode}); see {log}')
 
     def evaluate(self, samples_dir, output_dir, *, model='model', records=None, records_path=None,
-                 generation_config, metrics=METRICS, mode='full'):
+                 metrics=METRICS, mode='full'):
         if records is None:
             records = read_jsonl(records_path) if records_path else self.generation_samples()
         metrics = METRICS if metrics == 'all' else tuple(metrics.split(',')) if isinstance(metrics, str) else tuple(metrics)
@@ -118,8 +127,8 @@ class Ref2VABench:
             raise ValueError('Unknown or empty metric selection')
         if int(os.environ.get('WORLD_SIZE', '1')) > 1:
             return self.evaluate_distributed(samples_dir, output_dir, model=model, records=records,
-                                             generation_config=generation_config, metrics=metrics, mode=mode)
-        self.prepare(samples_dir, output_dir, records, model=model, generation_config=generation_config, mode=mode)
+                                             metrics=metrics, mode=mode)
+        self.prepare(samples_dir, output_dir, records, model=model, metrics=metrics, mode=mode)
         output = Path(output_dir).resolve()
 
         def run_shard(item):
@@ -135,7 +144,7 @@ class Ref2VABench:
         return self.collect(output) if set(metrics) == set(METRICS) else self.status(output)
 
     def evaluate_distributed(self, samples_dir, output_dir, *, model='model', records=None,
-                             records_path=None, generation_config, metrics=METRICS, mode='full'):
+                             records_path=None, metrics=METRICS, mode='full'):
         import torch.distributed as dist
         metrics = METRICS if metrics == 'all' else tuple(metrics.split(',')) if isinstance(metrics, str) else tuple(metrics)
         if not metrics or set(metrics) - set(METRICS):
@@ -159,7 +168,7 @@ class Ref2VABench:
                 raise RuntimeError('; '.join(e for e in errors if e))
             return result
 
-        phase(lambda: self.prepare(samples_dir, output, records, model=model, generation_config=generation_config, mode=mode) if rank == 0 else None)
+        phase(lambda: self.prepare(samples_dir, output, records, model=model, metrics=metrics, mode=mode) if rank == 0 else None)
 
         def score():
             for metric in metrics:
@@ -187,7 +196,7 @@ class Ref2VABench:
         output = Path(output_dir)
         manifest = read_json(output / 'evaluation_manifest.json')
         records = manifest['records']
-        rows = []
+        rows, teacher_hashes = [], {}
         for r in records:
             raw = {}
             for metric in METRICS:
@@ -197,6 +206,14 @@ class Ref2VABench:
                 part = read_json(path)
                 if part['signature'] != manifest['signature'] or part['id'] != r['id']:
                     raise ValueError(f'Stale or mismatched score: {path}')
+                if metric == 'tdino':
+                    teacher = Path(manifest['runtime']['teacher_dir']) / (r['id'] + '.mp4')
+                    canonical = str(teacher.resolve(strict=True))
+                    if canonical not in teacher_hashes:
+                        teacher_hashes[canonical] = file_hash(teacher)
+                    expected = part.get('teacher_sha256', manifest['files'][r['id']].get('teacher_sha256'))
+                    if expected != teacher_hashes[canonical]:
+                        raise ValueError(f'T-DINO teacher changed or score has no teacher fingerprint: {r["id"]}')
                 raw[metric] = part['result']
             checklist = read_json(output / 'checklists' / (r['id'] + '.json'))
             scores = dict(api_scores(raw['api'], checklist['result']), **auto_scores({m: raw[m] for m in ('dover_tech', 'aesthetic', 'physics')}))
@@ -229,7 +246,7 @@ class Ref2VABench:
             groups[row['family']].append(row)
             subtasks[row['subtask']].append(row)
         families = {key: aggregate(group) for key, group in sorted(groups.items())}
-        summary = dict(model=manifest['model'], nfes=manifest['generation_config'].get('actual_nfe'),
+        summary = dict(model=manifest['model'], nfes=manifest.get('generation_config', {}).get('actual_nfe'),
                        **{k: v for k, v in aggregate(list(families.values())).items() if k != 'n'})
         report = dict(protocol=PROTOCOL, raw_score_protocol=manifest['protocol'], summary=summary, per_family=families,
                       aggregation_source_sha256=file_hash(Path(__file__)),

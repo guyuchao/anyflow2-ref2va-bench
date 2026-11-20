@@ -7,7 +7,7 @@ from unittest.mock import patch
 import torch.distributed as dist
 
 from anyflow_ref2va_bench import Ref2VABench
-from anyflow_ref2va_bench.io import read_json, write_json
+from anyflow_ref2va_bench.io import file_hash, read_json, write_json
 
 
 def main():
@@ -38,9 +38,9 @@ def main():
             if metric == 'api':
                 write_json(output / 'checklists' / (key + '.json'), {'result': checklist})
             result = {'dover_tech': .15, 'aesthetic': 5, 'physics': 3, 'tdino': 1, 'api': judgment}[metric]
-            write_json(output / 'scores' / metric / (key + '.json'), dict(id=key, signature=manifest['signature'], result=result))
+            write_json(output / 'scores' / metric / (key + '.json'), dict(id=key, signature=manifest['signature'], result=result, **({'teacher_sha256': file_hash(root / 'teacher' / (key + '.mp4'))} if metric == 'tdino' else {})))
 
-    options = dict(records=records, model='distributed-fixture', generation_config={'actual_nfe': 4}, mode='diagnostic')
+    options = dict(records=records, model='distributed-fixture', mode='diagnostic')
     with patch('anyflow_ref2va_bench.api.probe', return_value=dict(height=768, width=1344, num_frames=124, fps=24, has_audio=True)), \
             patch.object(bench, '_task', side_effect=task):
         report = bench.evaluate_distributed(root / 'samples', root / 'evaluation', **options)

@@ -79,3 +79,23 @@ def export_far_prompts(records, output):
         index[r['id']] = {'caption': r['caption'], 'asset': str(asset)}
     write_json(output, index)
     return output
+
+
+def records_from_dataset(prompt_path, asset_root):
+    """Read the existing caption/asset + per-case metadata dataset format."""
+    index = json.loads(Path(prompt_path).read_text())
+    root = Path(asset_root).expanduser().resolve()
+    records = []
+    for key, sample in sorted(index.items()):
+        folder = root / sample['asset']
+        metadata = json.loads((folder / 'metadata.json').read_text())
+        info = metadata['benchmark']
+        if info['id'] != key:
+            raise ValueError(f'Dataset index and metadata ID differ: {key}')
+        references = [dict(ref, path=str((folder / ref['path']).resolve(strict=True)))
+                      for ref in metadata['references']]
+        records.append(dict(info, caption=sample['caption'], references=references,
+                            seed=0, height=768, width=1344, num_frames=124, fps=24,
+                            video_path=key + '.mp4'))
+    validate_records(records)
+    return records
