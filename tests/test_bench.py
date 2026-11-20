@@ -28,6 +28,9 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual(values['aesthetic_100'], 0)
         self.assertEqual(values['physics_100'], 100)
         self.assertEqual(values['vq_auto'], (values['dover_tech_sigmoid_100'] + 100) / 3)
+        outside = auto_scores({'dover_tech': .15, 'aesthetic': 11, 'physics': .6012})
+        self.assertEqual(outside['aesthetic_100'], 100)
+        self.assertEqual(outside['physics_100'], 0)
 
     def test_group_weighting_clipping_missing_scores_and_returned_vq(self):
         checklist = {'rf_items': [dict(id=k, group=g, question='q') for k, g in

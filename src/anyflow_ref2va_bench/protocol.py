@@ -78,7 +78,7 @@ def api_scores(judgment, checklist):
 def auto_scores(raw):
     tech = number(raw['dover_tech'])
     sigmoid = 1 / (1 + math.exp(-max(-700, min(700, (tech - .1107) / .07355))))
-    values = {'dover_tech_sigmoid': sigmoid, 'aesthetic': number(raw['aesthetic'], 1, 10), 'physics': number(raw['physics'], 1, 5)}
+    values = {'dover_tech_sigmoid': sigmoid, 'aesthetic': number(raw['aesthetic']), 'physics': number(raw['physics'])}
     converted = {key: 100 * min(1, max(0, (v - RANGES[key][0]) / (RANGES[key][1] - RANGES[key][0]))) for key, v in values.items()}
     return dict(vq_auto=sum(converted.values()) / 3, **{key + '_100': v for key, v in converted.items()})
 

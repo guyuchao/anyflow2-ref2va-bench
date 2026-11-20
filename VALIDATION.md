@@ -17,6 +17,9 @@ Consequently T-DINO self-comparison is uninformative as a quality score.
 - FAR integration: 23 H3 sampling/pipeline/training regression tests, including
   native reference-conditioned sampling with a tiny transformer, measured four
   forwards, receipt reuse and modified-output rejection.
+- Final real-run collection passed twice with identical reports; RF/IR item
+  coverage is complete. Scores outside the GPU predictors' nominal ranges follow
+  the released min-max/clipping behavior. Final verification job: 592040.
 - Wheel builds without scorer dependencies or private runtime/media/credentials.
 
 The real scoring jobs were 592016 (GPU) and 592022 (API). GPU execution used
