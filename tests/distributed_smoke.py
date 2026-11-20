@@ -1,0 +1,67 @@
+"""CPU orchestration fixture, not real API/GPU scoring. Run with torchrun --nproc-per-node=2."""
+import os
+import tempfile
+from pathlib import Path
+from unittest.mock import patch
+
+import torch.distributed as dist
+
+from anyflow_ref2va_bench import Ref2VABench
+from anyflow_ref2va_bench.io import read_json, write_json
+
+
+def main():
+    dist.init_process_group('gloo')
+    rank = dist.get_rank()
+    paths = [tempfile.mkdtemp(prefix='ref2va-distributed-') if rank == 0 else None]
+    dist.broadcast_object_list(paths, src=0)
+    root = Path(paths[0])
+    if rank == 0:
+        (root / 'samples').mkdir()
+        (root / 'teacher').mkdir()
+        (root / 'ref.jpg').write_bytes(b'reference')
+        for i in range(2):
+            (root / 'samples' / f'ovb_fixture__{i}.mp4').write_bytes(b'video')
+            (root / 'teacher' / f'ovb_fixture__{i}.mp4').write_bytes(b'teacher')
+    dist.barrier()
+    records = [dict(id=f'ovb_fixture__{i}', case_id=f'fixture/{i}', caption='H3 caption', instruction='Original',
+                    family='Content', subtask='Character', references=[{'type': 'image', 'label': '<Picture 1>', 'path': str(root / 'ref.jpg')}],
+                    video_path=f'ovb_fixture__{i}.mp4', seed=0, height=768, width=1344, num_frames=124, fps=24) for i in range(2)]
+    bench = Ref2VABench(runtime={'weights_dir': str(root), 'teacher_dir': str(root / 'teacher'), 'ffprobe': 'mock'})
+    checklist = {'rf_items': [{'id': 'rf1', 'group': 'identity', 'question': 'Reference?'}], 'ir_items': [{'id': 'ir1', 'group': 'action', 'question': 'Instruction?'}]}
+    judgment = {'rf': {'rf1': {'s': 4}}, 'ir': {'ir1': {'s': 3}}, 'vq': {k: 4 for k in ('sharpness', 'artifacts', 'temporal', 'physics', 'vq_g')}}
+
+    def task(output, metric, shard, nshards, device):
+        manifest = read_json(output / 'evaluation_manifest.json')
+        for record in records[shard::nshards]:
+            key = record['id']
+            if metric == 'api':
+                write_json(output / 'checklists' / (key + '.json'), {'result': checklist})
+            result = {'dover_tech': .15, 'aesthetic': 5, 'physics': 3, 'tdino': 1, 'api': judgment}[metric]
+            write_json(output / 'scores' / metric / (key + '.json'), dict(id=key, signature=manifest['signature'], result=result))
+
+    options = dict(records=records, model='distributed-fixture', generation_config={'actual_nfe': 4}, mode='diagnostic')
+    with patch('anyflow_ref2va_bench.api.probe', return_value=dict(height=768, width=1344, num_frames=124, fps=24, has_audio=True)), \
+            patch.object(bench, '_task', side_effect=task):
+        report = bench.evaluate_distributed(root / 'samples', root / 'evaluation', **options)
+    assert report['n'] == 2 and report['pipeline_complete'] and not report['benchmark_complete']
+
+    def failure(*args):
+        if rank == 1:
+            raise ValueError('intentional rank failure')
+
+    with patch('anyflow_ref2va_bench.api.probe', return_value=dict(height=768, width=1344, num_frames=124, fps=24, has_audio=True)), \
+            patch.object(bench, '_task', side_effect=failure):
+        try:
+            bench.evaluate_distributed(root / 'samples', root / 'failure', **options)
+        except RuntimeError as exc:
+            assert 'intentional rank failure' in str(exc)
+        else:
+            raise AssertionError('Rank failure was not propagated')
+    if rank == 0:
+        print('Distributed collection and cross-rank failure propagation passed.', flush=True)
+    dist.destroy_process_group()
+
+
+if __name__ == '__main__':
+    main()

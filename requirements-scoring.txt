@@ -1,0 +1,17 @@
+# torch/torchvision are installed by setup_env.sh from the cu128 index (matches driver 580 nodes)
+openai>=1.50
+pyyaml
+numpy
+pillow
+opencv-python-headless
+transformers>=5.20
+accelerate
+huggingface_hub
+safetensors
+sentencepiece
+decord
+timm
+einops
+scipy
+tqdm
+aesthetic-predictor-v2-5

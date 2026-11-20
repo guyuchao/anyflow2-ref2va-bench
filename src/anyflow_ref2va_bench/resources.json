@@ -1,0 +1,8 @@
+{
+  "upstream": "songyiren725/Anyflow2-ref2va@24b0501b1e95ae18e14f69e5bb2bb094029a42c8",
+  "models": {
+    "facebook/dinov2-base": "f9e44c814b77203eaa57a6bdbbd535f21ede1415",
+    "google/siglip-so400m-patch14-384": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+    "CodeGoat24/UnifiedReward-2.0-qwen3vl-8b": "4175e6b78d62f639282797d05ccea35d3be823cf"
+  }
+}
