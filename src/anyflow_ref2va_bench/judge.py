@@ -1,15 +1,14 @@
-"""Execute yiren's frozen prompts; freeze a checklist independently of model outputs."""
+"""Judge candidates against the bundled official OmniVBench questions."""
 import os
 import json
-import shutil
 import time
 from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
 
-from .io import digest, read_json, write_json
+from .checklists import SOURCE, official_checklist
+from .io import read_json, write_json
 from .protocol import validate_judgment, validate_checklist
 from .vendor.common import b64, extract_json, frame_parts, instruction_text, ref_parts
-from .vendor.prompts import CHECKLIST_PROMPT, JUDGE_PROMPT, PROMPT_VERSION
+from .vendor.prompts import JUDGE_PROMPT
 
 
 def case_from_record(record):
@@ -42,10 +41,10 @@ def request(client, model, parts, validate, raw_path):
 
 def run_api(run, cfg, records, manifest):
     from openai import OpenAI
+    if manifest['protocol'].get('checklist') != SOURCE:
+        raise ValueError('Official checklist protocol required; use a new evaluation directory')
     if not os.environ.get(cfg['api_key_env']):
         raise ValueError(f'Set {cfg["api_key_env"]} in the environment')
-    cache = Path(cfg.get('checklist_cache', Path(cfg['weights_dir']).parent / 'checklists'))
-    cache.mkdir(parents=True, exist_ok=True)
     presentation = dict(cache=str(run / 'media_cache'), omnivbench_root='')
     client = OpenAI(base_url=cfg['base_url'], api_key=os.environ[cfg['api_key_env']], timeout=600, max_retries=0)
 
@@ -57,30 +56,12 @@ def run_api(run, cfg, records, manifest):
             if old['signature'] == manifest['signature']:
                 return
             raise ValueError(f'Stale API score: {key}')
-        frozen_key = digest(dict(id=key, instruction=record['instruction'], reference_mapping=record.get('reference_mapping'),
-                                 references=[{k: v for k, v in ref.items() if k != 'path'} for ref in record['references']],
-                                 hashes=manifest['files'][key]['reference_sha256'],
-                                 model=cfg['judge_model'], prompt_version=PROMPT_VERSION, presentation_version='yiren-a5bf993', base_url=cfg['base_url']))
-        frozen = cache / (frozen_key + '.json')
+        checklist = official_checklist(record['case_id'])
+        validate_checklist(checklist['result'])
         raw = run / 'api_raw' / key
         raw.mkdir(parents=True, exist_ok=True)
         refs = ref_parts(presentation, case_from_record(record))
-        if not frozen.exists():
-            # Exclusive claim prevents concurrent evaluations from creating different checklists for the same case.
-            import fcntl
-            with (cache / (frozen_key + '.lock')).open('w') as lock:
-                fcntl.flock(lock, fcntl.LOCK_EX)
-                if not frozen.exists():
-                    parts = [{'type': 'text', 'text': CHECKLIST_PROMPT},
-                             {'type': 'text', 'text': instruction_text(case_from_record(record))}] + refs
-                    checklist = request(client, cfg['judge_model'], parts,
-                                        validate_checklist, raw / 'checklist_response.json')
-                    write_json(frozen, dict(key=frozen_key, id=key, prompt_version=PROMPT_VERSION, result=checklist))
-        checklist = read_json(frozen)
-        validate_checklist(checklist['result'])
-        local = run / 'checklists' / (key + '.json')
-        local.parent.mkdir(exist_ok=True)
-        shutil.copyfile(frozen, local)
+        write_json(run / 'checklists' / (key + '.json'), checklist)
         video = manifest['files'][key]['path']
         parts = ([{'type': 'text', 'text': JUDGE_PROMPT},
                   {'type': 'text', 'text': instruction_text(case_from_record(record))}] + refs +
@@ -94,7 +75,7 @@ def run_api(run, cfg, records, manifest):
             return value
 
         result = request(client, cfg['judge_model'], parts, validate, raw / 'judge_response.json')
-        write_json(destination, dict(id=key, signature=manifest['signature'], checklist_key=frozen_key, result=result))
+        write_json(destination, dict(id=key, signature=manifest['signature'], checklist_key=checklist['key'], result=result))
         print(f'api complete {key}', flush=True)
 
     with ThreadPoolExecutor(max_workers=cfg['api_workers']) as pool:

@@ -7,14 +7,15 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 from anyflow_ref2va_bench import Ref2VABench, export_far_prompts, generation_samples
+from anyflow_ref2va_bench.checklists import SOURCE, load_checklists, official_checklist
 from anyflow_ref2va_bench.io import file_hash, read_json, write_json
 from anyflow_ref2va_bench.protocol import METRICS, RANGES, api_scores, auto_scores, validate_checklist, validate_judgment
 from anyflow_ref2va_bench.records import validate_records
 
 
-CHECKLIST = {'rf_items': [{'id': 'rf1', 'group': 'identity', 'question': 'Correct identity?'}],
-             'ir_items': [{'id': 'ir1', 'group': 'action', 'question': 'Correct action?'}]}
-JUDGMENT = {'rf': {'rf1': {'dev': 'minor drift', 's': 4}}, 'ir': {'ir1': {'dev': 'partial', 's': 2}},
+CHECKLIST = {'rf_items': [{'id': 'RF-C01:1', 'criterion': 'RF-C01', 'l2': 'RF-C', 'group': 'RF-C01', 'question': 'Correct identity?'}],
+             'ir_items': [{'id': 'I-E03:1', 'criterion': 'I-E03', 'l2': 'I-E', 'group': 'I-E03', 'question': 'Correct action?'}]}
+JUDGMENT = {'rf': {'RF-C01:1': {'dev': 'minor drift', 's': 4}}, 'ir': {'I-E03:1': {'dev': 'partial', 's': 2}},
             'vq': {'sharpness': 4, 'artifacts': 4, 'temporal': 4, 'physics': 4, 'vq_g': 4}}
 
 
@@ -33,20 +34,22 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual(outside['physics_100'], 0)
 
     def test_group_weighting_clipping_missing_scores_and_returned_vq(self):
-        checklist = {'rf_items': [dict(id=k, group=g, question='q') for k, g in
-                                 [('a', 'identity'), ('b', 'identity'), ('c', 'style'), ('d', 'style')]],
+        checklist = {'rf_items': [dict(id=f'{criterion}:{i}', criterion=criterion,
+                                       l2=criterion.rsplit('0', 1)[0], group=criterion, question='q')
+                                  for criterion in ('RF-C01', 'RF-P01') for i in (1, 2)],
                      'ir_items': CHECKLIST['ir_items']}
-        judgment = {'rf': {'a': {'s': 5}, 'b': 9, 'c': -2, 'd': 'missing'}, 'ir': {}, 'vq': {'vq_g': 3.5}}
+        judgment = {'rf': {'RF-C01:1': {'s': 5}, 'RF-C01:2': 9, 'RF-P01:1': -2,
+                           'RF-P01:2': 'missing'}, 'ir': {}, 'vq': {'vq_g': 3.5}}
         score = api_scores(judgment, checklist)
         self.assertEqual(score, {'rf': 50, 'ir': None, 'vq_gemini': 62.5})
         del checklist['rf_items'][0]['group']
-        with self.assertRaises(KeyError):
+        with self.assertRaises(ValueError):
             api_scores(judgment, checklist)
 
     def test_missing_extra_nonfinite_and_out_of_range_scores_fail(self):
         for bad in (float('nan'), True, 6, .5):
             value = copy.deepcopy(JUDGMENT)
-            value['rf']['rf1']['s'] = bad
+            value['rf']['RF-C01:1']['s'] = bad
             with self.assertRaises(ValueError):
                 validate_judgment(value, CHECKLIST)
         value = copy.deepcopy(JUDGMENT)
@@ -54,14 +57,56 @@ class ProtocolTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_judgment(value, CHECKLIST)
         value = copy.deepcopy(CHECKLIST)
-        value['ir_items'][0]['id'] = 'rf1'
+        value['ir_items'][0]['id'] = 'RF-C01:1'
         with self.assertRaises(ValueError):
             validate_checklist(value)
 
-    def test_freeze_prompt_verbatim(self):
+    def test_judge_prompt_version(self):
         from anyflow_ref2va_bench.vendor.prompts import PROMPT_VERSION
         self.assertEqual(len(PROMPT_VERSION), 12)
         self.assertEqual(validate_checklist(CHECKLIST), CHECKLIST)
+
+
+class OfficialChecklistTests(unittest.TestCase):
+    def test_full_published_inventory_and_rejection_of_generated_schema(self):
+        cases = load_checklists()
+        self.assertEqual(len(cases), 813)
+        self.assertEqual(sum(len(c['rf_items']) for c in cases.values()), 2628)
+        self.assertEqual(sum(len(c['ir_items']) for c in cases.values()), 9544)
+        for checklist in cases.values():
+            validate_checklist(checklist)
+        with self.assertRaisesRegex(ValueError, 'legacy checklists'):
+            validate_checklist({'rf_items': [dict(id='rf1', group='identity', question='q')],
+                                'ir_items': [dict(id='ir1', group='action', question='q')]})
+        with self.assertRaisesRegex(ValueError, 'no official'):
+            official_checklist('missing/001')
+
+    def test_api_uses_official_questions_without_generation_request(self):
+        from anyflow_ref2va_bench.judge import run_api
+        from anyflow_ref2va_bench.protocol import PROTOCOL
+        from unittest.mock import Mock
+        case_id = 'character/001'
+        checklist = official_checklist(case_id)
+        record = dict(id=checklist['id'], case_id=case_id, instruction='original', references=[])
+        judgment = {dim: {item['id']: {'s': score} for item in checklist['result'][dim + '_items']}
+                    for dim, score in (('rf', 4), ('ir', 2))}
+        judgment['vq'] = JUDGMENT['vq']
+        with tempfile.TemporaryDirectory() as directory:
+            run = Path(directory)
+            manifest = dict(signature='fixture', protocol=PROTOCOL, files={record['id']: {'path': 'candidate.mp4'}})
+            cfg = dict(api_key_env='REF2VA_TEST_KEY', base_url='https://example.invalid', judge_model='fixture', api_workers=1)
+            with patch.dict('os.environ', {'REF2VA_TEST_KEY': 'fixture'}), \
+                    patch.dict('sys.modules', {'openai': SimpleNamespace(OpenAI=Mock())}), \
+                    patch('anyflow_ref2va_bench.judge.ref_parts', return_value=[]), \
+                    patch('anyflow_ref2va_bench.judge.frame_parts', return_value=[]), \
+                    patch('anyflow_ref2va_bench.judge.b64', return_value=''), \
+                    patch('anyflow_ref2va_bench.judge.request', return_value=judgment) as request:
+                run_api(run, cfg, [record], manifest)
+            self.assertEqual(request.call_count, 1)
+            sent = request.call_args.args[2][-1]['text']
+            self.assertEqual(json.loads(sent.removeprefix('CHECKLIST:\n')), checklist['result'])
+            self.assertEqual(read_json(run / 'checklists' / (record['id'] + '.json')), checklist)
+            self.assertEqual(read_json(run / 'scores/api' / (record['id'] + '.json'))['checklist_key'], checklist['key'])
 
 
 class PipelineTests(unittest.TestCase):
@@ -78,11 +123,11 @@ class PipelineTests(unittest.TestCase):
         self.reference = self.root / 'reference.jpg'
         self.reference.write_bytes(b'reference bytes')
         self.records = []
-        for i in range(813):
-            key = f'ovb_fixture__{i:03}'
+        for i, case_id in enumerate(sorted(load_checklists())):
+            key = 'ovb_' + case_id.replace('/', '__')
             (self.samples / (key + '.mp4')).symlink_to(self.video)
             (self.teacher / (key + '.mp4')).symlink_to(self.video)
-            self.records.append(dict(id=key, case_id=f'fixture/{i:03}', caption='H3 caption', instruction='Original instruction',
+            self.records.append(dict(id=key, case_id=case_id, caption='H3 caption', instruction='Original instruction',
                                      family=f'family{i % 7}', subtask=f'subtask{i % 18}', references=[
                                          {'type': 'image', 'label': '<Picture 1>', 'path': str(self.reference)}],
                                      video_path=key + '.mp4', seed=0, height=768, width=1344, num_frames=124, fps=24))
@@ -99,8 +144,12 @@ class PipelineTests(unittest.TestCase):
         manifest = read_json(self.output / 'evaluation_manifest.json')
         for record in self.records:
             key = record['id']
-            write_json(self.output / 'checklists' / (key + '.json'), {'result': CHECKLIST})
-            for metric, value in {'dover_tech': .15, 'aesthetic': 5, 'physics': 3, 'tdino': 1, 'api': JUDGMENT}.items():
+            checklist = official_checklist(record['case_id'])
+            write_json(self.output / 'checklists' / (key + '.json'), checklist)
+            judgment = {dim: {item['id']: {'s': score} for item in checklist['result'][dim + '_items']}
+                        for dim, score in (('rf', 4), ('ir', 2))}
+            judgment['vq'] = JUDGMENT['vq']
+            for metric, value in {'dover_tech': .15, 'aesthetic': 5, 'physics': 3, 'tdino': 1, 'api': judgment}.items():
                 write_json(self.output / 'scores' / metric / (key + '.json'), dict(id=key, signature=manifest['signature'], result=value, **({'teacher_sha256': file_hash(self.teacher / (key + '.mp4'))} if metric == 'tdino' else {})))
 
     def test_full_813_controller_collection_and_repeat_are_consistent(self):
@@ -119,60 +168,21 @@ class PipelineTests(unittest.TestCase):
         self.assertAlmostEqual(s['overall_auto'], (s['rf'] + s['ir'] + s['vq_auto']) / 3)
         self.assertEqual(s['t_dino'], 1)
 
-    def test_full_aggregation_matches_verbatim_released_source(self):
-        import importlib.util
-        import sys
-        from types import ModuleType
-        import anyflow_ref2va_bench
+    def test_collection_rejects_legacy_or_modified_checklists(self):
         self.prepare()
         self.populate_scores()
-        upstream = self.root / 'upstream'
-        upstream.mkdir()
-        checklists, judgments = [], []
-        for i, record in enumerate(self.records):
-            key = record['id']
-            checklist = copy.deepcopy(CHECKLIST)
-            checklist['rf_items'] += [dict(id='rf2', group='identity', question='q'), dict(id='rf3', group='style', question='q')]
-            judgment = copy.deepcopy(JUDGMENT)
-            judgment['rf'].update(rf2={'s': 1 + i % 5}, rf3={'s': 5})
-            if i % 11 == 0:
-                del judgment['ir']['ir1']
-            write_json(self.output / 'checklists' / (key + '.json'), {'result': checklist})
-            path = self.output / 'scores/api' / (key + '.json')
-            part = read_json(path)
-            part['result'] = judgment
-            write_json(path, part)
-            checklists.append({'key': key, 'checklist': checklist})
-            judgments.append(dict(id=key, system='fixture', version='test', **judgment))
-            for metric, value in {'dover_tech': .15, 'aesthetic': 5, 'physics': 3, 'tdino': 1}.items():
-                directory = upstream / ('tdino/parts' if metric == 'tdino' else 'vq/parts/' + metric)
-                directory.mkdir(parents=True, exist_ok=True)
-                with (directory / 'fixture.shard0.jsonl').open('a') as stream:
-                    stream.write(json.dumps({'id': key, metric: value}) + '\n')
-        from anyflow_ref2va_bench import write_jsonl
-        write_jsonl(upstream / 'checklists.jsonl', checklists)
-        write_jsonl(upstream / 'judge.jsonl', judgments)
-        vendor = Path(anyflow_ref2va_bench.__file__).parent / 'vendor/aggregate.py'
-        spec = importlib.util.spec_from_file_location('upstream_aggregate', vendor)
-        module = importlib.util.module_from_spec(spec)
-        common = ModuleType('common')
-        common.HERE = str(vendor.parent)
-        common.load_cases = lambda cfg: [dict(id=r['id'], row={'family': r['family']}) for r in self.records]
-        with patch.dict(sys.modules, {'common': common}):
-            spec.loader.exec_module(module)
-        cfg = dict(out_dir=str(upstream), systems=['fixture'], vq_ranges=str(vendor.parent.parent / 'vq_ranges_frozen.json'),
-                   judge={'model': 'test'}, bootstrap=1000)
-        with patch('builtins.print'):
-            module.aggregate(cfg)
-        expected = read_json(upstream / 'summary.json')['systems']['fixture']
-        actual = self.bench.collect(self.output)
-        mapping = dict(rf='rf', ir='ir', vq_auto='vq', vq_gemini='vqg', overall_auto='overall', overall_gemini='overall_g', t_dino='tdino')
-        for ours, theirs in mapping.items():
-            self.assertAlmostEqual(actual['summary'][ours], expected[theirs], places=10)
-        for ours, theirs in dict(rf='rf', ir='ir', vq_auto='vq', overall_auto='overall').items():
-            for a, b in zip(actual['ci95'][ours], expected['ci95'][theirs]):
-                self.assertAlmostEqual(a, b, places=10)
-        self.assertLess(actual['item_coverage']['ir']['scored'], actual['item_coverage']['ir']['expected'])
+        path = self.output / 'checklists' / (self.records[0]['id'] + '.json')
+        checklist = read_json(path)
+        checklist['result']['rf_items'][0]['question'] = 'unofficial replacement'
+        write_json(path, checklist)
+        with self.assertRaisesRegex(ValueError, 'Unofficial or modified'):
+            self.bench.collect(self.output)
+        manifest_path = self.output / 'evaluation_manifest.json'
+        manifest = read_json(manifest_path)
+        del manifest['protocol']['checklist']
+        write_json(manifest_path, manifest)
+        with self.assertRaisesRegex(ValueError, 'Official OmniVBench'):
+            self.bench.collect(self.output)
 
     def test_organized_dataset_is_shared_by_generation_and_scoring(self):
         index = {}

@@ -69,7 +69,7 @@ only the chosen dependencies. Score stages separately with
 use the same evaluation directory and collect when all stages are complete.
 
 An optional `runtime` constructor argument / `--runtime` JSON overrides model
-locations, worker interpreters, API endpoint/model/concurrency and checklist cache.
+locations, worker interpreters, API endpoint/model/concurrency. Official checklists are bundled and cannot be replaced by a generated cache.
 Metric-specific `python` interpreters remain supported. Credentials belong only
 in environment variables. `setup --cache-dir ...` writes an optional runtime
 file; it is not an installation prerequisite. Existing OmniVBench annotation
@@ -90,8 +90,13 @@ T-DINO scores, so changing a teacher invalidates T-DINO without discarding API
 or Auto VQ results. Collection also checks teacher fingerprints. Failed stages
 keep completed per-case results for resumption; missing scores are never zero-filled.
 
-Checklists are generated once from original instructions and real references,
-then frozen independently of candidate models and shared across runs. The judge
+The default and only checklist is the official OmniVBench release: **12,172 questions for 813 cases**
+(2,628 RF and 9,544 IR), pinned to `83374978403b3b5e3289eca69ff1a39b56421f90`.
+The 18 original JSON files and `criteria.csv` are bundled under `anyflow_ref2va_bench/official/`,
+with source URLs, SHA-256 hashes and resource terms in `source.json` and `TERMS_OF_USE.md`.
+English questions are copied verbatim; IDs retain `criterion:index`, and items retain criterion/L2 labels.
+There is no checklist-generation API request, legacy schema, or `checklist_cache` option.
+New evaluations require a new output directory; old generated-checklist reports cannot be collected by this version. The judge
 receives references, the candidate video and eight full-resolution frames.
 Raw API responses and usage remain local. Full collection writes per-case,
 per-family/subtask reports, `summary.json` and `metrics_summary.csv`.
@@ -103,11 +108,13 @@ Neither mode claims to reproduce actual model generation quality.
 
 ## Frozen scoring protocol
 
-The aggregation follows upstream commit
+Only the checklist source changes in this version. RF/IR still average official criterion groups equally;
+full official criterion-to-L2 aggregation, judge rubrics/evidence and VQ alignment are separate changes.
+The remaining scoring behavior follows upstream commit
 `a5bf9931543e77901ec00e4d0b9d2edda534c793`:
 
 - RF: `(clip(s,1,5)-1)/4*100`; IR: `(clip(s,1,3)-1)/2*100`.
-- Average items within checklist groups, then average groups equally.
+- Average items within each official criterion, then average active criteria equally (not yet official L2 weighting).
 - Gemini VQ: `(returned_vq_g-1)/4*100`.
 - Auto VQ: equal mean of frozen range-normalized/clipped DOVER++ technical,
   Aesthetic v2.5 and UnifiedReward physics.

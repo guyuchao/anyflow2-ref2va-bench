@@ -2,13 +2,14 @@
 import math
 from pathlib import Path
 
+from .checklists import CRITERIA, SOURCE
 from .io import digest, read_json
 from .vendor.prompts import PROMPT_VERSION
 
 AUTO_METRICS = ('dover_tech', 'aesthetic', 'physics')
 METRICS = (*AUTO_METRICS, 'api', 'tdino')
 RANGES = read_json(Path(__file__).with_name('vq_ranges_frozen.json'))
-PROTOCOL = dict(name='anyflow2-ref2va-yiren-dual-vq-v2', upstream='a5bf9931543e77901ec00e4d0b9d2edda534c793',
+PROTOCOL = dict(name='anyflow2-ref2va-official-checklist-dual-vq-v3', checklist=SOURCE, upstream='a5bf9931543e77901ec00e4d0b9d2edda534c793',
                 judge_prompt_version=PROMPT_VERSION, normalization=RANGES,
                 rf='mean_groups(mean_items(100*(clip(s,1,5)-1)/4))',
                 ir='mean_groups(mean_items(100*(clip(s,1,3)-1)/2))',
@@ -31,8 +32,12 @@ def validate_checklist(value):
         if not isinstance(items, list) or not items:
             raise ValueError(f'Empty checklist: {group}')
         for item in items:
-            if not item['id'] or not item['question'] or not item['group']:
-                raise ValueError('Empty checklist ID/question')
+            criterion = CRITERIA.get(item.get('criterion'))
+            if (not criterion or not item.get('question') or
+                    item.get('group') != item['criterion'] or item.get('l2') != criterion['L2_code'] or
+                    criterion['L1'].lower() + '_items' != group or
+                    not item.get('id', '').startswith(item['criterion'] + ':')):
+                raise ValueError('Expected official OmniVBench criterion/L2 checklist; legacy checklists are unsupported')
             all_ids.append(item['id'])
     if len(all_ids) != len(set(all_ids)):
         raise ValueError('Duplicate checklist item IDs')
@@ -54,12 +59,13 @@ def validate_judgment(judgment, checklist):
 
 
 def api_scores(judgment, checklist):
-    """Frozen upstream aggregation: clip items, average within groups, then groups.
+    """Clip item scores, average within official criteria, then criteria equally.
 
     Missing/non-numeric scores are omitted, never replaced with zero. The live
     executor separately requires complete valid responses before saving a score.
     """
     from collections import defaultdict
+    validate_checklist(checklist)
     scores = {}
     for source, target, high in (('rf_items', 'rf', 5), ('ir_items', 'ir', 3)):
         groups = defaultdict(list)

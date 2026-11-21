@@ -3,19 +3,6 @@ import hashlib
 
 JUDGE_MODEL = "gcp/google/gemini-3.5-flash"
 
-CHECKLIST_PROMPT = """You are building an evaluation checklist for a reference-to-video generation benchmark.
-
-You are given a text instruction and the ordered reference media (Reference Image k / Reference Video k) the generator was supposed to use. Reference roles (if annotated) and the instruction define which factor each reference contributes (e.g. subject identity, scene, style, motion, camera, structure, narrative).
-
-Write case-specific, concrete, visually verifiable checklist items by actually looking at the references. Two lists:
-
-1. "rf_items" (Reference Fidelity): 4-8 items. Each checks that ONE factor taken from a specific reference is preserved in the generated video AND bound to the correct target. Name the concrete visual details seen in the reference (clothing color/pattern, face/hair, object shape/logo, palette, texture, motion trajectory, camera movement, layout...). Cover every reference at least once. Include one item on NOT leaking unwanted content from references (watermarks, subtitles, backgrounds that the instruction says to ignore) when relevant.
-2. "ir_items" (Instruction Realization): 5-10 items. Each checks one atomic requirement of the text instruction: each action/event, each subject-attribute, setting, shot type/camera movement, temporal order, count, spatial relation, style/mood. Do not merge several requirements in one item; do not invent requirements absent from the instruction.
-
-Every item: {"id": "rf1"/"ir1"..., "group": one short label (e.g. "subject identity", "scene", "style", "motion", "camera", "action", "attribute", "ordering"), "question": a single yes/no-gradable sentence stating exactly what must be visible/audible in the video}.
-
-Return ONLY JSON: {"rf_items":[...], "ir_items":[...]}"""
-
 JUDGE_PROMPT = """You are a strict, skeptical reviewer for a reference-to-video generation benchmark. Your job is to separate good models from mediocre ones, so do NOT be generous. Most generated videos have real flaws; a typical competent-but-imperfect video should land around the middle of the scales, not at the top.
 
 INPUTS: (1) the text instruction, (2) ordered reference media, (3) a generated video (with audio) followed by 8 full-resolution frames sampled from it (use the frames to inspect fine detail: blur, texture, faces, hands, text, identity details), (4) a checklist. Examine the generated video carefully over its WHOLE duration, comparing against the references frame by frame in your mind. Judge only what you can actually see/hear; never assume a requirement is met.
@@ -52,4 +39,4 @@ Return ONLY JSON, no markdown (give each item's "dev" BEFORE its "s"):
  "ir": {"<item id>": {"dev": "...", "s": <1-3>}, ...},
  "vq": {"sharpness": n, "artifacts": n, "temporal": n, "physics": n, "vq_g": n}}"""
 
-PROMPT_VERSION = hashlib.sha256((JUDGE_MODEL + CHECKLIST_PROMPT + JUDGE_PROMPT).encode()).hexdigest()[:12]
+PROMPT_VERSION = hashlib.sha256((JUDGE_MODEL + JUDGE_PROMPT).encode()).hexdigest()[:12]

@@ -1,0 +1,33 @@
+{
+  "name": "OmniVBench official checklists",
+  "repository": "https://github.com/wxliii/OmniVBench",
+  "revision": "83374978403b3b5e3289eca69ff1a39b56421f90",
+  "path": "evaluation/checklists/questions",
+  "criteria_path": "evaluation/criteria.csv",
+  "cases": 813,
+  "questions": 12172,
+  "rf_questions": 2628,
+  "ir_questions": 9544,
+  "files": {
+    "TERMS_OF_USE.md": "4f5be6dc2290547869d888889bb86daeeb78e08665487d52726ce2bce820a5e9",
+    "criteria.csv": "eb6e6dc620edadc6e8f04110769fa2bdec5be0ccd0a03a0b0a3c60ee91c8b19b",
+    "questions/content/character.json": "e1b85ebc5e9a7a04a9b75f0f6c78a0dc976619193b38bed9aa68622c0f9dec7d",
+    "questions/content/object.json": "541ba59c50003a93379ea8edbfbe29f6bd11e1fac33d0869b45d1906cb598596",
+    "questions/content/scene.json": "a854233721a54b74c537bd8501f77b746950f7b526db194c0d6bfc8cc35313a8",
+    "questions/cross_aspect/content_motion.json": "e56ed38c506d52acb9bc78d0e89fb65713b0cc1470c2e46d8b91956ce9ebac98",
+    "questions/cross_aspect/content_narrative.json": "6b69e554ed6f9ae80181872db8bbf1ff62974236c08ddfe93c442d18b0b7970d",
+    "questions/cross_aspect/content_structure.json": "4fcdba0ebe90235c41b4efc06f3598669da3d5a387070afac71599a4c0118c6a",
+    "questions/cross_aspect/content_style.json": "369ac3b65afc35de39a689d6f89ca0739c3d322acaf2b875843ff9920917b942",
+    "questions/motion/action.json": "536fee85a50955cf7ba7e53c6707bad321ecc203fb2b6d8a095a3e985d6aa878",
+    "questions/motion/camera_motion.json": "e83f4914f2f02419cb3757bf2cd19fee584efc45e3984be280d3b938ed4a3da9",
+    "questions/multi_content/direct_entity_composition.json": "38a094d92b3ec1f4b29f3d6cee87d68deb4e8daccb1263d6e39c70d43608df12",
+    "questions/multi_content/grounded_factor_composition.json": "729e64cd1c8e26119b02b028cf3c239403f476fafa106f04db403413092c6c30",
+    "questions/narrative/multi_panel_storyboard.json": "ac062efc1d339bc6ad22621d918b426c75d72c2fe66b7220aeb6a99e701d4780",
+    "questions/narrative/preceding_shot.json": "b4574636c84c15e68ca522b90831cae9f96f32de619a9d384e28ca443d860669",
+    "questions/narrative/story_ref.json": "fa928ccf256c4af3cf27d198ea68ffe95614f377083c1bc6732a7e7def983672",
+    "questions/structure/greybox.json": "182ad731bc485aa93e3f3f0fefde01ed57e1106b050959a4f3f3304f6f23696d",
+    "questions/structure/line_art.json": "148648c706329b0cbe40c7f410ca878511ac51122562b33cfd5ec020fc2424e1",
+    "questions/structure/rough_storyboard.json": "43408a36fad2f33bd23f19964b37d519ec900a5503bc350cfee280f8b95350ad",
+    "questions/style/style.json": "cb4ec0f8547464f9fec9599b22064cd9cdfbf76529e3e7a3149f989c237fb521"
+  }
+}

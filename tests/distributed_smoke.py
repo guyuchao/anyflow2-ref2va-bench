@@ -7,6 +7,7 @@ from unittest.mock import patch
 import torch.distributed as dist
 
 from anyflow_ref2va_bench import Ref2VABench
+from anyflow_ref2va_bench.checklists import official_checklist
 from anyflow_ref2va_bench.io import file_hash, read_json, write_json
 
 
@@ -21,22 +22,23 @@ def main():
         (root / 'teacher').mkdir()
         (root / 'ref.jpg').write_bytes(b'reference')
         for i in range(2):
-            (root / 'samples' / f'ovb_fixture__{i}.mp4').write_bytes(b'video')
-            (root / 'teacher' / f'ovb_fixture__{i}.mp4').write_bytes(b'teacher')
+            (root / 'samples' / f'ovb_character__{i + 1:03}.mp4').write_bytes(b'video')
+            (root / 'teacher' / f'ovb_character__{i + 1:03}.mp4').write_bytes(b'teacher')
     dist.barrier()
-    records = [dict(id=f'ovb_fixture__{i}', case_id=f'fixture/{i}', caption='H3 caption', instruction='Original',
+    records = [dict(id=f'ovb_character__{i + 1:03}', case_id=f'character/{i + 1:03}', caption='H3 caption', instruction='Original',
                     family='Content', subtask='Character', references=[{'type': 'image', 'label': '<Picture 1>', 'path': str(root / 'ref.jpg')}],
-                    video_path=f'ovb_fixture__{i}.mp4', seed=0, height=768, width=1344, num_frames=124, fps=24) for i in range(2)]
+                    video_path=f'ovb_character__{i + 1:03}.mp4', seed=0, height=768, width=1344, num_frames=124, fps=24) for i in range(2)]
     bench = Ref2VABench(runtime={'weights_dir': str(root), 'teacher_dir': str(root / 'teacher'), 'ffprobe': 'mock'})
-    checklist = {'rf_items': [{'id': 'rf1', 'group': 'identity', 'question': 'Reference?'}], 'ir_items': [{'id': 'ir1', 'group': 'action', 'question': 'Instruction?'}]}
-    judgment = {'rf': {'rf1': {'s': 4}}, 'ir': {'ir1': {'s': 3}}, 'vq': {k: 4 for k in ('sharpness', 'artifacts', 'temporal', 'physics', 'vq_g')}}
-
     def task(output, metric, shard, nshards, device):
         manifest = read_json(output / 'evaluation_manifest.json')
         for record in records[shard::nshards]:
             key = record['id']
+            checklist = official_checklist(record['case_id'])
+            judgment = {dim: {item['id']: {'s': score} for item in checklist['result'][dim + '_items']}
+                        for dim, score in (('rf', 4), ('ir', 3))}
+            judgment['vq'] = {k: 4 for k in ('sharpness', 'artifacts', 'temporal', 'physics', 'vq_g')}
             if metric == 'api':
-                write_json(output / 'checklists' / (key + '.json'), {'result': checklist})
+                write_json(output / 'checklists' / (key + '.json'), checklist)
             result = {'dover_tech': .15, 'aesthetic': 5, 'physics': 3, 'tdino': 1, 'api': judgment}[metric]
             write_json(output / 'scores' / metric / (key + '.json'), dict(id=key, signature=manifest['signature'], result=result, **({'teacher_sha256': file_hash(root / 'teacher' / (key + '.mp4'))} if metric == 'tdino' else {})))
 

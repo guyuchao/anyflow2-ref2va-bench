@@ -9,6 +9,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from .checklists import SOURCE, official_checklist
 from .config import load_runtime
 from .io import digest, file_hash, read_json, write_json
 from .protocol import METRICS, PROTOCOL, api_scores, auto_scores, number
@@ -52,6 +53,9 @@ class Ref2VABench:
             expected = self.generation_samples()
             if {r['case_id'] for r in records} != {r['case_id'] for r in expected}:
                 raise ValueError('Full records do not match the frozen benchmark case inventory')
+        if 'api' in metrics:
+            for record in records:
+                official_checklist(record['case_id'])
         output = Path(output_dir).resolve()
         samples = Path(samples_dir).resolve()
         output.mkdir(parents=True, exist_ok=True)
@@ -195,6 +199,8 @@ class Ref2VABench:
     def collect(output_dir):
         output = Path(output_dir)
         manifest = read_json(output / 'evaluation_manifest.json')
+        if manifest['protocol'].get('checklist') != SOURCE:
+            raise ValueError('Official OmniVBench checklist protocol required; use a new evaluation directory')
         records = manifest['records']
         rows, teacher_hashes = [], {}
         for r in records:
@@ -216,6 +222,8 @@ class Ref2VABench:
                         raise ValueError(f'T-DINO teacher changed or score has no teacher fingerprint: {r["id"]}')
                 raw[metric] = part['result']
             checklist = read_json(output / 'checklists' / (r['id'] + '.json'))
+            if checklist != official_checklist(r['case_id']):
+                raise ValueError(f'Unofficial or modified checklist: {r["id"]}')
             scores = dict(api_scores(raw['api'], checklist['result']), **auto_scores({m: raw[m] for m in ('dover_tech', 'aesthetic', 'physics')}))
             scores['t_dino'] = number(raw['tdino'], -1, 1)
             for kind in ('gemini', 'auto'):

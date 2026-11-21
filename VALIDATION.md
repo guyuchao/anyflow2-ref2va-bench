@@ -1,3 +1,6 @@
+> Historical evidence for the pre-0.2 generated-checklist protocol. It does not validate
+> the official-checklist protocol introduced in 0.2. Run the current tests separately.
+
 # Engineering validation — 2026-11-20
 
 This validates the interface and scorer execution, not model generation quality.

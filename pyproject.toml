@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "anyflow2-ref2va-bench"
-version = "0.1.0"
+version = "0.2.0"
 description = "Standalone Ref2VA evaluation with Gemini and automatic VQ, based on yiren's release"
 requires-python = ">=3.10"
 dependencies = ["PyYAML>=6", "numpy>=1.24"]
@@ -21,4 +21,4 @@ ref2va-bench = "anyflow_ref2va_bench.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-anyflow_ref2va_bench = ["*.json"]
+anyflow_ref2va_bench = ["*.json", "official/*.json", "official/*.csv", "official/*.md", "official/questions/*/*.json"]

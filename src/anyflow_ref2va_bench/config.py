@@ -3,6 +3,7 @@ import shutil
 import sys
 from pathlib import Path
 
+from .checklists import load_checklists
 from .io import read_json, write_json
 from .vendor.prompts import JUDGE_MODEL
 
@@ -13,6 +14,8 @@ def load_runtime(runtime=None, cache_dir='experiments/pretrained_models'):
     else:
         cfg = read_json(Path(runtime).expanduser()) if runtime else {}
     forbidden = {'api_key', 'token', 'nvidia_api_key', 'hf_token'}
+    if 'checklist_cache' in cfg:
+        raise ValueError('checklist_cache is unsupported; official OmniVBench checklists are bundled')
     if forbidden & {key.lower() for key in cfg}:
         raise ValueError('Credentials belong in the environment, not runtime JSON')
     weights = Path(cache_dir).expanduser().resolve() / 'omnivbench_ref2va'
@@ -55,6 +58,7 @@ def doctor(cfg, metrics='all'):
         keys.append('weights_dir')
     checks = {key: bool(cfg.get(key) and Path(cfg[key]).exists()) for key in keys}
     if 'api' in metrics:
+        checks['official_checklists'] = len(load_checklists()) == 813
         checks['api_key_present'] = bool(os.environ.get(cfg['api_key_env']))
     if 'dover_tech' in metrics:
         checks['dover_weights'] = (Path(cfg['dover_dir']) / 'pretrained_weights/DOVER_plus_plus.pth').is_file()
