@@ -1,147 +1,204 @@
 # anyflow2-ref2va-bench
 
-Generate videos with your model, then score existing outputs independently.
-The interface follows AnyFlow's VABench integration:
+Score existing Ref2VA videos with the **official OmniVBench evaluation implementation**,
+with versioned RF/IR judging and **T-DINO** as a separate metric. The legacy default uses Gemini 3.5 Flash; `anyflow2-rubric-v1` uses Gemini 4 Argon.
 
 ```python
 from anyflow_ref2va_bench import Ref2VABench
 
 bench = Ref2VABench(
-    cache_dir='experiments/pretrained_models', devices=['cuda:0'],
     metadata_path='assets/benchmark/ref2va_bench/ref2va_bench_full_info.json',
-    asset_root='datasets/omnivbench_ref2va_bench',
+    asset_root='datasets/AnyFlow2-Dataset/benchmark/omnivbench',
+    cache_dir='experiments/pretrained_models',
+    devices=['cuda:0'],
 )
 report = bench.evaluate('run/samples', 'run/evaluation', model='my_model')
 ```
 
-No generator checkpoint, generation-config file or separate runtime JSON is
-required. Checkpoints are never selected. Records are loaded internally from
-813 fixed cases; generation captions and original judge instructions remain
-separate. NFE is reported as unknown for existing videos.
+Candidate paths remain flat: `run/samples/<ovb_case_id>.mp4`. No generator checkpoint,
+fixed frame count, fixed resolution, or audio track is required for scoring.
+Generation helpers still export H3 captions separately from original judge instructions.
+The organized index and per-case `metadata.json` interface remain supported.
 
-| Model | NFEs | RF | IR | VQ Gemini | VQ Auto | Overall Gemini | Overall Auto | T-DINO |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Your model | unknown | API | API | API | GPU | (RF+IR+VQ Gemini)/3 | (RF+IR+VQ Auto)/3 | GPU |
+## anyflow2-rubric-v1
 
-## Installation and assets
+Select this protocol explicitly; omitting it retains `omnivbench-gemini35-tdino-v1`.
 
-```bash
-python -m pip install -e .
+```python
+bench = Ref2VABench(
+    protocol='anyflow2-rubric-v1',
+    metadata_path='assets/benchmark/ref2va_bench/ref2va_bench_full_info.json',
+    asset_root='datasets/AnyFlow2-Dataset/benchmark/omnivbench',
+    devices=['cpu'],
+)
+report = bench.evaluate('run/samples', 'run/evaluation-anyflow2-rubric-v1',
+                        model='my_model', metrics='api')
 ```
 
-Install `requirements-scoring.txt` into your scoring environment. GPU wheels
-must match the compute nodes. Default cache layout:
+```bash
+ref2va-bench evaluate --protocol anyflow2-rubric-v1 \
+  --runtime runtime.json --records records.jsonl --samples run/samples \
+  --output run/evaluation-anyflow2-rubric-v1 --model my_model \
+  --metrics api --devices cpu
+```
+
+`runtime.json` may instead contain `"protocol": "anyflow2-rubric-v1"`. Remove an
+old `judge_model` override or set it to `gcp/google/gemini-4-argon`; a mismatched
+judge is rejected. For a subset, pass `mode='diagnostic'` / `--mode diagnostic`;
+its results are never marked a complete benchmark. `metrics='api'` runs RF/IR
+only; VQ and T-DINO retain their existing scorers and can be requested normally.
+
+The frozen specification is `src/anyflow_ref2va_bench/anyflow2_rubric_v1.json`.
+It preserves original RF/IR rubric text, checklist questions and aggregation,
+with categorical output contracts and independent per-question evidence:
+
+| Dimension | Categories, lowest to highest | Program mapping |
+| --- | --- | --- |
+| RF | `no_meaningful_correspondence`, `loosely_related`, `recognizable_but_materially_incomplete`, `complete_with_minor_visible_flaw`, `complete_and_clean` | 1, 2, 3, 4, 5 → 0, 25, 50, 75, 100 |
+| IR | `not_realized`, `partially_realized`, `fully_realized` | 1, 2, 3 → 0, 50, 100 |
+
+Each answer contains `question_id`, `status`, `scope`, `satisfied_part`,
+`unsatisfied_part`, `evidence` and `uncertainty`. The judge never supplies a
+numeric score. The parser validates the fields and maps the category, then uses
+the original question → criterion → L2 → case aggregation. Highest categories
+require an empty unsatisfied part; partial IR requires both parts. These checks
+validate the output contract, not the truth of the visual judgment.
+
+There is one RF and one IR request per video on success, each containing all
+questions in that dimension. Temperature is 0; at most two attempts use budgets
+8192/16384 for failed requests or malformed/incomplete outputs. There is no
+routine second review call and no previous score is given to the judge.
+
+Reference videos are sampled only within each record's `start_sec`/`end_sec`:
+round to source-frame indices and use an end-exclusive slice, matching the data
+loader. Missing start/end means zero/full remainder. No pipeline frame-count
+cap is applied. Fixed storyboard anchors outside the window are excluded; an
+empty window or no surviving anchors fails explicitly. Image references and
+generated-video sampling are unchanged. Evidence stores original frame indices,
+source timestamps, clip-relative timestamps and the requested window.
+
+Use a fresh output directory. Protocol, rubric specification, source code,
+reference windows and media bytes enter the evaluation fingerprints. Resuming a
+run or collecting results with a different protocol fails. Successful cached
+answers are revalidated, including the category-to-score mapping.
+
+`summary.json` includes the full protocol. `rubric_answers.json` exports all
+per-question categories, mapped scores, evidence and reference windows. The v1
+`metrics_summary.csv` includes a `protocol` column. `official_scores.json` retains
+the existing combined-report layout; for v1 its RF/IR values use our custom
+judging protocol and must not be described as unchanged official evaluation.
+
+## Protocol and provenance
+
+The legacy default scoring backend is pinned to
+[OmniVBench `83374978403b3b5e3289eca69ff1a39b56421f90`](https://github.com/wxliii/OmniVBench/tree/83374978403b3b5e3289eca69ff1a39b56421f90/evaluation).
+The installation bundles official scoring code, rubrics, 18 question files and criteria:
+**12,172 questions, 813 cases**. Original task annotations are pinned to the HF revision
+recorded in `anyflow_ref2va_bench/official/source.json`. That file records upstream and
+packaged code hashes, annotation hashes and the 274 fixed storyboard JPEG hashes.
+Package adaptations cover relative imports, resource locations and FFmpeg-compatible command syntax
+for the display-frame fallback; frame selection and scoring functions are unchanged.
+
+- RF and IR use separate calls with the official system prompt, rubric, case notes and
+  reference-role annotations. The API transport uses a user-configured endpoint with
+  `gcp/google/gemini-3.5-flash`, temperature 0 and official retry token budgets.
+- Evidence follows official ordinary/aligned/storyboard/continuation modes. The original
+  reference dataset and unchanged storyboard JPEG bundle are required for API scoring.
+- RF/IR aggregate question → criterion → L2 → case. The combined report uses each
+  dimension's valid cases within a family, then equal weights for the seven families.
+- Technical, Aesthetic and Physics use the official scorers and conversions:
+  `100*sigmoid((technical_raw-.1107)/.07355)`, `aesthetic_raw*10`, `physics_raw*20`.
+- Physics uses the separately deployed **UnifiedReward Qwen3.5 9B** service, the official
+  empty caption, 16-frame JPEG presentation and decoding settings.
+- `VQ = mean(Technical, Aesthetic, Physics)`, `Overall = mean(RF, IR, VQ)`.
+- T-DINO retains DINOv2-base CLS cosine averaged over 16 matched teacher/candidate frames.
+  JSON retains 0–1; the main CSV displays ×100. It **never enters Overall**. `teacher_dir/<case_id>.mp4` is needed only
+  when running T-DINO; other metrics do not depend on teacher outputs.
+
+Main CSV columns: **Model | RF | IR | VQ | Overall | T-DINO**. `summary.json` additionally
+contains component scores, official RF/IR criterion/L2 details, per-case/family results,
+coverage and failures. `official_scores.json` preserves the official combined report.
+This uses the official scoring procedure with our specified judge; it does not claim to
+reproduce the paper's judge or its generation settings.
+
+## Installation and resources
+
+```bash
+pip install -e .
+pip install -r requirements-scoring.txt
+```
+
+Use node-compatible PyTorch/CUDA wheels. Runtime dependencies and assets:
 
 ```text
+datasets/OmniVBench/task_assets/              # official original references
 experiments/pretrained_models/omnivbench_ref2va/
-    DOVER/pretrained_weights/DOVER_plus_plus.pth
-    hf/
-    torch/
-    teacher/<case_id>.mp4
+    storyboard_anchors/manifest.json          # official HF bundle, including frames/
+    VQ/weights/DOVER_plus_plus.pth
+    VQ/weights/aesthetic_predictor_v2_5.pth
+    VQ/weights/siglip-so400m-patch14-384/
+    VQ/weights/UnifiedReward-2.0-qwen35-9b/     # for the separate Physics service
+    VQ/upstream/DOVER/
+    VQ/upstream/aesthetic-predictor-v2-5/
+    hf/                                      # T-DINO Hugging Face cache
+    teacher/<case_id>.mp4                     # T-DINO only
 ```
 
-Models are pinned in `resources.json`: DINOv2-base, SigLIP, Aesthetic v2.5 and
-UnifiedReward Qwen3-VL 8B. The newer 9B physics model is a different protocol.
-Weights, credentials and reference media are not bundled.
+Acquire official media, anchors and VQ weights from
+[OmniVBench on Hugging Face](https://huggingface.co/datasets/wxli318/OmniVBench), retaining
+its resource terms and third-party notices. Follow the official
+[VQ dependencies](https://github.com/wxliii/OmniVBench/blob/83374978403b3b5e3289eca69ff1a39b56421f90/evaluation/README.md#environment-and-weights)
+and [9B deployment instructions](https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b#vllm-server-deployment).
+Physics defaults to `http://127.0.0.1:8080`, with served model name `UnifiedReward`.
+For multi-node workers, set a service address reachable from every worker.
+On the validated GB200 environment, use a short node-local `TMPDIR` for vLLM sockets.
+Its mixed CUDA compiler/runtime installation required `--attention-backend FLASH_ATTN`,
+`--mm-encoder-attn-backend FLASH_ATTN` and `VLLM_USE_FLASHINFER_SAMPLER=0` to avoid
+FlashInfer compilation conflicts; these are service deployment settings.
 
-An organized dataset uses `{id: {caption, asset}}` in its index. Each asset is a
-sample directory containing `metadata.json` with ordered `references`,
-`ground_truth` and `benchmark` fields (`id`, `case_id`, `family`, `subtask`,
-`instruction`, `reference_mapping`). Reference paths are relative to that sample.
-The library resolves dataset paths internally; callers do not mutate runtime.
-Constructor dataset arguments override optional runtime settings without changing
-the supplied runtime dictionary. The default dataset paths match the FAR example
-above; pass explicit paths when running elsewhere.
+An optional runtime dictionary/JSON supplies external paths and endpoints:
 
-From the FAR root, with the scoring environment active:
+```python
+bench = Ref2VABench(runtime={
+    'reference_root': '/data/OmniVBench',
+    'anchors_dir': '/data/OmniVBench/evaluation/RFIR/storyboard_anchors',
+    'vq_weights_dir': '/data/OmniVBench/evaluation/VQ/weights',
+    'vq_upstream_dir': '/data/omnivbench-upstream',
+    'physics_url': 'http://physics-server:8080',
+})
+```
+
+`reference_root` defaults to `datasets/OmniVBench`. `worker_python` and metric-specific
+`python` interpreters can be configured for isolated scoring environments. Credentials
+are read only from `OPENAI_API_KEY` (or the configured `api_key_env`), never JSON.
+
+## CLI, stages and resume
 
 ```bash
-ref2va-bench doctor
-ref2va-bench evaluate --samples run/samples --output run/evaluation \
-  --model my_model --devices cuda:0,cuda:1
+ref2va-bench doctor --metrics all
+ref2va-bench evaluate --samples run/samples --output run/evaluation --model my_model
+ref2va-bench evaluate --samples run/samples --output run/evaluation --model my_model --metrics api
 ref2va-bench collect --run run/evaluation
 ```
 
-Export `OPENAI_API_KEY` securely for API judging. Auto VQ needs neither an API
-key nor teacher videos. Only T-DINO reads `teacher/`. `doctor --metrics` checks
-only the chosen dependencies. Score stages separately with
-`--metrics dover_tech,aesthetic,physics`, `--metrics api`, or `--metrics tdino`;
-use the same evaluation directory and collect when all stages are complete.
+Stages are `dover_tech,aesthetic,physics,api,tdino`; `all` runs all of them. Metrics can
+run independently into the same new-protocol directory with identical runtime settings.
+Torchrun shards workers by rank; API calls run on rank 0. Original input signatures,
+reference hashes, anchor bytes and T-DINO teacher hashes protect resumed results.
+Failed API dimensions and GPU metrics remain missing, retain error artifacts, and can
+be retried. RF failures do not discard valid IR or VQ. Reports show per-dimension
+coverage; missing scores are never zero-filled or silently removed from the inventory.
 
-An optional `runtime` constructor argument / `--runtime` JSON overrides model
-locations, worker interpreters, API endpoint/model/concurrency. Official checklists are bundled and cannot be replaced by a generated cache.
-Metric-specific `python` interpreters remain supported. Credentials belong only
-in environment variables. `setup --cache-dir ...` writes an optional runtime
-file; it is not an installation prerequisite. Existing OmniVBench annotation
-and H3 caption caches remain usable through `omnivbench_root` and `h3_captions`.
-`samples` can optionally export records and FAR-format captions for generators.
+Old generated-checklist/dual-VQ scores are unsupported. Use a new evaluation directory;
+old results are not migrated or relabeled. Legacy prompts, Gemini VQ and frozen min-max
+normalization have been removed.
 
-## Execution, resume and reports
-
-`evaluate()` detects torchrun and delegates to `evaluate_distributed()`. Every
-rank participates; GPU cases shard by rank and API judging runs on rank 0.
-Scorer subprocesses isolate their process-group environment. The caller owns
-its process group. API/GPU dependencies are loaded only for requested stages.
-
-The library validates video geometry/audio against records and fingerprints
-candidate/reference bytes, protocol, evaluator code and scoring environment.
-Changed inputs refuse stale cached scores. Teacher fingerprints belong to
-T-DINO scores, so changing a teacher invalidates T-DINO without discarding API
-or Auto VQ results. Collection also checks teacher fingerprints. Failed stages
-keep completed per-case results for resumption; missing scores are never zero-filled.
-
-The default and only checklist is the official OmniVBench release: **12,172 questions for 813 cases**
-(2,628 RF and 9,544 IR), pinned to `83374978403b3b5e3289eca69ff1a39b56421f90`.
-The 18 original JSON files and `criteria.csv` are bundled under `anyflow_ref2va_bench/official/`,
-with source URLs, SHA-256 hashes and resource terms in `source.json` and `TERMS_OF_USE.md`.
-English questions are copied verbatim; IDs retain `criterion:index`, and items retain criterion/L2 labels.
-There is no checklist-generation API request, legacy schema, or `checklist_cache` option.
-New evaluations require a new output directory; old generated-checklist reports cannot be collected by this version. The judge
-receives references, the candidate video and eight full-resolution frames.
-Raw API responses and usage remain local. Full collection writes per-case,
-per-family/subtask reports, `summary.json` and `metrics_summary.csv`.
-
-Full mode requires 813 cases and seven families. `pipeline_validation` uses the
-same inventory with arbitrary videos and explicitly reports
-`benchmark_complete=false`. `diagnostic` accepts small incomplete fixtures.
-Neither mode claims to reproduce actual model generation quality.
-
-## Frozen scoring protocol
-
-Only the checklist source changes in this version. RF/IR still average official criterion groups equally;
-full official criterion-to-L2 aggregation, judge rubrics/evidence and VQ alignment are separate changes.
-The remaining scoring behavior follows upstream commit
-`a5bf9931543e77901ec00e4d0b9d2edda534c793`:
-
-- RF: `(clip(s,1,5)-1)/4*100`; IR: `(clip(s,1,3)-1)/2*100`.
-- Average items within each official criterion, then average active criteria equally (not yet official L2 weighting).
-- Gemini VQ: `(returned_vq_g-1)/4*100`.
-- Auto VQ: equal mean of frozen range-normalized/clipped DOVER++ technical,
-  Aesthetic v2.5 and UnifiedReward physics.
-- Average cases within each family, then the seven families equally.
-- Overall Gemini / Auto: `(RF + IR + corresponding VQ)/3`.
-- T-DINO stays in 0–1 in JSON, displays ×100 in CSV, and never enters Overall.
-- Family-stratified bootstrap uses 1,000 draws, seed 0.
-
-Missing/non-numeric API items are omitted and coverage is reported; the live
-executor retries incomplete responses. GPU predictions outside nominal model
-ranges follow the released min-max/clipping behavior. The released API report
-used 812/813 cases after one failed case, while its GPU report used 813; this
-interface requires complete requested coverage and never silently excludes that
-case. Use identical frozen checklists and case sets when comparing models.
-
-`collect` makes no API/GPU requests and can re-aggregate saved raw artifacts.
-Reports retain the raw signature/protocol and current aggregation hashes.
-Changing evaluator code requires a new directory to execute scorers; raw artifacts
-are never silently relabeled. See `NOTICE.md`: this is the user's frozen yiren
-protocol, not the official OmniVBench leaderboard implementation.
-
-## Tests
+## Validation
 
 ```bash
-python -m unittest discover -s tests -p test_bench.py -v
+python -m unittest discover -s tests -p 'test_*.py' -v
 torchrun --standalone --nproc-per-node=2 tests/distributed_smoke.py
 ```
 
-Tests use synthetic scorer outputs and do not claim real API/GPU execution.
-Historical full real-scorer engineering evidence is documented in `VALIDATION.md`.
+Tests use synthetic metric answers and do not represent real model quality. See
+`VALIDATION.md` for separately recorded execution evidence.

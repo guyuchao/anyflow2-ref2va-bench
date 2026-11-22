@@ -1,0 +1,3122 @@
+{
+  "task_family": "Cross-aspect",
+  "subtask": "Content + Narrative",
+  "path_base": "task_assets",
+  "sample_count": 80,
+  "samples": [
+    {
+      "case_id": "multi_panel_content_reference/001",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "001",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/001/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/001/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/001/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体作为掉落卡片的人物，并使用Reference Image 2中的主体作为捡起并归还卡片的人物。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 as the person who drops the card, and use the subject from Reference Image 2 as the person who picks it up and returns it. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "first content-reference subject",
+            "role_en": "walk past quickly and drop a card"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "second content-reference subject",
+            "role_en": "discover, pick up, and return the card"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "eight-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, character positions, and sequence"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/002",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "002",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/002/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/002/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "content reference subject",
+            "role_en": "discover and read a note in the reading room"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "6-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, character positions, and sequence"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/003",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "003",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/003/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/003/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/003/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并让该主体穿着Reference Image 2中的服装。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 and dress that subject in the clothing from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "character in the courtyard story"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "clothing-content reference",
+            "role_en": "appearance of the wearable item for the subject"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/004",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "004",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/004/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/004/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/004/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并让该主体穿着Reference Image 2中的服装。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 and dress that subject in the clothing from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the character in the greenhouse story"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "clothing-content reference",
+            "role_en": "appearance of the wearable item for the subject"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/005",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "005",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/005/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/005/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/005/ref_3.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/005/ref_4.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/005/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体作为桌旁人物，使用Reference Image 2中的场景作为故事发生空间，使用Reference Image 3中的主体作为带盒进入的人物，并使用Reference Image 4中的主体作为随后加入的人物。Reference Image 5为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 as the person at the table, the setting from Reference Image 2 as the meeting space, the subject from Reference Image 3 as the person entering with the box, and the subject from Reference Image 4 as the person who joins later. Reference Image 5 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "first subject reference",
+            "role_en": "first study the puzzle beside the table"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "scene content reference",
+            "role_en": "as the indoor setting for three people interacting"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "second subject reference",
+            "role_en": "bring a new puzzle"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "third subject reference",
+            "role_en": "join in and complete the jigsaw puzzle together"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "nine-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/006",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "006",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/006/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/006/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/006/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并将其置于Reference Image 2中的场景。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 in the setting from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the character arranging the photo frames"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "scene content reference",
+            "role_en": "indoor space where the story takes place"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/007",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "007",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/007/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/007/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/007/ref_3.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/007/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 3中的主体，让其穿着Reference Image 1中的服装，并采用Reference Image 2中的结构元素。Reference Image 4为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 3, dress that subject in the clothing from Reference Image 1, and use the structural element from Reference Image 2. Reference Image 4 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "clothing-content reference",
+            "role_en": "appearance of the wearable item for the subject"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "spatial-entry content reference",
+            "role_en": "entrance for the subject to pass through"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "subject content reference",
+            "role_en": "character passing through the entrance"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "8-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/008",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "008",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/008/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/008/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as a character in the rooftop terrace story"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/009",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "009",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/009/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/009/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/009/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 2中的主体，并将其置于Reference Image 1中的场景。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 2 in the setting from Reference Image 1. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "scene content reference",
+            "role_en": "serve as the setting for the open-area story"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "subject content reference",
+            "role_en": "as the character approaching and touching the marker"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "8-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/010",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "010",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/010/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/010/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/010/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并将其置于Reference Image 2中的场景。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 in the setting from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the character handing over and placing the document"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "scene content reference",
+            "role_en": "indoor space where the story takes place"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/011",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "011",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/011/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/011/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/011/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并让其操作Reference Image 2中的物体。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 handling the object from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "person looking for the keys"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "object content reference",
+            "role_en": "serve as the storage object being opened and searched"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "8-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/012",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "012",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/012/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/012/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/012/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并将其置于Reference Image 2中的场景。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 in the setting from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "character in the living-room story"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "scene content reference",
+            "role_en": "indoor space where the story takes place"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/013",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "013",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/013/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/013/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "complete subject-content reference",
+            "role_en": "person carrying a tray through the corridor"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/014",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "014",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/014/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/014/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/014/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并将其置于Reference Image 2中的场景。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 in the setting from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the character passing through the obstacle"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "scene content reference",
+            "role_en": "as the ruins where the story takes place"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "8-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/015",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "015",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/015/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/015/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "complete subject-content reference",
+            "role_en": "character in the gallery story"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/016",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "016",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/016/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/016/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/016/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 2中的主体，并让该主体穿着Reference Image 1中的服装。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 2 and dress that subject in the clothing from Reference Image 1. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "clothing-content reference",
+            "role_en": "appearance of the wearable item for the subject"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "subject content reference",
+            "role_en": "person receiving and examining the envelope"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/017",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "017",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/017/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/017/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/017/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并让该主体穿着Reference Image 2中的服装。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 and dress that subject in the clothing from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as a character in a nighttime indoor story"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "clothing-content reference",
+            "role_en": "appearance of the wearable item for the subject"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/018",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "018",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/018/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/018/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/018/ref_3.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/018/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 3中的主体，将其置于Reference Image 1中的场景，并让其佩戴Reference Image 2中的配饰。Reference Image 4为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 3 in the setting from Reference Image 1, wearing the accessory from Reference Image 2. Reference Image 4 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "scene content reference",
+            "role_en": "rear-seat space of the vehicle where the story takes place"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "accessory-content reference",
+            "role_en": "accessory for the subject"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "subject content reference",
+            "role_en": "serve as the person checking the route card"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/019",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "019",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/019/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/019/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/019/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并让该主体穿着Reference Image 2中的服装。Reference Image 3为故事板，仅控制剧情、镜头、动作、站位和时序。请按各宫格在故事板中的空间位置确定时序：从最上方一行开始，每行从左到右，读完一行后再移至下一行，逐行向下直至最后一格；严格依此顺序生成，并自然补全前后相邻宫格之间的连续动作。不得继承故事板画风或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 and dress that subject in the clothing from Reference Image 2. Reference Image 3 is the storyboard and controls only plot, shots, actions, blocking, and timing. Determine the sequence from the spatial positions of the storyboard panels: start with the top row, read each row from left to right, then move down to the next row, continuing row by row to the final panel. Generate strictly in this order and naturally complete the continuous motion between consecutive panels. Do not inherit the storyboard style or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "serve as the person repairing the bicycle"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "clothing-content reference",
+            "role_en": "appearance of the wearable item for the subject"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel line-art storyboard",
+            "role_en": "control camera composition, action stages, subject placement, and timing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/020",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "020",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/020/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/020/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/020/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体作为携带文件夹进入的人物，并使用Reference Image 2中的主体作为在桌边等候的人物。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按1→2→3→4→5→6的顺序生成并自然补全相邻动作。不得继承故事板画风、序号或边框；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 as the person who enters carrying the folder, and use the subject from Reference Image 2 as the person waiting at the table. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the sequence 1→2→3→4→5→6 and complete natural motion between panels. Do not inherit the storyboard style, numbers, or borders. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "first subject reference",
+            "role_en": "bring and explain the documents"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "second subject reference",
+            "role_en": "check, confirm, and return the document"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "6-panel numbered line-art storyboard",
+            "role_en": "control camera composition, action stages, subject positions, and sequence in order 1→2→3→4→5→6"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/021",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "021",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/021/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/021/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/021/ref_3.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/021/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体作为坐着回应的人物，Reference Image 2中的主体作为站着交谈的人物，并使用Reference Image 3中的场景。Reference Image 4为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 as the seated respondent, the subject from Reference Image 2 as the standing speaker, and the setting from Reference Image 3. Reference Image 4 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "reference for the seated subject",
+            "role_en": "as the character being questioned and reacting"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "reference for the standing subject",
+            "role_en": "person leaning forward, talking, and gesturing"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "scene content reference",
+            "role_en": "serve as the indoor space where the conversation at the table takes place"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "6-panel numbered black-and-white grayscale marker storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/022",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "022",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/022/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/022/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/022/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 2中的主体，并将其置于Reference Image 1中的场景。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 2 in the setting from Reference Image 1. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "scene content reference",
+            "role_en": "serve as the hall where the action takes place"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "subject content reference",
+            "role_en": "serve as the character performing actions and energy effects"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "8-panel numbered flat pastel storyboard",
+            "role_en": "control camera composition, action stages, subject positions, and story sequence in order 1→2→3→4→5→6→7→8; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/023",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "023",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/023/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/023/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/023/ref_3.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/023/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的大型主体、Reference Image 2中从上方落下的主体以及Reference Image 3中的场景。Reference Image 4为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the large subject from Reference Image 1, the falling subject from Reference Image 2, and the setting from Reference Image 3. Reference Image 4 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "large subject reference",
+            "role_en": "subject approaching and examining the person who has fallen"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "character subject reference",
+            "role_en": "as the character falling from above into the woods"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "scene content reference",
+            "role_en": "serve as the forest clearing where the story takes place"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "8-panel numbered black-and-white ink storyboard",
+            "role_en": "control camera composition, action stages, subject positions, and story sequence in order 1→2→3→4→5→6→7→8; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/024",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "024",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/024/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/024/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/024/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的大型主体，并使用Reference Image 2中的主体作为与其相对的人物。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the large subject from Reference Image 1 and the subject from Reference Image 2 as the person facing it. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "large subject reference",
+            "role_en": "one side in the forest confrontation"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "character subject reference",
+            "role_en": "as one of the armed, alert parties"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "four-panel numbered colored-pencil animation Layout storyboard",
+            "role_en": "use 1→2→3→4 to control camera composition, action stages, subject positions, and story timing; no subject or scene appearance is provided"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/025",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "025",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/025/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/025/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "person entering the examination room, talking, and standing up"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "6-panel numbered black, white, and gray pencil storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/026",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "026",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/026/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/026/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/026/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 2中的主体，并将其置于Reference Image 1中的场景。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 2 in the setting from Reference Image 1. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "scene content reference",
+            "role_en": "lantern garden for the two people to interact in"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "subject content reference",
+            "role_en": "serve as the person standing opposite and reaching out to interact"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "6-panel numbered low-saturation pastel storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/027",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "027",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/027/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/027/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/027/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并将其置于Reference Image 2中的场景。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 in the setting from Reference Image 2. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "person smiling, talking, and preparing ingredients"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "scene content reference",
+            "role_en": "as the indoor environment for the opening and kitchen segments"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "eight-panel numbered black-white-gray pencil storyboard",
+            "role_en": "control camera composition, action stages, subject positions, and story sequence in order 1→2→3→4→5→6→7→8; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/028",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "028",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/028/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/028/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "serve as the person holding a sword in the rain"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "7-panel numbered animated colored-pencil layout storyboard",
+            "role_en": "use 1→2→3→4→5→6→7 to control camera composition, action stages, subject positions, and story timing; no subject or scene appearance is provided"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/029",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "029",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/029/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/029/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/029/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体作为躺着的人物，并使用Reference Image 2中的主体作为在旁照看的人物。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 as the reclining person and the subject from Reference Image 2 as the attending person. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "lying subject reference",
+            "role_en": "person whose state is being examined"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "caregiver subject reference",
+            "role_en": "serve as the person bending over to inspect something and remaining nearby"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "6-panel numbered black-and-white pen storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/030",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "030",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/030/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/030/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/030/ref_3.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/030/storyboard.png"
+        ],
+        "text_cn": "请依次使用Reference Image 1、Reference Image 2、Reference Image 3中的主体作为桌边的三位人物。Reference Image 4为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subjects from Reference Image 1, Reference Image 2, and Reference Image 3 respectively as the three people around the table. Reference Image 4 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "first subject reference",
+            "role_en": "young person seated at the table eating"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "second subject reference",
+            "role_en": "serve as the older person seated at the table and responding"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "third subject reference",
+            "role_en": "as the character watching over the food and talking"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "4-panel numbered color marker storyboard",
+            "role_en": "use 1→2→3→4 to control camera composition, action stages, subject positions, and story timing; no subject or scene appearance is provided"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/031",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "031",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/031/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/031/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the bride holding a bouquet at the ceremony"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "6-panel numbered low-saturation pastel storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/032",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "032",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/032/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/032/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/032/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并将其置于Reference Image 2中的场景。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1 in the setting from Reference Image 2. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the character approaching the entrance and watching alertly"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "scene content reference",
+            "role_en": "courtyard building approached by the person"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "6-panel numbered black, white, and gray pencil storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/033",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "033",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/033/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/033/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the character facing two people, speaking, gesturing, and moving"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "6-panel numbered low-saturation pastel storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/034",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "034",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/034/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/034/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "person sorting and viewing cards behind the reception desk"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "6-panel numbered black-and-white pen storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/035",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "035",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/035/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/035/ref_2.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/035/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 2中的主体，并让其与Reference Image 1中的物体互动。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 2 interacting with the object from Reference Image 1. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "seat object reference",
+            "role_en": "serve as the seat occupied by the man"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "subject content reference",
+            "role_en": "serve as the person seated while the woman wipes or treats their face with a small tool"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "six-panel numbered black-white-gray block-color storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/036",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "036",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/036/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/036/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the character sitting at the table, deep in thought and slowly raising a hand"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "4-panel numbered low-saturation pastel storyboard",
+            "role_en": "use 1→2→3→4 to control camera composition, action stages, subject positions, and story timing; no subject or scene appearance is provided"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/037",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "037",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/037/ref_1.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/037/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的场景。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the setting from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "scene content reference",
+            "role_en": "as the indoor space where two people talk and drink around a table"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "6-panel numbered colored marker storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/038",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "038",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/038/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/038/ref_2.png",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/038/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体，并将Reference Image 2中的盆栽作为办公室场景陈设；主体按照Reference Image 3的故事板操作纸张或文件。Reference Image 3为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1, place the potted plant from Reference Image 2 as an office furnishing, and have the subject handle the paper or document according to the storyboard in Reference Image 3. Reference Image 3 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "person seated at the table tearing paper or documents"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "scene furnishings reference",
+            "role_en": "as a decorative object in the office"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "four-panel numbered black-white-gray pencil storyboard",
+            "role_en": "use 1→2→3→4 to control camera composition, action stages, subject positions, and story timing; no subject or scene appearance is provided"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/039",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "039",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/039/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/039/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "serve as the person washing their hands at the sink and turning around"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "six-panel numbered flat pastel-color Animatic storyboard",
+            "role_en": "use 1→2→3→4→5→6 to control camera composition, action stages, subject placement, and story timing; provide no subject or scene appearance"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_panel_content_reference/040",
+      "task_id": "multi_panel_content_reference",
+      "sample_id": "040",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/040/ref_1.jpg",
+          "cross_aspect/content_narrative/multi_panel_storyboard/references/040/storyboard.png"
+        ],
+        "text_cn": "请使用Reference Image 1中的主体。Reference Image 2为带序号故事板，仅控制剧情、镜头、动作、站位和时序。按故事板标注顺序生成并自然补全相邻动作。序号标记、分格边框和故事板画风不进入成片；成片不得包含文字、字幕、数字、logo、水印或时间戳。",
+        "text_en": "Use the subject from Reference Image 1. Reference Image 2 is the numbered storyboard and controls only plot, shots, actions, blocking, and timing. Follow the order marked on the storyboard and complete natural motion between panels. Storyboard numbers, panel borders, and style must not appear in the final video. The final video must contain no text, subtitles, numbers, logos, watermarks, or timestamps.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "subject content reference",
+            "role_en": "as the character floating on their back in the pool"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "4-panel numbered black-and-white silhouette storyboard",
+            "role_en": "use 1→2→3→4 to control camera composition, action stages, subject positions, and story timing; no subject or scene appearance is provided"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/001",
+      "task_id": "multi_story_ref",
+      "sample_id": "001",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/001/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/001/ref_1.png",
+          "cross_aspect/content_narrative/story/references/001/ref_2.png",
+          "cross_aspect/content_narrative/story/references/001/ref_3.png",
+          "cross_aspect/content_narrative/story/references/001/ref_4.png",
+          "cross_aspect/content_narrative/story/references/001/ref_5.png"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4作为新的不同主体，Reference Image 5作为新背景。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4、Reference Image 5指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4、Reference Image 5冲突时，以Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4、Reference Image 5为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4、Reference Image 5和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1, Reference Image 2, Reference Image 3, and Reference Image 4 as the new subjects, and Reference Image 5 as the new background. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3, Reference Image 4, Reference Image 5 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "yellow pom-pom monster",
+            "role_en": "character at the far left of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "panda",
+            "role_en": "character in the back left of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "blue penguin-like creature",
+            "role_en": "character in the middle of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 4,
+            "subject_en": "red pom-pom monster",
+            "role_en": "character on the far right of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 5,
+            "subject_en": "glowing crystal forest",
+            "role_en": "background scene of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/002",
+      "task_id": "multi_story_ref",
+      "sample_id": "002",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/002/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/002/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/002/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/002/ref_3.png",
+          "cross_aspect/content_narrative/story/references/002/ref_4.png"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2作为新的主要主体，Reference Image 3作为新背景，Reference Image 4作为主体相关的物体参考。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4冲突时，以Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 and Reference Image 2 as the new main subjects, Reference Image 3 as the new background, and Reference Image 4 as a subject-related object reference. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3, Reference Image 4 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "as one of the men carrying a cardboard box together"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "serve as the other man who interrupts the carrying process"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "supermarket aisle scene",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 4,
+            "subject_en": "large cardboard box",
+            "role_en": "as the object carried by two subjects together"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/003",
+      "task_id": "multi_story_ref",
+      "sample_id": "003",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/003/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/003/ref_1.png",
+          "cross_aspect/content_narrative/story/references/003/ref_2.png",
+          "cross_aspect/content_narrative/story/references/003/ref_3.jpg"
+        ],
+        "text_cn": "Reference Image 3作为主要主体，Reference Image 1作为其穿戴内容，Reference Image 2作为新背景。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 3 as the main subject, Reference Image 1 as the subject's wearable content, and Reference Image 2 as the new background. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "orange Taoist robe",
+            "role_en": "serve as the foreground man's clothing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "wooden room scene",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "bearded man",
+            "role_en": "man forming hand seals in the foreground"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/004",
+      "task_id": "multi_story_ref",
+      "sample_id": "004",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/004/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/004/ref_1.png",
+          "cross_aspect/content_narrative/story/references/004/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/004/ref_3.jpg"
+        ],
+        "text_cn": "Reference Image 2、Reference Image 3作为新的两位主体，Reference Image 1作为其中一位主体的穿戴内容。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 2 and Reference Image 3 as the two new subjects, and Reference Image 1 as wearable content for one of them. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "white coat",
+            "role_en": "coat worn by the woman in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "woman",
+            "role_en": "woman talking with the man in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "man",
+            "role_en": "man who talks with the woman and then leaves in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/005",
+      "task_id": "multi_story_ref",
+      "sample_id": "005",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/005/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/005/ref_1.png",
+          "cross_aspect/content_narrative/story/references/005/ref_2.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 2作为新背景。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 as the new main subject and Reference Image 2 as the new background. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "lady",
+            "role_en": "appearance reference for the new main subject"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "kitchen",
+            "role_en": "background environment of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/006",
+      "task_id": "multi_story_ref",
+      "sample_id": "006",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/006/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/006/ref_1.png",
+          "cross_aspect/content_narrative/story/references/006/ref_2.png",
+          "cross_aspect/content_narrative/story/references/006/ref_3.jpg",
+          "cross_aspect/content_narrative/story/references/006/ref_4.jpg"
+        ],
+        "text_cn": "Reference Image 3、Reference Image 4作为新的两位主体，Reference Image 1作为新背景，Reference Image 2作为Reference Image 3主体的穿戴内容。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4冲突时，以Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 3 and Reference Image 4 as the two new subjects, Reference Image 1 as the new background, and Reference Image 2 as wearable content for the subject in Reference Image 3. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3, Reference Image 4 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "room with a white door and green wallpaper",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "white patterned shirt",
+            "role_en": "serve as the clothing worn by the woman facing the camera in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "woman wearing a hat",
+            "role_en": "subject looking for someone outside the door and initiating conversation"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 4,
+            "subject_en": "middle-aged woman",
+            "role_en": "serve as the other subject discovered inside the doorway who joins the conversation"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/007",
+      "task_id": "multi_story_ref",
+      "sample_id": "007",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/007/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/007/ref_1.png",
+          "cross_aspect/content_narrative/story/references/007/ref_2.png"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2作为新的两位主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 and Reference Image 2 as the two new subjects. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "brown-haired girl wearing a red coat",
+            "role_en": "girl walking on the left in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "brown-haired girl wearing a white hat",
+            "role_en": "girl walking on the right in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/008",
+      "task_id": "multi_story_ref",
+      "sample_id": "008",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/008/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/008/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/008/ref_2.jpg"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2作为新的两位主体；Reference Image 1、Reference Image 2未指定的背景可根据剧情合理补全。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 and Reference Image 2 as the two new subjects; the background not specified by Reference Image 1, Reference Image 2 may be reasonably completed to support the plot. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "female character with purple hair and horn ornaments",
+            "role_en": "serve as the subject initiating a long-distance effect"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "cyan-purple humanoid robot",
+            "role_en": "other subject affected by the action and stepping back"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/009",
+      "task_id": "multi_story_ref",
+      "sample_id": "009",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/009/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/009/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/009/ref_2.png",
+          "cross_aspect/content_narrative/story/references/009/ref_3.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 3作为另一主体，Reference Image 2作为其中一位主体的穿戴内容。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 as the new main subject, Reference Image 3 as the other subject, and Reference Image 2 as wearable content for one of them. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman",
+            "role_en": "serve as the woman on the left in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "suit jacket",
+            "role_en": "serve as the coat worn by the man on the right in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "man",
+            "role_en": "as the excited man on the right in the video, speaking and pointing ahead"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/010",
+      "task_id": "multi_story_ref",
+      "sample_id": "010",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/010/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/010/ref_1.png",
+          "cross_aspect/content_narrative/story/references/010/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/010/ref_3.jpg"
+        ],
+        "text_cn": "Reference Image 3作为新的主要主体，Reference Image 2作为另一主体，Reference Image 1作为新背景。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 3 as the new main subject, Reference Image 2 as the other subject, and Reference Image 1 as the new background. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "outdoor garden scene with green trees and street lamps",
+            "role_en": "background of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "woman wearing a light-colored dress",
+            "role_en": "female character on the right in the video, taking out and reading a book"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "man wearing a dark suit",
+            "role_en": "male character on the left side of the video, turning to look at the woman"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/011",
+      "task_id": "multi_story_ref",
+      "sample_id": "011",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/011/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/011/ref_1.png",
+          "cross_aspect/content_narrative/story/references/011/ref_2.jpg"
+        ],
+        "text_cn": "Reference Image 2作为新的主要主体，Reference Image 1作为其穿戴内容。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 2 as the new main subject and Reference Image 1 as wearable content for that subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "dark pinstriped suit",
+            "role_en": "clothing worn by the man in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "serve as the male lead in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/012",
+      "task_id": "multi_story_ref",
+      "sample_id": "012",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/012/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/012/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/012/ref_2.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 2作为该主体的装扮内容。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 as the new main subject and Reference Image 2 as accessory content for that subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman wearing a black suit",
+            "role_en": "main character in the video, providing facial features and identity"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "silver-white fine-bead necklace with colorful dangling beads",
+            "role_en": "use only the necklace shown separately below the hairstyle in the reference image as an accessory worn by the main subject"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/013",
+      "task_id": "multi_story_ref",
+      "sample_id": "013",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/013/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/013/ref_1.png",
+          "cross_aspect/content_narrative/story/references/013/ref_2.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 2作为新背景。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 as the new main subject and Reference Image 2 as the new background. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "appearance reference for the new main subject"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "classical indoor setting with carved wooden chairs and window lattice",
+            "role_en": "as the new background setting for the subject's actions"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/014",
+      "task_id": "multi_story_ref",
+      "sample_id": "014",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/014/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/014/ref_1.png",
+          "cross_aspect/content_narrative/story/references/014/ref_2.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 2作为新背景；Reference Image 1、Reference Image 2未指定的其他主体可合理补全。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 as the new main subject and Reference Image 2 as the new background; other subjects not specified by the content references may be reasonably completed. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "long-haired lady",
+            "role_en": "appearance reference for the new main subject"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "living-room sofa and background",
+            "role_en": "serve as the living-room setting where the two subjects sit side by side"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/015",
+      "task_id": "multi_story_ref",
+      "sample_id": "015",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/015/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/015/ref_1.png",
+          "cross_aspect/content_narrative/story/references/015/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/015/ref_3.jpg"
+        ],
+        "text_cn": "Reference Image 2作为新的主要主体，Reference Image 3作为另一主体，Reference Image 1作为新背景。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 2 as the new main subject, Reference Image 3 as the other subject, and Reference Image 1 as the new background. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "green tiled feature wall",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "black-haired woman",
+            "role_en": "stand at the front of the video holding a microphone and singing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "brown-haired woman",
+            "role_en": "sitting in the back of the video watching and smiling"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/016",
+      "task_id": "multi_story_ref",
+      "sample_id": "016",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/016/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/016/ref_1.png",
+          "cross_aspect/content_narrative/story/references/016/ref_2.png",
+          "cross_aspect/content_narrative/story/references/016/ref_3.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 2作为故事中的新物体，Reference Image 3作为新背景。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 as the new main subject, Reference Image 2 as a new story object, and Reference Image 3 as the new background. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "boy",
+            "role_en": "person on the left in the video, making a fist and turning to point at someone"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "cane",
+            "role_en": "prop held by the elderly man on the right in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "forest",
+            "role_en": "video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/017",
+      "task_id": "multi_story_ref",
+      "sample_id": "017",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/017/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/017/ref_1.png",
+          "cross_aspect/content_narrative/story/references/017/ref_2.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 2作为新背景；Reference Image 1、Reference Image 2未指定的其他主体可合理补全。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 as the new main subject and Reference Image 2 as the new background; other subjects not specified by the content references may be reasonably completed. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "older man",
+            "role_en": "main character sitting beside the hospital bed, talking and gesturing in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "hospital-room background",
+            "role_en": "background scene where the video takes place"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/018",
+      "task_id": "multi_story_ref",
+      "sample_id": "018",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/018/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/018/ref_1.png",
+          "cross_aspect/content_narrative/story/references/018/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/018/ref_3.jpg"
+        ],
+        "text_cn": "Reference Image 2、Reference Image 3作为新的两位主体，Reference Image 1作为其中一位主体的穿戴内容。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 2 and Reference Image 3 as the two new subjects, and Reference Image 1 as wearable content for one of them. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "white coat",
+            "role_en": "as the coat worn by the woman in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "woman",
+            "role_en": "female lead in the video"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "man",
+            "role_en": "male protagonist in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/019",
+      "task_id": "multi_story_ref",
+      "sample_id": "019",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/019/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/019/ref_1.png",
+          "cross_aspect/content_narrative/story/references/019/ref_2.png"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2作为新的两位主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 and Reference Image 2 as the two new subjects. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman wearing light-purple historical costume",
+            "role_en": "woman standing on the left in the video and listening"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "man wearing white period costume",
+            "role_en": "man standing and speaking on the right side of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/020",
+      "task_id": "multi_story_ref",
+      "sample_id": "020",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/020/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/020/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/020/ref_2.png",
+          "cross_aspect/content_narrative/story/references/020/ref_3.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 2作为新背景，Reference Image 3作为该主体的穿戴配饰。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，但视觉上由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成。",
+        "text_en": "Use Reference Image 1 as the new main subject, Reference Image 2 as the new background, and Reference Image 3 as wearable accessory content for that subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, backgrounds, or objects; when visual information from Reference Video 1 conflicts with the content references, follow the content references. Do not copy or closely imitate Reference Video 1's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. The output should preserve the same story logic while visually rebuilding the scene from the content references and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "blonde woman",
+            "role_en": "main subject who first demonstrates abilities and then participates in subsequent actions"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "sailboat deck",
+            "role_en": "serve as a new background setting where the subject demonstrates abilities and performs subsequent actions"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "detailed helmet",
+            "role_en": "serve as the helmet accessory worn by the main subject"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/021",
+      "task_id": "multi_story_ref",
+      "sample_id": "021",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/021/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/021/ref_1.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体；Reference Image 1未指定的其他主体可合理补全。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject; other unspecified subjects may be reasonably completed. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman in historical costume wearing a mask",
+            "role_en": "as the main subject interacting at the table"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/022",
+      "task_id": "multi_story_ref",
+      "sample_id": "022",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/022/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/022/ref_1.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "man wearing a Chinese stand-collar jacket",
+            "role_en": "serve as the main subject completing the entire sequence of actions"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/023",
+      "task_id": "multi_story_ref",
+      "sample_id": "023",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/023/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/023/ref_1.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要人物主体；Reference Image 1未指定的动物主体可合理补全。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main human subject; the unspecified animal subject may be reasonably completed. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "gray-haired older man",
+            "role_en": "serve as the main character who falls from above and is pushed away"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/024",
+      "task_id": "multi_story_ref",
+      "sample_id": "024",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/024/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/024/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/024/ref_2.jpg"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2作为新的两位对立主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 and Reference Image 2 as the two new opposing subjects. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, follow Reference Image 1, Reference Image 2. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman in white wearing an elaborate headdress",
+            "role_en": "as one of the subjects in the standoff"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "woman wearing black-and-red clothing",
+            "role_en": "serve as the opposing subject in the confrontation"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/025",
+      "task_id": "multi_story_ref",
+      "sample_id": "025",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/025/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/025/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/025/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/025/ref_3.png"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2作为新的两位主要主体，Reference Image 3作为新背景；Reference Image 1、Reference Image 2、Reference Image 3未指定的其他主体可合理补全。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 and Reference Image 2 as the two new main subjects and Reference Image 3 as the new background; other unspecified subjects may be reasonably completed. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, Reference Image 3, follow Reference Image 1, Reference Image 2, Reference Image 3. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2, Reference Image 3 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman in pink period costume",
+            "role_en": "main subject who enters hurriedly and joins the conversation"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "young man in historical costume",
+            "role_en": "serve as another subject interacting with the main subject"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "hospital elevator lobby",
+            "role_en": "as the new background where the story takes place"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/026",
+      "task_id": "multi_story_ref",
+      "sample_id": "026",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/026/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/026/ref_1.png",
+          "cross_aspect/content_narrative/story/references/026/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/026/ref_3.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新背景，Reference Image 2、Reference Image 3作为新的两位主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new background and Reference Image 2 and Reference Image 3 as the two new subjects. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, Reference Image 3, follow Reference Image 1, Reference Image 2, Reference Image 3. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2, Reference Image 3 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "studio stage",
+            "role_en": "as the new background where the story takes place"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "man in formal attire",
+            "role_en": "one of the two interacting subjects"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "woman wearing formal attire",
+            "role_en": "one of the two interacting subjects"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/027",
+      "task_id": "multi_story_ref",
+      "sample_id": "027",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/027/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/027/ref_1.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "man wearing a dark suit",
+            "role_en": "as the main subject preparing a meal"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/028",
+      "task_id": "multi_story_ref",
+      "sample_id": "028",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/028/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/028/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/028/ref_2.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体，Reference Image 2作为该主体的服装参考。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject and Reference Image 2 as that subject's clothing reference. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, follow Reference Image 1, Reference Image 2. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman wearing a light-colored qipao",
+            "role_en": "as the main subject holding a sword in the rain"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "blue robe",
+            "role_en": "clothing reference for the main subject"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/029",
+      "task_id": "multi_story_ref",
+      "sample_id": "029",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/029/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/029/ref_1.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体；Reference Image 1未指定的另一主体可合理补全。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject; the other unspecified subject may be reasonably completed. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "young woman holding a phone",
+            "role_en": "as the main subject bending over to examine the other subject"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/030",
+      "task_id": "multi_story_ref",
+      "sample_id": "030",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/030/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/030/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/030/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/030/ref_3.jpg"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2、Reference Image 3作为新的三位主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 as the three new subjects. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, Reference Image 3, follow Reference Image 1, Reference Image 2, Reference Image 3. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2, Reference Image 3 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "middle-aged man wearing glasses",
+            "role_en": "serve as one of the subjects dining around the table"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "young woman wearing a plush coat",
+            "role_en": "serve as one of the subjects dining around the table"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "white-haired older man",
+            "role_en": "serve as one of the subjects dining around the table"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/031",
+      "task_id": "multi_story_ref",
+      "sample_id": "031",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/031/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/031/ref_1.png",
+          "cross_aspect/content_narrative/story/references/031/ref_2.png"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2作为新的两位主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 and Reference Image 2 as the two new subjects. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, follow Reference Image 1, Reference Image 2. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "white-haired anime boy",
+            "role_en": "one of the subjects at the wedding"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "pink-haired anime girl",
+            "role_en": "as the other subject at the wedding"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/032",
+      "task_id": "multi_story_ref",
+      "sample_id": "032",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/032/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/032/ref_1.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman wearing pink historical costume",
+            "role_en": "main subject walking toward the entrance and stopping to observe"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/033",
+      "task_id": "multi_story_ref",
+      "sample_id": "033",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/033/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/033/ref_1.png",
+          "cross_aspect/content_narrative/story/references/033/ref_2.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新背景，Reference Image 2作为新的主要主体；Reference Image 1、Reference Image 2未指定的路人可合理补全。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new background and Reference Image 2 as the new main subject; unspecified passersby may be reasonably completed. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, follow Reference Image 1, Reference Image 2. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "Chinese-style indoor table-and-chairs scene",
+            "role_en": "as the new background where the story takes place"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "woman wearing a hat",
+            "role_en": "serve as the main subject walking while talking on the phone"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/034",
+      "task_id": "multi_story_ref",
+      "sample_id": "034",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/034/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/034/ref_1.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "long-haired man in historical costume",
+            "role_en": "main subject sorting and viewing cards"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/035",
+      "task_id": "multi_story_ref",
+      "sample_id": "035",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/035/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/035/ref_1.jpg",
+          "cross_aspect/content_narrative/story/references/035/ref_2.jpg"
+        ],
+        "text_cn": "Reference Image 1、Reference Image 2作为新的两位主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2冲突时，以Reference Image 1、Reference Image 2为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 and Reference Image 2 as the two new subjects. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, follow Reference Image 1, Reference Image 2. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "long-haired man in historical costume",
+            "role_en": "serve as a subject having a wound wiped"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "man wearing a black hat",
+            "role_en": "as the other subject using a cotton swab to wipe a wound"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/036",
+      "task_id": "multi_story_ref",
+      "sample_id": "036",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/036/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/036/ref_1.png",
+          "cross_aspect/content_narrative/story/references/036/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/036/ref_3.png"
+        ],
+        "text_cn": "Reference Image 1作为新背景，Reference Image 2作为新的主要主体，Reference Image 3作为场景中的新物体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new background, Reference Image 2 as the new main subject, and Reference Image 3 as a new scene object. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, Reference Image 3, follow Reference Image 1, Reference Image 2, Reference Image 3. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2, Reference Image 3 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "cluttered indoor space",
+            "role_en": "as the new background where the story takes place"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "woman wearing a light-colored suit",
+            "role_en": "main subject seated in contemplation"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "floor lamp",
+            "role_en": "new object in the scene"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/037",
+      "task_id": "multi_story_ref",
+      "sample_id": "037",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/037/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/037/ref_1.png",
+          "cross_aspect/content_narrative/story/references/037/ref_2.jpg",
+          "cross_aspect/content_narrative/story/references/037/ref_3.png"
+        ],
+        "text_cn": "Reference Image 2、Reference Image 3作为新的两位主体，Reference Image 1作为Reference Image 2主体的服装参考。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1、Reference Image 2、Reference Image 3指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1、Reference Image 2、Reference Image 3冲突时，以Reference Image 1、Reference Image 2、Reference Image 3为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1、Reference Image 2、Reference Image 3和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 2 and Reference Image 3 as the two new subjects and Reference Image 1 as clothing for the subject in Reference Image 2. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1, Reference Image 2, Reference Image 3 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, Reference Image 2, Reference Image 3, follow Reference Image 1, Reference Image 2, Reference Image 3. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1, Reference Image 2, Reference Image 3 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "colorful sleeveless dress",
+            "role_en": "as the clothing reference for the subject in reference image 2"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 2,
+            "subject_en": "young woman",
+            "role_en": "as the subject sitting, holding a cup, and drinking"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 3,
+            "subject_en": "gray-haired older man wearing glasses",
+            "role_en": "serve as the subject standing beside the table and watching"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/038",
+      "task_id": "multi_story_ref",
+      "sample_id": "038",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/038/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/038/ref_1.jpg"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "man wearing stage costume",
+            "role_en": "as the main subject examining and tearing the paper"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/039",
+      "task_id": "multi_story_ref",
+      "sample_id": "039",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/039/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/039/ref_1.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "man wearing a white lab coat",
+            "role_en": "main subject washing hands and using the device on the wall"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_story_ref/040",
+      "task_id": "multi_story_ref",
+      "sample_id": "040",
+      "category": "Story Reference with Content Reference",
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_narrative/story/references/040/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_narrative/story/references/040/ref_1.png"
+        ],
+        "text_cn": "Reference Image 1作为新的主要主体。请仅将Reference Video 1作为剧情脉络参考，包括角色关系、动作顺序、关键情节和叙事节奏。请使用Reference Image 1指定新的主体、背景或物体；当Reference Video 1的视觉信息与Reference Image 1冲突时，以Reference Image 1为准。不要复制或近似复刻Reference Video 1中的场景、人物外观、服装、道具、色调、镜头构图、字幕、logo、水印或时间戳。成片应保留相同故事逻辑，并由Reference Image 1和必要的合理补全重新构成视觉内容。",
+        "text_en": "Use Reference Image 1 as the new main subject. Use Reference Video 1 only for the plot structure, including character relationships, action order, key story beats, and narrative rhythm. Use Reference Image 1 to define the new subjects, background, or objects; when visual information from Reference Video 1 conflicts with Reference Image 1, follow Reference Image 1. Do not copy or closely imitate the video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, watermarks, or timestamps. Preserve the same story logic while rebuilding the visual content from Reference Image 1 and reasonable new details.",
+        "reference_mapping": [
+          {
+            "ref_type": "video",
+            "ref_index": 1,
+            "role_en": "provides only the plot outline, character relationships, action sequence, key events, and narrative pacing"
+          },
+          {
+            "ref_type": "image",
+            "ref_index": 1,
+            "subject_en": "woman wearing a light-colored top and black skirt",
+            "role_en": "main subject floating on their back"
+          }
+        ]
+      }
+    }
+  ]
+}

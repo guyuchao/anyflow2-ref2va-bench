@@ -1,0 +1,773 @@
+{
+  "task_family": "Narrative",
+  "subtask": "Multi-panel storyboard reference",
+  "path_base": "task_assets",
+  "sample_count": 45,
+  "samples": [
+    {
+      "case_id": "multi_panel_storyboard/001",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "001",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/001/reference_image_01.png"
+        ],
+        "text_en": "Use the provided storyboard grid as a blueprint: expand it into a video in the given order, matching each cell's cinematic language. Do not include any text or timestamps in the output. If a textual instruction is attached, follow it as well. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "以给定的多宫格分镜为蓝本，按顺序展开画面并生成视频，尽量对齐每一格的镜头语言；成品中请勿出现文字或时间戳。若附有文字说明，请一并遵循。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/002",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "002",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/002/reference_image_01.png"
+        ],
+        "text_en": "Based on the given storyboard grid, generate the corresponding video: unfold the narrative in cell order, preserve composition and motion, and strip out any text or timestamps from the final result. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "请依据给定的多宫格分镜生成对应视频：按格子编号依次展开叙事，保持构图与运动一致，成品中请去除所有文字与时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/003",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "003",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/003/reference_image_01.png"
+        ],
+        "text_en": "Read the multi-panel storyboard and translate it into a full video, showing each cell in sequence and smoothly bridging the transitions. The output frames must not contain any text or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "阅读这张多宫格分镜后，将其转化为一段完整视频，依次呈现每一格的画面，并平滑处理它们之间的转场；输出画面中不得出现任何文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/004",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "004",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/004/reference_image_01.png"
+        ],
+        "text_en": "Follow the given multi-panel storyboard cell by cell to synthesize a coherent video, preserving each cell's composition, motion, and transitions. Do NOT render any text or timestamps in the output. If a textual instruction is attached, also follow it. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "请按照给定的多宫格分镜，依次生成一段完整视频，遵循每一格的构图、动作与转场；最终成品中不要包含文字或时间戳。如附有文字说明，请一并遵循。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/005",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "005",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/005/reference_image_01.png"
+        ],
+        "text_en": "Read the multi-panel storyboard and translate it into a full video, showing each cell in sequence and smoothly bridging the transitions. The output frames must not contain any text or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "阅读这张多宫格分镜后，将其转化为一段完整视频，依次呈现每一格的画面，并平滑处理它们之间的转场；输出画面中不得出现任何文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/006",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "006",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/006/reference_image_01.png"
+        ],
+        "text_en": "Turn this multi-panel storyboard into a single video, one panel at a time, keeping the depicted composition and motion. Remove any text and timestamp elements from the final output. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "把这份多宫格分镜按顺序转化为一段视频，每一格对应一段连续的镜头，动作与构图与分镜保持一致；最终视频中不要包含文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/007",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "007",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/007/reference_image_01.png"
+        ],
+        "text_en": "Using the storyboard grid as reference, stitch the panels in order into one continuous video. Keep the original layout and motion cues; the output must contain no on-screen text or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "参考这张多宫格分镜图，将各分格按顺序串联，生成一段连贯的视频；保留原有画面构图与运动关系，成品中请勿出现任何文字或时间戳标记。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/008",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "008",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/008/reference_image_01.png"
+        ],
+        "text_en": "Interpret this multi-panel storyboard as an ordered shot sequence and generate the corresponding video, faithfully reproducing each cell's scene and motion. No text or timestamp markers should appear in the output. If a textual instruction is attached, follow it as well. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "根据这份多宫格分镜脚本，依照排列顺序生成对应视频，忠实还原每一格的场景与动作；成品画面不得出现文字或时间戳等标注。若附有文字说明，请一并遵循。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/009",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "009",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/009/reference_image_01.png"
+        ],
+        "text_en": "Follow the given multi-panel storyboard cell by cell to synthesize a coherent video, preserving each cell's composition, motion, and transitions. Do NOT render any text or timestamps in the output. If a textual instruction is attached, also follow it. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "请按照给定的多宫格分镜，依次生成一段完整视频，遵循每一格的构图、动作与转场；最终成品中不要包含文字或时间戳。如附有文字说明，请一并遵循。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/010",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "010",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/010/reference_image_01.png"
+        ],
+        "text_en": "Treat the provided grid as a shot list: advance the scene panel by panel, matching composition, action, and cuts. The final video must not contain any text overlays or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "以下图分镜为依据，按格子顺序推进画面，生成一段完整视频。构图、动作、镜头切换需与分镜一致；输出中不要保留任何文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/011",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "011",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/011/reference_image_01.png"
+        ],
+        "text_en": "Based on the given storyboard grid, generate the corresponding video: unfold the narrative in cell order, preserve composition and motion, and strip out any text or timestamps from the final result. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "请依据给定的多宫格分镜生成对应视频：按格子编号依次展开叙事，保持构图与运动一致，成品中请去除所有文字与时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/012",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "012",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/012/reference_image_01.png"
+        ],
+        "text_en": "Treat the provided grid as a shot list: advance the scene panel by panel, matching composition, action, and cuts. The final video must not contain any text overlays or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "以下图分镜为依据，按格子顺序推进画面，生成一段完整视频。构图、动作、镜头切换需与分镜一致；输出中不要保留任何文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/013",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "013",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/013/reference_image_01.png"
+        ],
+        "text_en": "Using the storyboard grid as reference, stitch the panels in order into one continuous video. Keep the original layout and motion cues; the output must contain no on-screen text or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "参考这张多宫格分镜图，将各分格按顺序串联，生成一段连贯的视频；保留原有画面构图与运动关系，成品中请勿出现任何文字或时间戳标记。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/014",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "014",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/014/reference_image_01.png"
+        ],
+        "text_en": "Use the provided storyboard grid as a blueprint: expand it into a video in the given order, matching each cell's cinematic language. Do not include any text or timestamps in the output. If a textual instruction is attached, follow it as well. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "以给定的多宫格分镜为蓝本，按顺序展开画面并生成视频，尽量对齐每一格的镜头语言；成品中请勿出现文字或时间戳。若附有文字说明，请一并遵循。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/015",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "015",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/015/reference_image_01.png"
+        ],
+        "text_en": "Turn this multi-panel storyboard into a single video, one panel at a time, keeping the depicted composition and motion. Remove any text and timestamp elements from the final output. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "把这份多宫格分镜按顺序转化为一段视频，每一格对应一段连续的镜头，动作与构图与分镜保持一致；最终视频中不要包含文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/016",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "016",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/016/reference_image_01.png"
+        ],
+        "text_en": "Treat the provided grid as a shot list: advance the scene panel by panel, matching composition, action, and cuts. The final video must not contain any text overlays or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "以下图分镜为依据，按格子顺序推进画面，生成一段完整视频。构图、动作、镜头切换需与分镜一致；输出中不要保留任何文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/017",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "017",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/017/reference_image_01.png"
+        ],
+        "text_en": "Read the multi-panel storyboard and translate it into a full video, showing each cell in sequence and smoothly bridging the transitions. The output frames must not contain any text or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "阅读这张多宫格分镜后，将其转化为一段完整视频，依次呈现每一格的画面，并平滑处理它们之间的转场；输出画面中不得出现任何文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/018",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "018",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/018/reference_image_01.png"
+        ],
+        "text_en": "Read the multi-panel storyboard and translate it into a full video, showing each cell in sequence and smoothly bridging the transitions. The output frames must not contain any text or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "阅读这张多宫格分镜后，将其转化为一段完整视频，依次呈现每一格的画面，并平滑处理它们之间的转场；输出画面中不得出现任何文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/019",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "019",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/019/reference_image_01.png"
+        ],
+        "text_en": "Read the multi-panel storyboard and translate it into a full video, showing each cell in sequence and smoothly bridging the transitions. The output frames must not contain any text or timestamps. Additionally, strictly preserve the existing visual style, color palette, materials, and character appearance shown in the storyboard, keeping the whole video stylistically consistent with the reference grid. Naturally complete the continuous motion between panels.",
+        "text_cn": "阅读这张多宫格分镜后，将其转化为一段完整视频，依次呈现每一格的画面，并平滑处理它们之间的转场；输出画面中不得出现任何文字或时间戳。并自然补全各格之间的连续运动。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/020",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "020",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/020/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/021",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "021",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/021/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/022",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "022",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/022/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/023",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "023",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/023/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/024",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "024",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/024/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/025",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "025",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/025/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/026",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "026",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/026/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/027",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "027",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/027/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/028",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "028",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/028/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/030",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "030",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/030/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/031",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "031",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/031/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/032",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "032",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/032/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/033",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "033",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/033/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/034",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "034",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/034/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/035",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "035",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/035/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/036",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "036",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/036/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/037",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "037",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/037/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/038",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "038",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/038/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/039",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "039",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/039/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/040",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "040",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/040/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. Preserve the key story and action beats in panel-number order, and naturally complete the continuous motion between panels. Render the video in a cinematic live-action style with realistic photographic qualities. Characters and environments may be reasonably redesigned; exact character identity, facial features, clothing details, and panel composition do not need to match the sketch. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜生成连贯短视频。按照编号顺序保留关键剧情与动作拍点，并自然补全各格之间的连续运动。生成电影级实拍风格，呈现真实摄影质感。人物与场景可以合理重绘，不要求角色身份、五官、服装细节或构图与草稿精确一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/041",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "041",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/041/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. The reference defines only the key story, action stages, and their order; naturally complete the motion between panels. Character design, environment details, shot composition, and final visual style may be freely reimagined, with no requirement to match the character appearance or drawing style of the line-art storyboard. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜，生成连贯短视频。参考图只规定关键剧情、动作阶段与先后顺序，请自然补全各格之间的连续运动。人物设计、场景细节、镜头构图和最终视觉风格均可自由发挥，不要求与线稿中的角色外观或画面风格一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/042",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "042",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/042/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. The reference defines only the key story, action stages, and their order; naturally complete the motion between panels. Character design, environment details, shot composition, and final visual style may be freely reimagined, with no requirement to match the character appearance or drawing style of the line-art storyboard. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜，生成连贯短视频。参考图只规定关键剧情、动作阶段与先后顺序，请自然补全各格之间的连续运动。人物设计、场景细节、镜头构图和最终视觉风格均可自由发挥，不要求与线稿中的角色外观或画面风格一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/043",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "043",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/043/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. The reference defines only the key story, action stages, and their order; naturally complete the motion between panels. Character design, environment details, shot composition, and final visual style may be freely reimagined, with no requirement to match the character appearance or drawing style of the line-art storyboard. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜，生成连贯短视频。参考图只规定关键剧情、动作阶段与先后顺序，请自然补全各格之间的连续运动。人物设计、场景细节、镜头构图和最终视觉风格均可自由发挥，不要求与线稿中的角色外观或画面风格一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/044",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "044",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/044/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. The reference defines only the key story, action stages, and their order; naturally complete the motion between panels. Character design, environment details, shot composition, and final visual style may be freely reimagined, with no requirement to match the character appearance or drawing style of the line-art storyboard. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜，生成连贯短视频。参考图只规定关键剧情、动作阶段与先后顺序，请自然补全各格之间的连续运动。人物设计、场景细节、镜头构图和最终视觉风格均可自由发挥，不要求与线稿中的角色外观或画面风格一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/045",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "045",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/045/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. The reference defines only the key story, action stages, and their order; naturally complete the motion between panels. Character design, environment details, shot composition, and final visual style may be freely reimagined, with no requirement to match the character appearance or drawing style of the line-art storyboard. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜，生成连贯短视频。参考图只规定关键剧情、动作阶段与先后顺序，请自然补全各格之间的连续运动。人物设计、场景细节、镜头构图和最终视觉风格均可自由发挥，不要求与线稿中的角色外观或画面风格一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    },
+    {
+      "case_id": "multi_panel_storyboard/046",
+      "task_id": "multi_panel_storyboard",
+      "sample_id": "046",
+      "category": null,
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "narrative/multi_panel_storyboard/references/046/reference_image_01.png"
+        ],
+        "text_en": "Generate a coherent video from the input numbered multi-panel storyboard. The reference defines only the key story, action stages, and their order; naturally complete the motion between panels. Character design, environment details, shot composition, and final visual style may be freely reimagined, with no requirement to match the character appearance or drawing style of the line-art storyboard. Do not generate a grid, panel borders, panel numbers, captions, timestamps, watermarks, or extra explanatory text.",
+        "text_cn": "请根据输入的按顺序编号多宫格分镜，生成连贯短视频。参考图只规定关键剧情、动作阶段与先后顺序，请自然补全各格之间的连续运动。人物设计、场景细节、镜头构图和最终视觉风格均可自由发挥，不要求与线稿中的角色外观或画面风格一致。不要生成宫格、分格线、编号、字幕、时间戳、水印或画面外说明。"
+      }
+    }
+  ]
+}

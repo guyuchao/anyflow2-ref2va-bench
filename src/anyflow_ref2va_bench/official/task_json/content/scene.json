@@ -1,0 +1,433 @@
+{
+  "task_family": "Content",
+  "subtask": "Scene reference",
+  "path_base": "task_assets",
+  "sample_count": 25,
+  "samples": [
+    {
+      "case_id": "scene/001",
+      "task_id": "scene",
+      "sample_id": "001",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/001/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A black-haired man in a shirt printed with tropical leaves lies on the ground in pain, with blood at the corner of his mouth. Use a slightly shaky medium close-up.",
+        "text_cn": "参考图中的场景，生成一段视频：一名身穿印有热带植物叶片图案衬衫的黑发男子痛苦地倒在地上，嘴角有血迹，镜头中近景拍摄且略有晃动。"
+      }
+    },
+    {
+      "case_id": "scene/002",
+      "task_id": "scene",
+      "sample_id": "002",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/002/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A figure in a dark patterned robe and a tall white crown, with long white hair, walks slowly away from the camera from the left side of the frame into the distance. Keep the camera fixed at a low angle.",
+        "text_cn": "参考图中的场景，生成一段视频：一位身着深色暗纹长袍、头戴白色高冠、留着白色长发的人物背对镜头，从画面左侧缓缓走入深处，镜头保持固定仰视。"
+      }
+    },
+    {
+      "case_id": "scene/003",
+      "task_id": "scene",
+      "sample_id": "003",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/003/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: Two figures in flowing historical robes stand side by side, facing the right side of the frame as they speak quietly. The woman on the left wears a wide-sleeved red dress and looks solemn. The man on the right wears a gray-black robe, holds a long sword, and looks serious. Use a fixed medium shot.",
+        "text_cn": "参考图中的场景，生成一段视频：一男一女两名古装角色并排站立，面向画面右侧对话。左侧女子穿红色宽袖长裙，神情凝重；右侧男子穿灰黑色长袍，手持长剑，神情严肃。镜头采用固定机位中景。"
+      }
+    },
+    {
+      "case_id": "scene/004",
+      "task_id": "scene",
+      "sample_id": "004",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/004/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A young man with long silver-white hair and a blue ornamental crown stands still in a dark-blue historical costume with a large flowing cloak. Frame mainly his upper body, using subtle push-ins, pull-backs, and pans to capture his expression and bearing.",
+        "text_cn": "参考图中的场景，生成一段视频：一位留着银白长发、头戴蓝色发冠的年轻男性身穿深蓝色古装和宽大斗篷站立，镜头主要聚焦于人物上半身，通过轻微推拉和摇移展现其神态。"
+      }
+    },
+    {
+      "case_id": "scene/005",
+      "task_id": "scene",
+      "sample_id": "005",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/005/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: From a high-angle view, a man in a pink robe and red cap walks with his back to the camera from the right side of the frame toward the left.",
+        "text_cn": "参考图中的场景，生成一段视频：高机位俯拍视角下，一名身穿粉色长袍、头戴红色便帽的男性角色背对镜头，从画面右侧向左侧行走。"
+      }
+    },
+    {
+      "case_id": "scene/006",
+      "task_id": "scene",
+      "sample_id": "006",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/006/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A man and a woman in historical dress sit close together in relaxed poses. The woman in red nestles against the man, while the man in a blue-gray robe turns to look at her. Slowly pull back from a close shot; golden lightning and glowing particles appear during the second half.",
+        "text_cn": "参考图中的场景，生成一段视频：一男一女两位古装角色亲密相依而坐，女性身穿红袍依偎在男性身旁，男性身穿蓝灰长衫侧头看她，镜头从近景缓慢拉远，后半段出现金色闪电与粒子光效。"
+      }
+    },
+    {
+      "case_id": "scene/007",
+      "task_id": "scene",
+      "sample_id": "007",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/007/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A middle-aged man in a yellow-green Chinese-style stand-collar shirt, black trousers, and leather shoes begins seated on a sofa. He then stands, faces the camera, and speaks. Use a fixed medium shot.",
+        "text_cn": "参考图中的场景，生成一段视频：一位中年男性身穿黄绿色中式立领上衣搭配黑裤皮鞋，起初坐在沙发上，随后站起面向镜头说话，镜头采用固定机位中景视角。"
+      }
+    },
+    {
+      "case_id": "scene/008",
+      "task_id": "scene",
+      "sample_id": "008",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/008/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A young woman with long black curls, wearing a white lace off-the-shoulder dress, sits on a dark-brown leather sofa holding a white book. She smiles at the camera and then stands up.",
+        "text_cn": "参考图中的场景，生成一段视频：一位留着黑色长卷发、身穿白色蕾丝露肩连衣裙的年轻女性坐在图中沙发上，手中拿着一本白色的书，面带微笑看向镜头，随后起身站立。"
+      }
+    },
+    {
+      "case_id": "scene/009",
+      "task_id": "scene",
+      "sample_id": "009",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/009/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: An adult woman begins with her back to the camera, then slowly turns to face forward. She wears her black hair in an updo, a beige veiled hat, a dark-green floral cheongsam, a pearl necklace, and a jade bracelet. Keep the camera fixed.",
+        "text_cn": "参考图中的场景，生成一段视频：一位成年女性背对镜头站立，随后缓慢转身面向前方。她梳着黑色盘发，头戴米白色网纱礼帽，身穿深绿色底印花旗袍，佩戴珍珠项链和玉镯。镜头保持固定。"
+      }
+    },
+    {
+      "case_id": "scene/010",
+      "task_id": "scene",
+      "sample_id": "010",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/010/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: An older man in a black fedora, light-cyan stand-collar shirt, and dark-green Chinese-style vest first smiles to the side, then laughs heartily and leans forward to speak. Pan slightly to follow his movement.",
+        "text_cn": "参考图中的场景，生成一段视频：一位头戴黑色软呢礼帽、身穿浅青色立领长袖衬衫和深绿色中式对襟马甲的中老年男性先侧头微笑，随后开怀大笑并身体前倾交谈，镜头跟随人物动作轻微摇移。"
+      }
+    },
+    {
+      "case_id": "scene/011",
+      "task_id": "scene",
+      "sample_id": "011",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/011/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: In a medium shot, a young woman with long straight black hair sits on a sofa wearing a white suit. Looking slightly melancholy, she lowers her gaze and then turns subtly to one side, with her hands folded on her lap.",
+        "text_cn": "参考图中的场景，生成一段视频：中景镜头下，一位年轻女性坐在沙发上，她留着黑色长直发，身穿白色西装套装，神情略显忧郁，目光向下后微微侧转，双手交叠放在腿上。"
+      }
+    },
+    {
+      "case_id": "scene/012",
+      "task_id": "scene",
+      "sample_id": "012",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/012/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: Begin with a foreground close-up, then slowly pull back and tilt upward to reveal a woman in ornate black-and-gold Hanfu. She wears an elaborate golden phoenix coronet and dangling tassel earrings. Looking languid and thoughtful, she gently covers her mouth and nose with her right hand.",
+        "text_cn": "参考图中的场景，生成一段视频：镜头起始于前景特写，随后缓慢向后拉远并向上摇摄，逐渐展现出一位身着华丽黑金配色传统汉服的女性，她头戴繁复的金色凤冠，耳饰流苏垂坠，神情略显慵懒或沉思，右手轻掩口鼻。"
+      }
+    },
+    {
+      "case_id": "scene/013",
+      "task_id": "scene",
+      "sample_id": "013",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/013/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A young man in a dark-blue suit interacts with a young woman in a light-pink shirt. She offers him a plush toy, and he reaches out to take it. Use a fixed medium shot.",
+        "text_cn": "参考图中的场景，生成一段视频：一位穿深蓝色西装的年轻男性与一位穿浅粉色衬衫的年轻女性互动，女性将毛绒玩偶递给男性，男性伸手准备接过，镜头采用中景固定视角。"
+      }
+    },
+    {
+      "case_id": "scene/014",
+      "task_id": "scene",
+      "sample_id": "014",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/014/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A young man in a green polo shirt speaks with a middle-aged man in a beige uniform. The young man then anxiously answers a red mobile phone and runs out of the frame. Use a fixed medium shot.",
+        "text_cn": "参考图中的场景，生成一段视频：一名穿绿色Polo衫的年轻男子与一名穿米色制服的中年男子交谈，随后年轻男子焦急地接听红色手机并跑离画面，镜头固定中景。"
+      }
+    },
+    {
+      "case_id": "scene/015",
+      "task_id": "scene",
+      "sample_id": "015",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/015/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A young woman with short black hair, wearing a dark-red hoodie, red scarf, and green backpack, turns from facing away to face the camera. She looks up at the sky with a calm, thoughtful expression. Use a medium shot.",
+        "text_cn": "参考图中的场景，生成一段视频：一位留着黑色短发、身穿深红色连帽卫衣、围着红色围巾、背着绿色双肩包的年轻女性，从背对镜头转身面向镜头，抬头仰望天空，神情平静略带思索，镜头采用中景拍摄。"
+      }
+    },
+    {
+      "case_id": "scene/016",
+      "task_id": "scene",
+      "sample_id": "016",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/016/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: In a Japanese cel-shaded scene, show a close-up of an adult man with black hair and a goatee, wearing a white shirt and purple tie. His expression gradually changes from a stern sideways glance to a confident smile. Keep the camera fixed on his face.",
+        "text_cn": "参考图中的场景，生成一段视频：在日系赛璐璐风格的场景中，一位黑发山羊胡、穿白衬衫系紫领带的成年男性近景特写，表情从严肃斜视逐渐转为自信微笑，镜头固定聚焦其面部。"
+      }
+    },
+    {
+      "case_id": "scene/017",
+      "task_id": "scene",
+      "sample_id": "017",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/017/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A pink-haired woman in purple stands on the left, with a man in red behind her and a goggle-wearing reindeer on the right. A huge blue-skinned man in a Hawaiian shirt then appears in the center, laughing and speaking. Keep the camera fixed.",
+        "text_cn": "参考图中的场景，生成一段视频：左侧站着粉发紫衣女性，身后有红衣男性，右侧有戴护目镜的驯鹿，随后中央出现一位体型巨大、蓝肤黑发、穿夏威夷衬衫的男性大笑说话，镜头固定。"
+      }
+    },
+    {
+      "case_id": "scene/018",
+      "task_id": "scene",
+      "sample_id": "018",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/018/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: Three girls in white stand-collar tracksuits stand together. The girl on the left turns toward the center. The girl in the middle has a small white animal on her head, raises both fists before her chest, and shifts from surprise to a smile. The girl with glasses on the right watches her seriously. Keep the camera fixed on their upper bodies and faces.",
+        "text_cn": "参考图中的场景，生成一段视频：三位身穿白色立领运动服的少女站立。左侧少女侧身面向中间；中间少女头顶白色小动物，双手握拳置于胸前，表情由惊讶转为微笑；右侧戴眼镜少女神情严肃注视中间。镜头固定，聚焦上半身与面部。"
+      }
+    },
+    {
+      "case_id": "scene/019",
+      "task_id": "scene",
+      "sample_id": "019",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/019/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: In a fixed medium shot, a middle-aged man in a yellow polo shirt holds a plate and serving tongs as he prepares to serve food, while three other people sit around the table.",
+        "text_cn": "参考图中的场景，生成一段视频：中景固定镜头下，一位穿黄色Polo衫的中年男子手持餐盘和夹子准备分餐，餐桌旁坐着另外三位人物。"
+      }
+    },
+    {
+      "case_id": "scene/020",
+      "task_id": "scene",
+      "sample_id": "020",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/020/reference_image_01.png"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A young woman with long black hair stands with a solemn expression. She wears a beige knit sweater and blue jeans, pulls a dark-blue rolling suitcase with her right hand, and carries a large black garbage bag in her left hand.",
+        "text_cn": "参考图中的场景，生成一段视频：一位留着黑色长发的年轻女性站立，神情凝重。她身穿米色针织毛衣和蓝色牛仔裤，右手拉着深蓝色拉杆行李箱，左手提着黑色大垃圾袋。"
+      }
+    },
+    {
+      "case_id": "scene/021",
+      "task_id": "scene",
+      "sample_id": "021",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/021/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A blonde girl in a red-and-white sailor uniform begins with her back to the camera, then turns to reveal a melancholy profile. In the background, a bandaged black-haired boy sleeps in a hospital bed. Gently pan and adjust the framing to follow the girl's movement.",
+        "text_cn": "参考图中的场景，生成一段视频：一位身穿红白水手服的金发少女背对镜头站立，随后转身露出忧郁的侧脸，背景中一位缠着绷带的黑发少年躺在病床上沉睡，镜头跟随少女动作轻微摇移和推拉。"
+      }
+    },
+    {
+      "case_id": "scene/022",
+      "task_id": "scene",
+      "sample_id": "022",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/022/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A boy in historical dress on the left changes from a smile to hearty laughter, while a girl with double buns on the right clasps her hands before her chest and looks worried. Keep the camera fixed.",
+        "text_cn": "参考图中的场景，生成一段视频：左侧身穿古装的男孩表情从微笑转变为开怀大笑，右侧梳双丸子头的女孩双手合十置于胸前，表情担忧，镜头保持固定。"
+      }
+    },
+    {
+      "case_id": "scene/023",
+      "task_id": "scene",
+      "sample_id": "023",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/023/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: In a medium shot, a middle-aged woman with short dark-brown curls, wearing a beige floral short-sleeved top and a light-pink apron, furrows her brow with a confused and worried expression.",
+        "text_cn": "参考图中的场景，生成一段视频：一位留着深褐色短卷发、身穿米色碎花短袖和浅粉色围裙的中年女性眉头微蹙，表情困惑且担忧，镜头采用中景拍摄。"
+      }
+    },
+    {
+      "case_id": "scene/024",
+      "task_id": "scene",
+      "sample_id": "024",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/024/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: A woman on the left, wearing a light-gray suit and hat, shifts between a serious expression and a smile. A woman on the right, wearing a floral dress and holding a fur coat, smiles. Use subtle push-ins, pull-backs, and angle changes between the two women.",
+        "text_cn": "参考图中的场景，生成一段视频：左侧身穿浅灰色套装、戴礼帽的女性神情在严肃与微笑间转换，右侧身穿花卉连衣裙的女性抱着皮草大衣面带微笑，镜头在两人间轻微推拉和调整角度。"
+      }
+    },
+    {
+      "case_id": "scene/025",
+      "task_id": "scene",
+      "sample_id": "025",
+      "category": "Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/scene/references/025/reference_image_01.jpg"
+        ],
+        "text_en": "Use the reference image only as a scene reference. Generate a video depicting the following: In a Japanese cel-style 2D animation, a light-purple-haired woman on the left looks surprised and concerned. A light-blue-haired woman on the right leans against her, then raises her head, smiles toward the camera, and speaks. Keep the framing steady on their upper bodies.",
+        "text_cn": "参考图中的场景，生成一段视频：在日系赛璐璐风格的二维动画中，左侧淡紫发女性表情惊讶关切，右侧浅蓝发女性靠在她身上，随后抬起头面带微笑看向镜头说话，镜头平稳聚焦于两人的上半身。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "format_version": 1,
+  "created_at": "2026-10-26T04:48:37.552796+00:00",
+  "repo_id": "wxli318/OmniVBench",
+  "repo_type": "dataset",
+  "namespace": "evaluation/VQ",
+  "purpose": "Unmodified third-party evaluator dependencies",
+  "score_normalization": {
+    "version": "full_scale_percentage_v1",
+    "formulas": {
+      "technical": "100*sigmoid((raw-0.1107)/0.07355)",
+      "aesthetic": "raw*10",
+      "physics": "raw*20",
+      "vq": "(technical_100+aesthetic_100+physics_100)/3"
+    },
+    "native_ranges": {
+      "aesthetic": [
+        1,
+        10
+      ],
+      "physics": [
+        1,
+        5
+      ]
+    },
+    "component_score_ranges": {
+      "technical": [
+        0,
+        100
+      ],
+      "aesthetic": [
+        10,
+        100
+      ],
+      "physics": [
+        20,
+        100
+      ]
+    },
+    "multipliers": {
+      "aesthetic": 10,
+      "physics": 20
+    },
+    "out_of_range_policy": "Reject out-of-range raw scores; no clamping or substitute scores",
+    "aggregation": "Convert each video, average the three components equally, then average videos per model",
+    "provenance": "User-selected full-scale conversion; technical reuses official DOVER calibration for DOVER++"
+  },
+  "groups": {
+    "dover": {
+      "component": "technical",
+      "repo_id": "teowu/DOVER",
+      "revision": "841d2f90f8ed5e30e7d60213fd6b4354fd56b06c",
+      "model_card_license": "mit",
+      "local_prefix": "",
+      "files": [
+        "DOVER_plus_plus.pth"
+      ]
+    },
+    "aesthetic_head": {
+      "component": "aesthetic",
+      "repo_id": "discus0434/aesthetic-predictor-v2-5",
+      "revision": "c0e15567fa61252cbff43d70c49a8bd27202ca9a",
+      "repository_license": "agpl-3.0",
+      "local_prefix": "",
+      "files": [
+        "aesthetic_predictor_v2_5.pth"
+      ]
+    },
+    "siglip": {
+      "component": "aesthetic",
+      "repo_id": "google/siglip-so400m-patch14-384",
+      "revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+      "model_card_license": "apache-2.0",
+      "local_prefix": "siglip-so400m-patch14-384"
+    },
+    "unifiedreward_qwen35_9b": {
+      "component": "physics",
+      "repo_id": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "model_card_license": "mit",
+      "base_model": "Qwen/Qwen3.5-9B",
+      "base_model_card_license": "apache-2.0",
+      "local_prefix": "UnifiedReward-2.0-qwen35-9b",
+      "files": [
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model.safetensors",
+        "processor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ]
+    }
+  },
+  "file_count": 17,
+  "total_bytes": 22597348529,
+  "files": [
+    {
+      "path": "weights/DOVER_plus_plus.pth",
+      "path_in_repo": "evaluation/VQ/weights/DOVER_plus_plus.pth",
+      "component": "technical",
+      "source_group": "dover",
+      "size_bytes": 239825542,
+      "upstream_repo": "teowu/DOVER",
+      "upstream_revision": "841d2f90f8ed5e30e7d60213fd6b4354fd56b06c",
+      "upstream_path": "DOVER_plus_plus.pth",
+      "upstream_url": "https://huggingface.co/teowu/DOVER/blob/841d2f90f8ed5e30e7d60213fd6b4354fd56b06c/DOVER_plus_plus.pth"
+    },
+    {
+      "path": "weights/UnifiedReward-2.0-qwen35-9b/README.md",
+      "path_in_repo": "evaluation/VQ/weights/UnifiedReward-2.0-qwen35-9b/README.md",
+      "component": "physics",
+      "source_group": "unifiedreward_qwen35_9b",
+      "size_bytes": 2729,
+      "upstream_repo": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "upstream_revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "upstream_path": "README.md",
+      "upstream_url": "https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b/blob/f01548b009741e12ff9817ed91dba94701ed9579/README.md"
+    },
+    {
+      "path": "weights/UnifiedReward-2.0-qwen35-9b/chat_template.jinja",
+      "path_in_repo": "evaluation/VQ/weights/UnifiedReward-2.0-qwen35-9b/chat_template.jinja",
+      "component": "physics",
+      "source_group": "unifiedreward_qwen35_9b",
+      "size_bytes": 7756,
+      "upstream_repo": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "upstream_revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "upstream_path": "chat_template.jinja",
+      "upstream_url": "https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b/blob/f01548b009741e12ff9817ed91dba94701ed9579/chat_template.jinja"
+    },
+    {
+      "path": "weights/UnifiedReward-2.0-qwen35-9b/config.json",
+      "path_in_repo": "evaluation/VQ/weights/UnifiedReward-2.0-qwen35-9b/config.json",
+      "component": "physics",
+      "source_group": "unifiedreward_qwen35_9b",
+      "size_bytes": 2927,
+      "upstream_repo": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "upstream_revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "upstream_path": "config.json",
+      "upstream_url": "https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b/blob/f01548b009741e12ff9817ed91dba94701ed9579/config.json"
+    },
+    {
+      "path": "weights/UnifiedReward-2.0-qwen35-9b/generation_config.json",
+      "path_in_repo": "evaluation/VQ/weights/UnifiedReward-2.0-qwen35-9b/generation_config.json",
+      "component": "physics",
+      "source_group": "unifiedreward_qwen35_9b",
+      "size_bytes": 168,
+      "upstream_repo": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "upstream_revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "upstream_path": "generation_config.json",
+      "upstream_url": "https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b/blob/f01548b009741e12ff9817ed91dba94701ed9579/generation_config.json"
+    },
+    {
+      "path": "weights/UnifiedReward-2.0-qwen35-9b/model.safetensors",
+      "path_in_repo": "evaluation/VQ/weights/UnifiedReward-2.0-qwen35-9b/model.safetensors",
+      "component": "physics",
+      "source_group": "unifiedreward_qwen35_9b",
+      "size_bytes": 18819722392,
+      "upstream_repo": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "upstream_revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "upstream_path": "model.safetensors",
+      "upstream_url": "https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b/blob/f01548b009741e12ff9817ed91dba94701ed9579/model.safetensors"
+    },
+    {
+      "path": "weights/UnifiedReward-2.0-qwen35-9b/processor_config.json",
+      "path_in_repo": "evaluation/VQ/weights/UnifiedReward-2.0-qwen35-9b/processor_config.json",
+      "component": "physics",
+      "source_group": "unifiedreward_qwen35_9b",
+      "size_bytes": 1300,
+      "upstream_repo": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "upstream_revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "upstream_path": "processor_config.json",
+      "upstream_url": "https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b/blob/f01548b009741e12ff9817ed91dba94701ed9579/processor_config.json"
+    },
+    {
+      "path": "weights/UnifiedReward-2.0-qwen35-9b/tokenizer.json",
+      "path_in_repo": "evaluation/VQ/weights/UnifiedReward-2.0-qwen35-9b/tokenizer.json",
+      "component": "physics",
+      "source_group": "unifiedreward_qwen35_9b",
+      "size_bytes": 19989343,
+      "upstream_repo": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "upstream_revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "upstream_path": "tokenizer.json",
+      "upstream_url": "https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b/blob/f01548b009741e12ff9817ed91dba94701ed9579/tokenizer.json"
+    },
+    {
+      "path": "weights/UnifiedReward-2.0-qwen35-9b/tokenizer_config.json",
+      "path_in_repo": "evaluation/VQ/weights/UnifiedReward-2.0-qwen35-9b/tokenizer_config.json",
+      "component": "physics",
+      "source_group": "unifiedreward_qwen35_9b",
+      "size_bytes": 1163,
+      "upstream_repo": "CodeGoat24/UnifiedReward-2.0-qwen35-9b",
+      "upstream_revision": "f01548b009741e12ff9817ed91dba94701ed9579",
+      "upstream_path": "tokenizer_config.json",
+      "upstream_url": "https://huggingface.co/CodeGoat24/UnifiedReward-2.0-qwen35-9b/blob/f01548b009741e12ff9817ed91dba94701ed9579/tokenizer_config.json"
+    },
+    {
+      "path": "weights/aesthetic_predictor_v2_5.pth",
+      "path_in_repo": "evaluation/VQ/weights/aesthetic_predictor_v2_5.pth",
+      "component": "aesthetic",
+      "source_group": "aesthetic_head",
+      "size_bytes": 2644834,
+      "upstream_repo": "discus0434/aesthetic-predictor-v2-5",
+      "upstream_revision": "c0e15567fa61252cbff43d70c49a8bd27202ca9a",
+      "upstream_path": "models/aesthetic_predictor_v2_5.pth",
+      "upstream_url": "https://github.com/discus0434/aesthetic-predictor-v2-5/blob/c0e15567fa61252cbff43d70c49a8bd27202ca9a/models/aesthetic_predictor_v2_5.pth"
+    },
+    {
+      "path": "weights/siglip-so400m-patch14-384/config.json",
+      "path_in_repo": "evaluation/VQ/weights/siglip-so400m-patch14-384/config.json",
+      "component": "aesthetic",
+      "source_group": "siglip",
+      "size_bytes": 576,
+      "upstream_repo": "google/siglip-so400m-patch14-384",
+      "upstream_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+      "upstream_path": "config.json",
+      "upstream_url": "https://huggingface.co/google/siglip-so400m-patch14-384/blob/9fdffc58afc957d1a03a25b10dba0329ab15c2a3/config.json"
+    },
+    {
+      "path": "weights/siglip-so400m-patch14-384/model.safetensors",
+      "path_in_repo": "evaluation/VQ/weights/siglip-so400m-patch14-384/model.safetensors",
+      "component": "aesthetic",
+      "source_group": "siglip",
+      "size_bytes": 3511950624,
+      "upstream_repo": "google/siglip-so400m-patch14-384",
+      "upstream_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+      "upstream_path": "model.safetensors",
+      "upstream_url": "https://huggingface.co/google/siglip-so400m-patch14-384/blob/9fdffc58afc957d1a03a25b10dba0329ab15c2a3/model.safetensors"
+    },
+    {
+      "path": "weights/siglip-so400m-patch14-384/preprocessor_config.json",
+      "path_in_repo": "evaluation/VQ/weights/siglip-so400m-patch14-384/preprocessor_config.json",
+      "component": "aesthetic",
+      "source_group": "siglip",
+      "size_bytes": 368,
+      "upstream_repo": "google/siglip-so400m-patch14-384",
+      "upstream_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+      "upstream_path": "preprocessor_config.json",
+      "upstream_url": "https://huggingface.co/google/siglip-so400m-patch14-384/blob/9fdffc58afc957d1a03a25b10dba0329ab15c2a3/preprocessor_config.json"
+    },
+    {
+      "path": "weights/siglip-so400m-patch14-384/special_tokens_map.json",
+      "path_in_repo": "evaluation/VQ/weights/siglip-so400m-patch14-384/special_tokens_map.json",
+      "component": "aesthetic",
+      "source_group": "siglip",
+      "size_bytes": 409,
+      "upstream_repo": "google/siglip-so400m-patch14-384",
+      "upstream_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+      "upstream_path": "special_tokens_map.json",
+      "upstream_url": "https://huggingface.co/google/siglip-so400m-patch14-384/blob/9fdffc58afc957d1a03a25b10dba0329ab15c2a3/special_tokens_map.json"
+    },
+    {
+      "path": "weights/siglip-so400m-patch14-384/spiece.model",
+      "path_in_repo": "evaluation/VQ/weights/siglip-so400m-patch14-384/spiece.model",
+      "component": "aesthetic",
+      "source_group": "siglip",
+      "size_bytes": 798330,
+      "upstream_repo": "google/siglip-so400m-patch14-384",
+      "upstream_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+      "upstream_path": "spiece.model",
+      "upstream_url": "https://huggingface.co/google/siglip-so400m-patch14-384/blob/9fdffc58afc957d1a03a25b10dba0329ab15c2a3/spiece.model"
+    },
+    {
+      "path": "weights/siglip-so400m-patch14-384/tokenizer.json",
+      "path_in_repo": "evaluation/VQ/weights/siglip-so400m-patch14-384/tokenizer.json",
+      "component": "aesthetic",
+      "source_group": "siglip",
+      "size_bytes": 2399357,
+      "upstream_repo": "google/siglip-so400m-patch14-384",
+      "upstream_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+      "upstream_path": "tokenizer.json",
+      "upstream_url": "https://huggingface.co/google/siglip-so400m-patch14-384/blob/9fdffc58afc957d1a03a25b10dba0329ab15c2a3/tokenizer.json"
+    },
+    {
+      "path": "weights/siglip-so400m-patch14-384/tokenizer_config.json",
+      "path_in_repo": "evaluation/VQ/weights/siglip-so400m-patch14-384/tokenizer_config.json",
+      "component": "aesthetic",
+      "source_group": "siglip",
+      "size_bytes": 711,
+      "upstream_repo": "google/siglip-so400m-patch14-384",
+      "upstream_revision": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+      "upstream_path": "tokenizer_config.json",
+      "upstream_url": "https://huggingface.co/google/siglip-so400m-patch14-384/blob/9fdffc58afc957d1a03a25b10dba0329ab15c2a3/tokenizer_config.json"
+    }
+  ]
+}

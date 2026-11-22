@@ -1,0 +1,1083 @@
+{
+  "task_family": "Style",
+  "subtask": "Style reference",
+  "path_base": "task_assets",
+  "sample_count": 43,
+  "samples": [
+    {
+      "case_id": "style_reference/001",
+      "task_id": "style_reference",
+      "sample_id": "001",
+      "category": "东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/001/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: On a busy airport apron, a large passenger aircraft taxis slowly toward a boarding bridge while ground-service vehicles travel along marked lanes and a marshaller stands inside the safety zone guiding the aircraft with illuminated wands. A medium-wide tracking shot moves steadily alongside the aircraft, with soft overcast daylight reflected across the glass facade of the distant terminal.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：繁忙的机场停机坪上，一架大型客机缓缓滑向登机廊桥，地勤车辆沿标线穿行，一名引导员站在安全区内挥动发光指挥棒。镜头以中远景平稳横向跟拍客机，远处航站楼的玻璃幕墙映出阴天柔光。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/002",
+      "task_id": "style_reference",
+      "sample_id": "002",
+      "category": "东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/002/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Inside a modern indoor skatepark, a young skateboarder accelerates toward a ramp, launches into the air, completes a full rotation, and lands smoothly while two companions watch from beside the course. A wide tracking shot moves from left to right in real time, following the skateboarder's complete trajectory under bright overhead lights.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：现代室内滑板馆中，一名年轻滑板运动员加速冲向坡道，腾空完成一周旋转后平稳落地，两名同伴站在赛道旁观看。镜头以广角从左向右横向跟拍滑板运动员的完整运动轨迹，画面保持实时速度，明亮顶灯均匀照亮场地。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/003",
+      "task_id": "style_reference",
+      "sample_id": "003",
+      "category": "东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/003/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: In a modern electronics repair studio, a young engineer sits at a workbench and uses precision tweezers to adjust a component on a compact drone circuit board. A close-up dolly-in moves slowly toward the circuit board and the engineer's hands, while cool desk-lamp light illuminates the tools and shallow depth of field softens the monitor and shelves in the background.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：现代电子维修工作室内，一名年轻工程师坐在工作台前，用精密镊子调整小型无人机电路板上的元件。镜头以近景缓缓推向电路板和工程师的双手，冷调台灯照亮桌面工具，浅景深虚化后方的显示器与置物架。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/004",
+      "task_id": "style_reference",
+      "sample_id": "004",
+      "category": "数字艺术",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/004/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Between gobi dunes glowing crimson at dusk a Silk-Road caravan leads several silk-laden camels toward a distant oasis, a merchant banner rippling above them in a slow warm breeze. An extreme-wide-shot truck slides sideways parallel to the procession in real-time, golden-hour rim light raking across each camel's silhouette while faraway mountain ridges fade into warm dusty haze along the far horizon.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：夕阳染红的戈壁沙丘之间一支西域商队牵引数只满载丝绸的骆驼徐徐向远方绿洲行进，商号旗在暖风里缓缓翻飞。镜头以极远景 truck 平行于队伍侧向平移，金黄夕照斜切每一峰驼影，远山轮廓在低角度暖光里逐渐隐入昏黄天际。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/005",
+      "task_id": "style_reference",
+      "sample_id": "005",
+      "category": "材质艺术",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/005/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: At a bustling Spring-Festival temple fair a dragon-and-lion dance troupe surges beneath a stone village archway, the dragon body writhing and the lion's head shaking side to side, children racing alongside waving long lantern poles. A wide-shot crane descends from the eaves down across the arch in real-time, strings of red lanterns swaying in warm dusk glow along every rooftop.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：热闹春节庙会中一支舞龙舞狮队伍正穿过村口石牌坊，龙身翻腾狮头摇摆，两旁孩童举着长杆灯笼追跑欢闹。镜头以广角 crane 自屋檐高处向下俯扫经过牌坊，成串大红灯笼在暮色暖光中晃动，画面节奏保持实时。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/006",
+      "task_id": "style_reference",
+      "sample_id": "006",
+      "category": "东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/006/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: On the lunar surface an astronaut in a bulky pressure suit stands motionless holding a mission flagpole, while Earth rises with extreme slowness on the pitch-black horizon and distant rocket exhaust smoke drifts sideways in a long white streak across the vacuum. A mid-shot static frame holds the composition rigid in slow-motion pacing, harsh unfiltered sidelight from the sun carving his silhouette into a razor edge.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：月球表面一位穿臃肿加压服的宇航员静立不动，右手扶着一根太空插旗；远处地球在漆黑星空里极缓地升起，一枚火箭余烟被真空拉成侧向飘散的白线。镜头保持中景 static 完全不动，硬边侧向阳光把宇航员剪影切得锋利。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/007",
+      "task_id": "style_reference",
+      "sample_id": "007",
+      "category": "手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/007/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A hushed Japanese zen garden holds moss-covered stones nestled among raked concentric sand patterns; a single cherry-blossom branch drifts almost imperceptibly into the upper-right frame while a stone lantern stands mirrored in a still reflecting pool. A wide-shot pan sweeps slowly right-to-left across the whole garden in real-time, soft overcast daylight keeping every furrow of raked sand evenly lit and shadowless.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：静谧的日式枯山水庭园里几块青苔覆石与耙痕沙纹相映成禅意，一枝樱花自右上方极慢地垂入画面，池边石灯笼静立倒映水中。镜头以广角 pan 从右至左缓慢横扫过整个庭园，柔和的散射日光让每一道沙痕纹路都保持均匀曝光。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/008",
+      "task_id": "style_reference",
+      "sample_id": "008",
+      "category": "手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/008/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Atop a field of urban ruins a towering heavy-armored mech warrior stands with valves on its chestplate blasting jets of white steam, its right arm raised and drawing back to slam down, a broken elevated highway sagging behind it. A wide-shot tilt lifts from cracked bricks at ground level up to its visor in real-time, cold smoke-diffused backlight cutting through billowing vapor to trace the metal edges of its armor.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：城市废墟之上一台高大重装机甲战士屹立，胸口装甲阀口正猛烈喷射白色蒸汽，右臂高举蓄势将砸下；断裂高架公路在其身后倾颓。镜头以广角 tilt 自地面碎砖仰起，逐渐升到面罩高度，冷调背光穿过升腾烟雾勾出机甲金属边缘。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/009",
+      "task_id": "style_reference",
+      "sample_id": "009",
+      "category": "手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/009/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Beside a football pitch, a transparent beer mug filled with amber beer rests on a waist-high railing while players sprint and pass the ball in the background. A medium shot slowly orbits halfway around the mug, keeping it in the foreground while revealing more of the match and stands. The foam trembles slightly, condensation slides down the glass, and cool stadium floodlights illuminate the field.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：足球场边，一只盛满琥珀色啤酒的透明啤酒杯放在齐腰高的栏杆上，背景中的球员正在奔跑传球。镜头以中景缓慢环绕啤酒杯半圈，始终将酒杯保持在前景，同时逐渐带出球场与看台。泡沫轻微晃动，冷凝水沿杯壁滑落，球场灯光均匀照亮草地。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/010",
+      "task_id": "style_reference",
+      "sample_id": "010",
+      "category": "手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/010/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Deep in outer space a ring-shaped rotating station spins slowly around its own axis against the pitch-black void, two astronauts on tethers drift outside repairing solar panels, tools and cables swaying weightlessly in slow-motion. An extreme-wide-shot roll turns the camera along its optical axis in sync with the station's rotation, a huge purple gas giant filling the lower corner while distant sun rim-light traces the metal hull.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：太空深处一座环形轮转空间站围绕自身轴心极缓旋转，两位宇航员系着安全绳漂浮舱外维修外壁太阳能板，工具与线缆在真空中缓慢摆动。镜头以极远景 roll 顺着空间站转动方向沿光轴旋转，紫色气态巨行星占据画幅下角，远方恒星硬边缘光勾出金属轮廓。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/011",
+      "task_id": "style_reference",
+      "sample_id": "011",
+      "category": "手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/011/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: On a rocky coastline still shrouded in dawn mist a solitary lighthouse stands tall, a pair of seagulls glide low across grey-blue rolling waves while a fishing boat returns slowly on the far horizon toward port. A wide-shot dolly-out pulls back from the lighthouse base in real-time, gradually revealing the full mist-drenched shoreline and outer reefs, soft backlight bleeding through the fog with deep focus holding every plane sharp.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：晨雾未散的礁石海岸上一座灯塔孤然屹立，一对海鸥低掠灰蓝浪面，远处地平线上一艘归港渔船正缓缓驶近港口。镜头以广角 dolly-out 从灯塔基座缓缓后拉，逐渐揭出整片湿润海雾与礁石全貌，柔和背光从雾层后透出，深景深保持前后景清晰。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/012",
+      "task_id": "style_reference",
+      "sample_id": "012",
+      "category": "手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/012/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: In a carpeted living room, a longhaired Persian cat pushes forward into a full stretch, front paws straightening and back arching high, with a ball of yarn, an old newspaper, and a half-open book scattered across the rug. A medium-shot zoom-in moves slowly toward the fluffy tips of the cat's back fur in real time, while shallow depth of field softens the objects behind it.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：铺着厚地毯的客厅里，一只长毛波斯猫舒展身体伸懒腰，前爪伸直、脊背拱起，脚边散落着毛线球、旧报纸和半掩的书。镜头以中景缓缓变焦推近猫背蓬松的毛尖，浅景深虚化后方杂物。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/013",
+      "task_id": "style_reference",
+      "sample_id": "013",
+      "category": "手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/013/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: In a dining room, an adult woman sits at a table and uses a fork to cut a small piece from a cake. A small bird perches on the back of the neighboring chair and tilts its head toward her. A white plate and a glass of water rest on the table. The camera remains completely static in a medium shot, and the actions unfold at real-time speed under even indoor light.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：餐厅内，一位成年女性坐在桌旁，用叉子从蛋糕上切下一小块。一只小鸟停在相邻椅子的椅背上，歪头看向她，桌上放着白色餐盘和一杯清水。镜头保持中景固定不动，动作以真实速度进行，室内光线均匀。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/014",
+      "task_id": "style_reference",
+      "sample_id": "014",
+      "category": "手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/014/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Amid furious seas a wooden sailing ship tilts dangerously through towering breaking waves, several sailors on the mast clinging to the rigging for dear life as their bodies swing with each roll, a flash of lightning splitting churning storm clouds on the far horizon. A wide-shot handheld camera lurches and pitches in real-time to mimic a deck-level view, each lightning strike throwing hard-edged backlight that carves the ship and rigging into stark silhouette.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：狂风怒海之中一艘木帆船倾斜穿越巨浪，桅杆上数名水手死死抓紧绳索身体随船身剧烈摇晃，远方天际线一抹雷电劈开翻涌阴云。镜头以广角 handheld 剧烈晃动模拟风暴中的甲板视角，闪电瞬间打出硬边逆光把船身与桅索勾成剪影。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/015",
+      "task_id": "style_reference",
+      "sample_id": "015",
+      "category": "日系动漫",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/015/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A slow medium dolly-in pushes toward a white-haired grandmother in a linen apron before her vine-covered wooden cottage, cradling a shallow honey dish while a swarm of bumblebees hovers and settles on its rim at a gentle six-flap cadence, ochre-gold dusk clouds drifting steadily overhead at real-time pace, sunflower fields rippling in the warm evening breeze, warm rim light flickering through the vines onto her shoulder.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景推轨镜头缓慢推向系亚麻围裙的白发老奶奶，她在藤蔓木屋前捧起蜂蜜浅盘引一群绕飞蜜蜂盘旋降落，蜜蜂翅膀以每秒六至八次的低频微扇环飞，暮色橙金云霞在天边以真实速度缓缓流动，远处向日葵田在暖风里轻轻起伏，暖侧逆光穿过藤蔓在她肩上跳动。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/016",
+      "task_id": "style_reference",
+      "sample_id": "016",
+      "category": "日系动漫",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/016/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A wide-shot pedestal-down descends slowly from a rain-slick tower facade toward the corner 24-hour convenience store below, fluorescent tubes flickering at 60Hz micro-strobe, neon signage reflected on wet asphalt rippling in slow-motion concentric waves, an elevated train streaking diagonally across the upper frame at real-time speed, cyan-magenta storm clouds churning above the skyline, hyper-detailed god-rays slicing through onto the puddled ground and glass shopfront.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：广角俯降镜头，机位从潮湿高楼玻璃缓缓下沉至街角24小时便利店门前，白炽灯管以60赫兹频率微微闪烁，霓虹招牌倒影在积水面上呈慢速涟漪扩散，一列高架电车从画面右上以真实速度斜掠而过，青紫色雨云在天穹翻涌，云隙光斜插湿滑柏油路面。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/017",
+      "task_id": "style_reference",
+      "sample_id": "017",
+      "category": "日系动漫",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/017/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A slow close-up orbit circles a university-age couple beside a floor-to-ceiling library window as the boy gently presses a tiny silver-bell charm into her open palm, the bell swaying with minute pendulum shimmer, pastel seaside sunset climbing outside at real-time cadence, folded paper cranes spinning ultra-slowly in a soft AC draft above the desk, dreamy bokeh sparkles drifting around both figures, soft rim glow tracing their profiles.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：近景轨道环绕镜头以缓速绕行一对靠落地窗对视的大学生情侣，男生轻缓将一枚银铃挂饰放入女生手心，铃铛以微幅摆动泛出微光，窗外粉紫霞光以真实速度渐次爬升，桌上纸鹤被空调气流托起以极慢转速旋绕，柔焦光斑在两人周围漂散。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/018",
+      "task_id": "style_reference",
+      "sample_id": "018",
+      "category": "日系动漫",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/018/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A static medium shot frames a young man seated beside a desk, leaning forward to observe a green caterpillar crawling slowly along a pencil. He places one open hand beside the pencil and waits without touching it while the caterpillar raises the front of its body and continues forward. The movement unfolds at real-time speed under soft, even indoor light.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景静止机位拍摄一名坐在书桌旁的年轻男生，他俯身观察一条绿色毛毛虫沿铅笔缓慢爬行。男生把张开的手掌放在铅笔旁边，保持不动且不触碰毛毛虫；毛毛虫抬起身体前端后继续向前。动作以真实速度进行，室内光线柔和均匀。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/019",
+      "task_id": "style_reference",
+      "sample_id": "019",
+      "category": "欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/019/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A medium-shot lateral track follows a quadcopter delivery drone at fast-motion pace as it weaves through a neon skyscraper canyon, rotor blades blurring at high frequency, chassis mirroring magenta and cyan holographic barcodes, a giant holographic koi swimming across the wet asphalt below at real-time drift, raindrops streaking down the foreground at accelerated speed, cold-warm neon rim light alternating on the fuselage.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景跟踪镜头以三倍加速节奏并行追随一台四轴外卖无人机穿越霓虹高楼峡谷，机臂螺旋桨在高频下运动模糊，机身金属倒映紫红激光条码，全息鲤鱼广告在下方湿滑街面以真实动态游动，雨滴自上而下高速划过前景，冷暖霓虹夹光在机身两侧交替扫过。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/020",
+      "task_id": "style_reference",
+      "sample_id": "020",
+      "category": "欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/020/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Inside a modern badminton court, two adult players exchange a rapid rally. A medium-shot whip-pan repeatedly switches left and right to follow the shuttlecock as it crosses the net, briefly settling on each player at the moment of contact. The movement remains fast but natural, and the court is evenly illuminated by overhead lights.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：现代室内羽毛球场上，两名成年运动员进行快速对打。镜头以中景在球网两侧反复快速甩动，追随羽毛球的往返轨迹，并在每次击球瞬间短暂停留于对应运动员。动作快速但保持自然，顶灯均匀照亮场地。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/021",
+      "task_id": "style_reference",
+      "sample_id": "021",
+      "category": "欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/021/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A wide crane shot descends slowly from ribboned rafters down to a medium view of a workbench, a whiskered mouse tailor perched on a wooden stool pinning a lace wedding gown onto a young mouse bride, pins slipping in at real-time cadence, hanging ribbons and button strings swaying gently, moonlit window-lattice highlights expanding across the gown as the crane sinks.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：广角升降摇臂镜头自屋顶横梁彩带间缓缓下降至中景工作台，老鼠裁缝踩在木凳上给一只穿花裙的小老鼠试婚纱，别针以真实速度轻缓插入蕾丝，悬挂缎带与纽扣串在气流中微幅摆动，月光透过雕花窗棂的光斑随镜头下降在裙摆上扩大。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/022",
+      "task_id": "style_reference",
+      "sample_id": "022",
+      "category": "欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/022/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A wide slow lateral pan drifts left-to-right at constant velocity across a pastel pink-and-teal gradient desert, a 1980s white fax machine planted mid-frame on the sand, an endless printed paper ribbon fluttering out sideways at a lazy real-time drift, Windows 95 dialog boxes floating across the sky in slow cadence, palm silhouettes sliding into view one by one at the horizon, CRT scanlines cutting horizontally through every frame.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：广角水平横摇镜头以匀速自左向右缓速平移穿越粉紫渐变荒漠，画面中央一台1980年代白色传真机稳站沙面，无限纸带随微风缓漂如飘带，Windows 95 对话框以慢速节奏在天空错位漂移，棕榈剪影自地平线依次滑入画面，扫描线始终横切整帧。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/023",
+      "task_id": "style_reference",
+      "sample_id": "023",
+      "category": "欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/023/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A medium handheld shot follows an anthropomorphic kitten seated on an office chair as it rapidly types on a laptop. Its paws move at four-times speed, simple musical-note icons appear on the screen, and a nearby printer feeds a long strip of code-covered paper onto the floor at real-time speed. The camera sways slightly while keeping the kitten centered.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景手持镜头跟拍一只坐在办公椅上的拟人小猫，它快速敲打笔记本电脑，爪子以四倍速度移动。屏幕上出现简单的音乐符号，旁边的打印机以真实速度吐出写满代码的长纸带并堆落地面。镜头轻微晃动，同时始终将小猫保持在画面中央。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/024",
+      "task_id": "style_reference",
+      "sample_id": "024",
+      "category": "欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/024/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A slow zoom-in creeps from medium shot to close-up on an elderly bald monk carefully drawing his rake through the concentric sand rings, the karesansui garden being raked at real-time meditative pace, VHS tape snow and chroma bleed intensifying as focal length narrows, horizontal tracking tears slicing across the frame every few seconds, faded 90s color cast washing the stone lanterns, an orange 06.14.1997 timestamp burned into the upper corner.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：从中景缓速变焦推近至一位光头老僧的耙具与同心圆沙纹，禅寺枯山水中他以极慢速度耙出弧线，磁带雪花与色度渗漏在zoom过程中随焦距变化加剧，水平跟踪失真每隔数秒撕过画面，橙色时间戳06.14.1997固定于右上角。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/025",
+      "task_id": "style_reference",
+      "sample_id": "025",
+      "category": "卡通风格",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/025/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A medium shot slowly dollies out from a chubby white robot gently holding a newly sprouted green seedling. As the camera retreats, a scrap-metal recycling yard is gradually revealed; plastic bags drift in a warm breeze, sunset grazes the rusted metal, and the focus range expands from the subject to the full scene.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景镜头缓慢后退，一台圆胖的白色小机器人小心捧起一株刚破土的绿色嫩芽。随镜头拉远，废旧金属回收场逐渐显露，塑料袋在暖风中飘动，夕阳斜照锈蚀金属，焦点范围由主体逐步扩展至整个场景。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/026",
+      "task_id": "style_reference",
+      "sample_id": "026",
+      "category": "卡通风格",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/026/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A static medium shot locked on a full-body knight character sheet with an oversized head and stubby limbs, hoisting a comically huge carrot-shaped shield taller than himself without a single twitch, a red-caped hamster sidekick trembling only its tail and ear-tips at his boots, pastel sakura swirl drifting in slow spiral behind them, candy sparkles shimmering at low frequency alongside the falling petals, overall pose-sheet stillness carefully preserved.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景静止机位定格于一位头大身短的骑士立绘，他扛着比自己还大的胡萝卜盾牌纹丝不动，脚边披红披风的仓鼠助手微微颤抖尾巴与耳尖，背景柔粉樱花漩涡以慢速漂移旋绕，糖果碎片以极低频闪光随樱瓣转动，整体保持角色立绘般静止节奏。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/027",
+      "task_id": "style_reference",
+      "sample_id": "027",
+      "category": "卡通风格",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/027/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A wide slow tilt-down begins on a fleet of geometric hot-air balloons floating in a saturated violet dusk sky, gradually descending to reveal three triangulated camels trudging across overlapping faceted dune planes at a one-step-per-two-seconds cadence, distant pyramid silhouettes and a lone caravan flag sliding into the lower third of the frame, palette of scorched orange to deep violet with no gradients, hard vertex-normal toplight carving every polygon facet into sharp bright-and-shadow blocks.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：广角俯仰镜头自天空热气球编队缓速下摇至沙丘表面，途中揭示三只三角形骆驼在层叠沙丘上以每步两秒的节奏行走，远方几何金字塔剪影随俯仰变化进入下三分线，焦橙至深紫的硬平面色块无渐变，顶光将每一多边形切面亮暗划得极硬。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/028",
+      "task_id": "style_reference",
+      "sample_id": "028",
+      "category": "手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/028/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: An extreme-wide aerial view looks down on an active volcano erupting at sunset. A crane move slowly descends from cloud level to reveal the entire island. Lava streams down the dark slopes, several helicopters circle through the ash, and smoke billows upward in accelerated time-lapse while low-angle sunset light reaches the crater.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：极远景俯瞰一座正在喷发的活火山，起重机镜头从云层高度缓缓下降并俯视整座岛屿。滚烫岩浆流下漆黑山坡，多架直升机在浓烟中盘旋，热带岛屿映着夕阳，浓烟以延时速度向天空翻涌，低角度日落光照亮火山口。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/029",
+      "task_id": "style_reference",
+      "sample_id": "029",
+      "category": "风格化",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/029/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Wide-to-medium shot of a colossal mecha warrior advancing through an abandoned steel mill; a slow dolly-in creeps low along the ground toward its treads and gradually tightens to a medium frame. Heavy tracks crush rusted pipes underfoot, steam vents in bursts from shoulder exhaust ports, and red and blue indicator lights sway with each step. Harsh industrial top light and cold fill light define the structure of the machine at real-time pacing.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：一台巨型机甲战士在废弃钢铁厂中步步逼近，摄影机以低机位沿地面缓慢推近，从广景过渡为中景。沉重履带碾过锈迹斑斑的碎钢管，肩部排气口阵阵喷出蒸汽，红蓝指示灯随步伐轻晃。工业顶光冷硬，冷色补光勾勒机体结构，画面保持实时速度。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/030",
+      "task_id": "style_reference",
+      "sample_id": "030",
+      "category": "风格化",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/030/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Medium shot inside a traditional Japanese tea room; a slow tilt-up begins on the tatami floor and gradually reveals the shoji screens. A cat curled on a fabric cushion breathes with tiny visible rises, cherry petals drift past the sliding window, and warm morning side light enters the room. The movement remains at real-time speed, with shallow depth of field softening a ceramic kettle in the distance.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：传统日式茶室内，摄影机从榻榻米地面缓慢向上倾斜抬升，逐渐带出障子门。一只猫蜷缩在布艺坐垫上，胸腹随呼吸轻微起伏，窗外樱花瓣缓缓飘落，暖色晨光从侧方进入室内。画面保持实时速度，浅景深虚化远处的陶瓷水壶。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/031",
+      "task_id": "style_reference",
+      "sample_id": "031",
+      "category": "影视·东方美学",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/031/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Inside a noodle shop, a handheld camera drifts slightly from an empty table toward a close-up of a middle-aged man sitting alone. He holds a cigarette between his fingers while steam rises from a bowl, then looks toward the doorway as if waiting for someone. The movement uses step-printed slow motion, with shallow depth of field softening the background.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：一家面馆内，手持镜头从空桌轻微漂移至一名独坐中年男子的面部特写。男子指尖夹着香烟，面碗中升起蒸汽，随后他望向门口，像是在等待某人。动作采用跳帧慢镜，浅景深虚化背景。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/032",
+      "task_id": "style_reference",
+      "sample_id": "032",
+      "category": "东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/032/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: In an extreme-wide shot, a crane rises slowly above golden rice paddies to reveal a symmetrical human formation. Hundreds of straw-hatted farmers wave long rice stalks in mirrored geometric ranks around a giant bronze bell at the center; the farmers sway together in rhythm while the stalks move gently, with centered composition and deep focus.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：极远景中，起重机镜头从金黄稻田上方缓缓升起，俯拍对称的人群阵列。数百名戴斗笠的农人挥动长稻穗，排成镜像几何队形，中央立着一座巨型铜钟；农人随节拍整齐起伏，稻穗轻摆，画面保持居中构图与深景深。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/033",
+      "task_id": "style_reference",
+      "sample_id": "033",
+      "category": "东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/033/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Inside a modern glass-walled office, a fast whip-pan sweeps from the printer area across the cubicles and locks onto two suited office workers leaping into a choreographed standoff. Contract pages flutter through the air; the motion briefly shifts to slow motion at the peak of the jump before returning to a fast pace.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：现代玻璃幕墙办公室内，摄影机以急速甩镜从打印机区域横扫至工位，锁定两位跃起对峙的白领。合同纸在空中翻飞，动作在跃起最高点转入短暂慢动作，随后恢复快速节奏，甩镜与慢镜交替形成清晰的动作变化。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/034",
+      "task_id": "style_reference",
+      "sample_id": "034",
+      "category": "影视·东方美学",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/034/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Wide shot of a golden wheat field at night, with the camera trucking laterally on a low dolly track following the ripple of the stalks. Ripe wheat sways in a cold wind, cyan and magenta neon reflected eerily across a distant farmhouse pond, gritty film grain, anamorphic star flares stretching across the frame; warm sepia clashing with cold neon, low-angle tracking pacing the wind gusts, real-time speed, extensive depth, no human subject.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：金黄麦田夜景中，摄影机沿横向轨道稳定平移追随麦浪起伏。成熟稻穗在冷风中翻涌摇曳，青紫霓虹奇诡地映在远处农舍水塘上，胶片颗粒明显，宽银幕镜头拉出星形光晕；冷暖色调对撞，低机位轨道摄影配合冷风节奏，实时速度，纵深绵长，无人主体。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/035",
+      "task_id": "style_reference",
+      "sample_id": "035",
+      "category": "摄影特效",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/035/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: An extreme-wide crane shot slowly descends from the ceiling of a particle-collider tunnel through its massive circular steel structure. A lone engineer in a reflective vest walks along the curved wall and inspects the equipment with their back to camera; a headlamp sweeps across metal panels while dust drifts through sparse overhead light, in deep focus and a steady slow pace.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：极广镜头从粒子对撞机隧道顶部缓缓吊臂下降，穿过庞大的环形钢结构。一名戴反光背心的工程师背对镜头，沿弧形墙壁缓慢行走并检查设备，头灯光束扫过金属面板，空气中的微尘在稀疏顶光下浮动，画面保持深景深与沉稳节奏。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/036",
+      "task_id": "style_reference",
+      "sample_id": "036",
+      "category": "平面设计",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/036/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A medium shot faces the edge of a seaside hotel pool, then a sharp whip-pan tracks upward. A woman bursts from the water, throws her arms back, and flips her wet hair aside; splashing droplets catch the sunlight while palm shadows move across the tiles, with a short, punchy pace.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景对准一座临海酒店的泳池边缘，摄影机以急速甩摇跟随主体向上。一名女子从水中猛然跃出，双臂后仰并甩开湿发，飞溅水珠在阳光中闪亮，棕榈树影在瓷砖上摇动，动作保持短促有力的快速节奏。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/037",
+      "task_id": "style_reference",
+      "sample_id": "037",
+      "category": "手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/037/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A medium shot slowly dollies along an early-morning flower-market aisle, with long tables of neatly arranged flowers on both sides. At the far end, two wholesalers quietly check an inventory sheet and trace the page with their fingers; overhead spotlights cast clear shadows across the floor as the camera moves with restrained precision.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景沿清晨花卉批发市场的走道缓慢推近，两侧长桌上摆满整齐排列的鲜花。走道尽头，两名批发商低头核对清单，手指缓慢划过纸面；顶部射灯在地面投下清晰阴影，镜头运动克制平稳。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/038",
+      "task_id": "style_reference",
+      "sample_id": "038",
+      "category": "平面设计",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/038/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: In a wide static long take, an adult man in a clown costume sits alone on a bench and gazes into the distance. The night carnival is deserted; balloons and a carousel remain still while one balloon moves gently in the breeze. Large areas of empty sky and ground surround the subject, and the pace is nearly frozen.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：宽景静止长镜头中，一名穿小丑戏服的成年男子独坐长椅，凝视远方。夜间游乐场空无一人，气球与旋转木马保持静止，只有一只气球在微风中缓慢摆动；天空和地面留出大面积空白，节奏近乎凝固。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/039",
+      "task_id": "style_reference",
+      "sample_id": "039",
+      "category": "西方绘画",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/039/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A close shot slowly orbits the subjects. On a checkered blanket, two adult women share ripe fruit from a silver platter, with honey on their fingertips. In the distance, a golden retriever runs along the shore after a colorful kite while clouds shift slowly overhead, with shallow depth of field and a moderate-slow pace.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：近景镜头缓慢环绕主体。格子毯上，两名成年女子分享银盘中的成熟水果，指尖沾着蜂蜜；远处一只金毛犬追逐彩色风筝沿海岸奔跑，云层在天空中缓慢变化，画面采用浅景深和中缓节奏。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/040",
+      "task_id": "style_reference",
+      "sample_id": "040",
+      "category": "手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/040/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A medium handheld pan drifts gently between two young engineers in white cleanroom suits, facing each other through a glass panel deep inside a vast semiconductor facility. One slowly raises a hand to touch the glass while overhead pipes extend into the distance, with a soft and unhurried camera rhythm.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：中景手持摇镜在两人之间轻微漂移。巨型半导体洁净车间深处，两名穿白色防尘服的年轻工程师隔着玻璃相互注视，其中一人缓缓抬手触碰玻璃；头顶管道延伸至远处，镜头保持缓慢柔和的节奏。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/041",
+      "task_id": "style_reference",
+      "sample_id": "041",
+      "category": "科幻风格",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/041/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: A giant mechanical elephant walks slowly across a high bridge as the camera rises vertically along its body from the feet to the cabin on its back. Segmented outer panels shift subtly with each step, a light mist vents intermittently from the trunk, cabin windows flicker, and clouds drift past both sides of the bridge in real time with layered depth.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：一只巨型机械大象缓步穿越高空桥梁，摄影机沿象身垂直上升，从脚部一路移动至象背舱室。机械大象的分段外壳随步伐轻微活动，象鼻间歇喷出薄雾，舱室窗内灯光闪烁，云雾从桥梁两侧缓慢掠过，保持实时节奏和前后景分层。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/042",
+      "task_id": "style_reference",
+      "sample_id": "042",
+      "category": "科幻朋克",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/042/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Wide shot inside a collapsed church; a slow dolly-out pulls back from a close-up of the ring pinched between the couple's fingers all the way to reveal the entire ruined nave. A bride in a tattered dust-caked gown and a groom in a scavenged suit exchange rings, rust-red skirt trailing over rubble, an ochre sandstorm veiling the broken stained-glass windows, empty pews layered in ash, bruised sepia end-of-world diffuse light, slow-motion stretching the ring-exchange moment, dust motes drifting through shafts.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：坍塌的教堂废墟内，摄影机以缓慢退拉方式从新人指尖戒指特写一路拉远至整座残破教堂全景。一对新人身着破旧礼服交换戒指，锈色裙摆拖过碎石，沙尘暴掩住破碎彩窗，宾客席空椅蒙灰，暗黄末日光影漫射，慢镜节奏拉长交换戒指的瞬间，尘埃在光柱中缓缓漂浮。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "style_reference/043",
+      "task_id": "style_reference",
+      "sample_id": "043",
+      "category": "影视经典流派",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "style/style_reference/references/043/ref_1.png"
+        ],
+        "text_en": "Use the reference image only as a visual-style reference; strictly follow the content below and ensure that the overall visual style matches the reference image: Medium shot inside a spaceship cockpit, with the camera locked static in a head-on tripod framing of the entire console. A woman captain in a retro one-piece spacesuit yanks an oversized brass lever with exaggerated pantomime, control-panel needles spinning wildly, celluloid scratches, heavy grain, monochrome flicker, high-contrast tungsten key from above; footage runs at a slightly accelerated cadence, with a heavy vignette on the frame edges and dramatic top light on her face.",
+        "text_cn": "请仅将参考图作为视觉风格参考；请严格按照下述内容，并使整体视觉风格与参考图一致：宇宙飞船控制舱内，摄影机固定不动，正面机位框住整个操纵台。复古连体宇航服女船长以夸张肢体拉动巨型黄铜操纵杆，仪表针疯狂旋转，胶片划痕、颗粒、闪烁与黑白高反差质感明显，画面以略快节奏播放，边缘暗角浓重，头顶硬光突出面部戏剧感。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "style_image",
+            "subject_en": "style reference image",
+            "role_en": "overall visual style reference for the video (image 1); style should apply to the entire frame"
+          }
+        ]
+      }
+    }
+  ]
+}

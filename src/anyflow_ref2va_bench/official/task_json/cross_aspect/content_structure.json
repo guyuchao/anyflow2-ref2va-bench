@@ -1,0 +1,1716 @@
+{
+  "task_family": "Cross-aspect",
+  "subtask": "Content + Structure",
+  "path_base": "task_assets",
+  "sample_count": 50,
+  "samples": [
+    {
+      "case_id": "multi_reference_lineart/001",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "001",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/001/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/001/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/001/ref_2.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1的画面结构与运动轨迹。让Reference Image 2中的人物穿着Reference Image 1中的服装。场景设定为室内厨房，背景需补充水槽、橱柜及瓶罐等细节，采用柔和的室内光照。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for spatial structure and motion. Make the person in Reference Image 2 wear the clothing from Reference Image 1. Set the scene in an indoor kitchen, adding background details like a sink, cabinets, and bottles under soft indoor lighting. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "top",
+            "role_en": "clothing specified for the person in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "lady",
+            "role_en": "main character specified in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/002",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "002",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/002/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/002/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/002/ref_2.jpg"
+        ],
+        "text_cn": "严格遵循Reference Video 1的画面结构与动作轨迹。让Reference Image 2中的男子坐在Reference Image 1的座椅上，并使用Reference Image 1作为背景环境。画面左侧需生成一名手持手枪的部分可见人物。采用电影级暗调光影，背景带有散景光斑。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for structure and motion. Generate the man from Reference Image 2 sitting in the seat from Reference Image 1, using Reference Image 1 as the background environment. Add a partially visible person holding a gun on the left. Apply cinematic dark lighting with background bokeh. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "seating and background",
+            "role_en": "as the scene and prop reference"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "serve as the main character reference"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/003",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "003",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/003/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/003/ref_1.jpg"
+        ],
+        "text_cn": "请严格按照Reference Video 1生成画面结构与人物动作。使用Reference Image 1作为画面中的人物、竖琴和座椅的外观参考。视频采用写实电影风格，暖色调光照，背景呈现模糊的金色华丽室内装饰氛围。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for spatial structure and motion. Use Reference Image 1 for the appearance of the person, harp, and chair. Generate in a realistic cinematic style with warm lighting and a blurred ornate golden indoor background. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "blonde woman playing the harp",
+            "role_en": "provide appearance references for the main character, clothing, harp, and part of the seating"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/004",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "004",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/004/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/004/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/004/ref_2.jpg"
+        ],
+        "text_cn": "严格遵循Reference Video 1的画面结构与运动。让Reference Image 2中的人物出现在Reference Image 1的背景中。补充：前景两侧添加模糊的摄影师与相机轮廓，营造红毯闪光灯氛围，采用写实电影风格。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for structure and motion. Place the person from Reference Image 2 against the background from Reference Image 1. Supplement: add blurred photographer and camera silhouettes in the foreground, create a red carpet flashing light atmosphere, and use a realistic cinematic style. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "background panel",
+            "role_en": "video background"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "lady",
+            "role_en": "video subject"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/005",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "005",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/005/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/005/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/005/ref_2.png",
+          "cross_aspect/content_structure/lineart/references/005/ref_3.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1来生成画面结构和人物动作。让Reference Image 3中的人物坐在桌子后面。使用Reference Image 1作为桌子上的地球仪。使用Reference Image 2作为左侧背景中的书架。补充画面细节：场景是一个光线明亮的教室。画面右侧站着一位穿着黄色无袖上衣和深色裤子的非裔女士。背景是一块写有白色粉笔字的绿色黑板。前景是一张木制办公桌，桌面上除了地球仪外，还有印着文字的白色马克杯、笔筒和航天飞机模型等杂物。整体呈现写实的电影质感。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Please strictly follow Reference Video 1 for the visual structure and character movements. Have the person in Reference Image 3 sit behind the desk. Use Reference Image 1 as the globe on the desk. Use Reference Image 2 as the bookshelf in the left background. Supplement the following visual details: The scene is a brightly lit classroom. On the right stands an African American woman wearing a yellow sleeveless top and dark pants. The background is a green chalkboard with white chalk writing. In the foreground is a wooden desk; besides the globe, the desk also holds a white mug with text, a pen holder, a space shuttle model, and other items. The overall style is realistic and cinematic. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "globe",
+            "role_en": "serve as the globe placed on the foreground office desk"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "bookshelf",
+            "role_en": "as the bookshelf in the left background"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man",
+            "role_en": "serve as the man seated behind the office desk"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/006",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "006",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/006/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/006/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/006/ref_2.jpg",
+          "cross_aspect/content_structure/lineart/references/006/ref_3.jpg"
+        ],
+        "text_cn": "视频的画面结构与动作由Reference Video 1约束。使用Reference Image 1作为厨房场景参考，Reference Image 3作为女子参考，Reference Image 2作为男子参考。请补充生成：女子戴着粉色橡胶手套，水龙头流着水，两人手中拿着陶瓷盘子。整体为明亮写实的现代影视剧风格。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Video structure and motion are constrained by Reference Video 1. Use Reference Image 1 for the kitchen scene, Reference Image 3 for the woman, and Reference Image 2 for the man. Generate missing details: the woman wears pink rubber gloves, water flows from the faucet, and they hold ceramic plates. Maintain a bright, realistic modern TV drama style. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "kitchen scene",
+            "role_en": "as the background setting reference for the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "serve as the appearance and clothing reference for the man in the target video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "woman",
+            "role_en": "appearance and clothing reference for the woman in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/007",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "007",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/007/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/007/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/007/ref_2.png"
+        ],
+        "text_cn": "请严格按照Reference Video 1的画面结构与运动轨迹进行生成。让Reference Image 1中的人物出现在Reference Image 2的场景中。补充视觉细节：整体呈现写实电影质感，带有略微褪色的城市废土氛围。环境为白天自然光，并补充Reference Image 2未完全覆盖的上方建筑结构和铁丝网门细节。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for spatial structure and motion. Place the person from Reference Image 1 into the environment from Reference Image 2. Add missing details: realistic cinematic style with a slightly desaturated, gritty urban atmosphere. Use natural daytime lighting and generate the overhead building structures and chain-link fence not fully covered by Reference Image 2. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "provide appearance and clothing references for the people in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "alley setting",
+            "role_en": "provide an appearance reference for the alley environment and ground in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/008",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "008",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/008/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/008/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/008/ref_2.jpg"
+        ],
+        "text_cn": "请严格按照Reference Video 1控制画面结构与人物动作。使用Reference Image 1作为场景，让Reference Image 2中的人物出现在其中。补充细节：人物额头带有血迹，手中握着一把左轮手枪。在对应动作处添加胸口中弹的血雾飞溅特效。背景需包含一座金色拳击手雕像及旁边的人影，整体呈现电影感暗调光影。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for structure and motion. Use Reference Image 1 as the scene and feature the character from Reference Image 2. Add missing details: the character has a bloody forehead and holds a revolver. Add a blood splatter effect on the chest at the corresponding moment. Include a golden boxer statue and a person's silhouette in the background, applying cinematic dim lighting throughout. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "corner of a boxing ring",
+            "role_en": "provide a scene and environment reference for the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "provide the appearance and clothing reference for the main character in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/009",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "009",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/009/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/009/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/009/ref_2.jpg"
+        ],
+        "text_cn": "遵循Reference Video 1的画面结构与运动。画面主体为Reference Image 1的人物，左侧背景坐着Reference Image 2的人物。场景为明亮室内，背景是浅色竖条纹墙壁，人物坐在橙色椅子上。整体为写实影视风格。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Follow Reference Video 1 for structure and motion. The main subject is the person in Reference Image 1; the person in Reference Image 2 sits in the left background. Bright indoor setting, light ridged wall, orange chairs. Realistic cinematic style. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "lady in a black suit",
+            "role_en": "subject character speaking in the center of the frame"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man wearing a leather jacket and glasses",
+            "role_en": "secondary person in the background on the left"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/010",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "010",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/010/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/010/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/010/ref_2.jpg",
+          "cross_aspect/content_structure/lineart/references/010/ref_3.jpg"
+        ],
+        "text_cn": "请严格按照Reference Video 1来控制画面的结构、人物姿态、动作交互和镜头运动。使用Reference Image 1作为整个场景的视觉参考。让画面左侧的人物呈现Reference Image 2中的外观和穿着，让画面右侧的人物呈现Reference Image 3中的外观和穿着。视频整体风格为写实电影感，采用明亮的自然日光照明，营造出白天通透的氛围。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Please strictly follow Reference Video 1 to control the spatial structure, character poses, interactions, and camera movement. Use Reference Image 1 as the visual reference for the entire scene. Make the character on the left side of the screen take on the appearance and clothing of Reference Image 2, and the character on the right side take on the appearance and clothing of Reference Image 3. The overall video style should be realistic and cinematic, illuminated by bright natural daylight to create a clear daytime atmosphere. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "window-side restaurant seating, tabletop items, and the view outside the window",
+            "role_en": "overall scene reference for the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man wearing glasses and an olive-green jacket",
+            "role_en": "serve as the appearance and clothing reference for the man seated on the left in the target video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man wearing a blue suit",
+            "role_en": "as the appearance and clothing reference for the man sitting on the right in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/011",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "011",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/011/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/011/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/011/ref_2.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1来控制画面的整体结构与人物运动。画面左侧坐着的人物请使用Reference Image 1作为外观参考，画面右侧站立的人物请使用Reference Image 2作为外观参考。请补充以下视觉细节：场景设定在明亮的教室内，背景有宽大的窗户，窗外可见绿树，整体呈现自然清新的日间光照氛围；右侧人物的左手腕上佩戴着一块粉色手表；画面左下角边缘处露出第三个人的部分后脑勺。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Please strictly follow Reference Video 1 to control the overall visual structure and character motion. Use Reference Image 1 for the appearance of the seated character on the left, and use Reference Image 2 for the appearance of the standing character on the right. Please supplement the following visual details: the scene is set in a bright classroom with large windows in the background, through which green trees are visible, presenting a natural and fresh daytime lighting atmosphere; the character on the right wears a pink watch on her left wrist; the back of a third person's head is partially visible at the bottom left edge of the frame. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "girl with a bun",
+            "role_en": "reference for the seated person on the left side of the frame"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "girl with long hair and straight bangs",
+            "role_en": "serve as the reference for the person standing on the right side of the frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/012",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "012",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/012/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/012/ref_1.jpg"
+        ],
+        "text_cn": "请遵循Reference Video 1的画面结构与动作约束。让Reference Image 1中的人物及服饰作为视频主体。场景设定在室内，背景有一扇白色的门，人物坐在铺满报纸的桌前。整体呈现柔和写实的室内光影氛围。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Follow Reference Video 1 for structure and motion constraints. Use Reference Image 1 for the main subject and clothing. Set the scene indoors with a white door in the background, and the character sitting at a table covered with newspapers. Apply soft, realistic indoor lighting. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "Black woman and gray sweater",
+            "role_en": "as the appearance reference for the subject character and clothing in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/013",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "013",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/013/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/013/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/013/ref_2.png"
+        ],
+        "text_cn": "遵循Reference Video 1的画面结构与运动轨迹。将Reference Image 1中的人物置于Reference Image 2的场景中。整体为写实风格，室内光线柔和，呈现偏冷的专业氛围。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Follow Reference Video 1 for structure and motion. Place the person from Reference Image 1 into the scene of Reference Image 2. Render in a realistic style with soft indoor lighting and a cool, professional atmosphere. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman",
+            "role_en": "character subject in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "indoor background",
+            "role_en": "setting in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/014",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "014",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/014/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/014/ref_1.jpg"
+        ],
+        "text_cn": "严格遵循Reference Video 1的画面结构与动作轨迹。视频主体使用Reference Image 1中的人物。画面为写实的古装影视剧风格，背景设定为晴朗蓝天，边缘带有部分木质建筑与少量绿植，采用明亮自然光照。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for structure and motion. Use the person in Reference Image 1 as the main subject. Generate in a realistic Chinese period drama style, with a clear blue sky background, partial wooden structures and sparse greenery at the edges, under bright natural lighting. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman in historical costume",
+            "role_en": "main character in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/015",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "015",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/015/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/015/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/015/ref_2.jpg"
+        ],
+        "text_cn": "遵循Reference Video 1的画面结构与运动轨迹。以Reference Image 1为场景，Reference Image 2为人物。补充：写实夜景风格，电影感光斑，人物穿着浅色牛仔裤并手持深色水杯与包。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Follow Reference Video 1 for structure and motion. Use Reference Image 1 as the scene and Reference Image 2 as the character. Additions: Realistic night style, cinematic bokeh, character wearing light jeans and holding a dark thermos and bag. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "outdoor night scene",
+            "role_en": "as the background setting reference for the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman",
+            "role_en": "serve as the character appearance reference for the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/016",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "016",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/016/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/016/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/016/ref_2.png",
+          "cross_aspect/content_structure/lineart/references/016/ref_3.png",
+          "cross_aspect/content_structure/lineart/references/016/ref_4.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1的画面结构与运动约束。使用Reference Image 1作为场景，在门廊上放置Reference Image 2中的冰箱。让Reference Image 4中的人物披着Reference Image 3中的毯子，内搭格子衬衫与棕色长裤。在场景中补充放在架子上的工具箱、铁桶、手推车及背景的枯树。采用自然光照，营造质朴且略带荒凉的电影氛围。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow the structure and motion of Reference Video 1. Use Reference Image 1 as the scene and place the refrigerator from Reference Image 2 on the porch. Have the person from Reference Image 4 wrapped in the blanket from Reference Image 3, wearing a plaid shirt and brown pants underneath. Add a toolbox on a stand, a metal barrel, a wheelbarrow, and background bare trees to the scene. Use natural lighting to create a rustic, slightly desolate cinematic atmosphere. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "wooden cabin",
+            "role_en": "background scene of the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "refrigerator",
+            "role_en": "props on the porch"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "blanket",
+            "role_en": "garment worn by the older man"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "elderly person",
+            "role_en": "subject character of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/017",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "017",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/017/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/017/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/017/ref_2.png"
+        ],
+        "text_cn": "请严格遵循Reference Video 1的画面结构和运动轨迹进行视频生成。使用Reference Image 2作为视频的背景场景，并让Reference Image 1中的女士扮演画面中正对镜头的角色。画面中背对镜头的次要角色是一个扎着双麻花辫、穿着白衬衫和红色背心的小女孩。正对镜头的女士手中持有的物品是一个黄色的碗和一把打蛋器。视频需呈现复古写实的电影风格，左侧有温暖的阳光照射进来，营造出温馨的光影氛围。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Please strictly follow the visual structure and motion trajectory of Reference Video 1 to generate the video. Use Reference Image 2 as the background scene, and have the woman from Reference Image 1 act as the main character facing the camera. The secondary character with her back to the camera is a little girl with braided pigtails, wearing a white shirt and a red vest. The objects held by the woman facing the camera are a yellow bowl and a whisk. The video should feature a realistic, retro cinematic style, with warm sunlight shining in from the left to create a cozy lighting atmosphere. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman holding a pie",
+            "role_en": "as the reference for the protagonist facing the camera in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "kitchen scene",
+            "role_en": "serve as the background setting reference for the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/018",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "018",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/018/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/018/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/018/ref_2.jpg"
+        ],
+        "text_cn": "请遵循Reference Video 1的画面结构与运动轨迹。使用Reference Image 2作为主要人物，Reference Image 1作为背景架子与标本罐。整体保持2D美式动画风格，请在标本罐中补充生成不同人物的头颅（如黑发老人和胡须男），并在罐底添加铭牌。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Follow Reference Video 1 for structure and motion. Use Reference Image 2 for the main character and Reference Image 1 for the background shelf and jars. Maintain a 2D American animation style, and generate different preserved heads (e.g., an old man with black hair, a bearded man) inside the jars with nameplates at the base. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "specimen jars and shelving",
+            "role_en": "scene and prop reference"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "main subject character reference"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/019",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "019",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/019/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/019/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/019/ref_2.jpg"
+        ],
+        "text_cn": "严格遵循Reference Video 1的画面结构与人物动作。画面左侧人物使用Reference Image 2，右侧人物使用Reference Image 1。整体采用定格动画风格，背景设定为带有电梯和木质房门的室内走廊，光照柔和自然。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for structure and motion. Use Reference Image 2 for the left character and Reference Image 1 for the right character. Apply a stop-motion animation style, set in an indoor hallway featuring an elevator and a wooden door, with soft natural lighting. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "heavier-set man",
+            "role_en": "appearance reference for the person on the right"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "slender man",
+            "role_en": "serve as the appearance reference for the person on the left"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/020",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "020",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/020/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/020/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/020/ref_2.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1来控制画面结构与人物运动。画面左侧的人物使用Reference Image 1作为主体参考，右侧的人物使用Reference Image 2作为主体参考。视频为3D仙侠动画风格。背景是巨大的、散发金光的鳞片状蛇身盘绕。请补充线稿无法表达的视觉特效：两人手中最初有发光的小丹药，随后左侧人物周身泛起金色光晕，其双手处会凝聚出红色的发光能量。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for structure and motion. Use Reference Image 1 for the left character and Reference Image 2 for the right character. The video is in a 3D Chinese fantasy animation style. The background consists of giant, glowing, golden scaly snake bodies coiling around. Please add visual effects not captured by lineart: small glowing pills in their hands initially, a golden aura around the left character later, and glowing red energy forming in her hands. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman in yellow clothing",
+            "role_en": "woman on the left in the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "long-haired bearded man",
+            "role_en": "serve as the man on the right in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/021",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "021",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/021/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/021/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/021/ref_2.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1的画面结构与人物运动，生成一段写实风格的视频。画面左侧的人物使用Reference Image 1，右侧的人物使用Reference Image 2。场景设定在阳光明媚的公园，背景包含绿草地、大树干和一条铺砌的小路。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow the spatial structure and motion of Reference Video 1 to generate a realistic video. Use Reference Image 1 for the person on the left and Reference Image 2 for the person on the right. Set the scene in a sunny park featuring green grass, large tree trunks, and a paved path. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "Black man",
+            "role_en": "serve as the appearance and clothing reference for the man on the left in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "Asian woman",
+            "role_en": "serve as the appearance and clothing reference for the woman on the right in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/022",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "022",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/022/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/022/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/022/ref_2.jpg",
+          "cross_aspect/content_structure/lineart/references/022/ref_3.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1来控制画面结构、人物动作和镜头。画面左侧前方的女子使用Reference Image 2，中间的男子使用Reference Image 3，右侧跟在后面的女子使用Reference Image 1。场景设定为一个现代高档的电梯大堂，左侧有深色电梯门，右侧有接待台，背景有休息区，墙壁为中性色调镶板，地面为浅色带深色条纹。整体为写实的现代剧风格，光线明亮柔和。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for spatial structure, character movements, and camera. Use Reference Image 2 for the woman on the front left, Reference Image 3 for the man in the middle, and Reference Image 1 for the woman on the right. The scene is a modern, upscale elevator lobby with dark elevator doors on the left, a reception desk on the right, and a seating area in the background. The walls feature neutral-toned paneling, and the floor is light with dark stripes. The overall style is realistic modern drama with bright, soft lighting. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman wearing a white suit jacket",
+            "role_en": "subject reference for the woman on the right in the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman wearing a beige suit",
+            "role_en": "serve as the subject reference for the front-left woman in the target video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man wearing a gray suit",
+            "role_en": "serve as the subject reference for the middle man in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/023",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "023",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/023/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/023/ref_1.png",
+          "cross_aspect/content_structure/lineart/references/023/ref_2.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1的画面结构与运动轨迹。使用Reference Image 1作为整个场景的外观，Reference Image 2作为画面前方主要男子的外观。补充细节：整体为写实现代剧风格，光线明亮自然。男子手中拿的是一个小茶杯，茶几上有茶具和水果。背景中出现的两人，前面一位是穿黑西装的女子，后面一位是穿灰裙提着白色行李箱的女子。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow the spatial structure and motion of Reference Video 1. Use Reference Image 1 for the scene and Reference Image 2 for the main man in the foreground. Additional details: The style is realistic modern TV drama with bright, natural lighting. The man holds a small teacup, and there are a tea set and fruits on the coffee table. For the two secondary characters in the background, the first is a woman in a black suit, and the second is a woman in a grey dress carrying a white suitcase. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "living room setting",
+            "role_en": "provide a background-setting reference for the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "provide the appearance reference for the main foreground character in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/024",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "024",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/024/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/024/ref_1.jpg"
+        ],
+        "text_cn": "遵循Reference Video 1的结构与运动。3D动画风格。场景为幽暗神秘空间，背景有发光的垂直光柱、黑色岩石和漂浮的蓝色光点。左侧女子长发，穿蓝金相间的高开叉长裙。右侧男子使用Reference Image 1的外观。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Follow Reference Video 1 for structure and motion. 3D animation style. Set in a dark mystical space with glowing vertical pillars, black rocks, and floating blue particles. The woman on the left has long hair and a blue and gold high-slit dress. Use Reference Image 1 for the man on the right. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man on the right",
+            "role_en": "provide an appearance reference for the man on the right"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_lineart/025",
+      "task_id": "multi_reference_lineart",
+      "sample_id": "025",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/lineart/references/025/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/lineart/references/025/ref_1.jpg",
+          "cross_aspect/content_structure/lineart/references/025/ref_2.jpg"
+        ],
+        "text_cn": "请严格遵循Reference Video 1的画面结构、人物姿态与镜头切换。视频包含两位人物，请分别使用Reference Image 1、Reference Image 2作为人物外观。场景设定在户外的草地公园，背景有树木和矮石墙，采用写实电影风格和自然日间光照。 生成结果中不得出现Reference Video 1里的字幕、台标或水印。",
+        "text_en": "Strictly follow Reference Video 1 for frame structure, poses, and camera cuts. The video features two people: use Reference Image 1 and Reference Image 2 for their appearances. Set the scene in an outdoor grassy park with trees and a low stone wall in the background, using realistic cinematic styling and natural daytime lighting. The generated result must not contain any subtitles, station logos, or watermarks from Reference Video 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "blonde woman",
+            "role_en": "one of the main video characters, talking in a close-up first, then turning and walking away"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "curly-haired woman",
+            "role_en": "another main video character, first facing away from the camera, then watching the other person leave in a close-up"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/001",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "001",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/001/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/001/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。视频主角是Reference Image 1中的人物，请让他穿着Reference Image 1中的服装，并戴上一顶针织帽。他手持单反相机站在船的甲板上。背景是平静的海面，倒映着一座岩石岛屿，远处散落着冰山。整体光照呈现日出或日落时的金黄色调，画面为写实纪录片风格。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. The main subject is the person from Reference Image 1, wearing the outfit from Reference Image 1, and additionally wearing a beanie. He holds a DSLR camera while standing on a boat deck. The background features a calm ocean reflecting a rocky island, with distant icebergs. The lighting should have a golden hour hue, in a realistic documentary style.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man wearing glasses and a yellow-gray shell jacket",
+            "role_en": "provide the target video characters’ identities, facial features, and clothing references"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/002",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "002",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/002/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/002/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/002/ref_2.jpg",
+          "cross_aspect/content_structure/storyboard/references/002/ref_4.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。场景为岩石环绕的湖泊，水面远处有不明生物。画面右侧男子使用Reference Image 1；左前方挣扎男子使用Reference Image 2；中央持棍男子使用Reference Image 3。补充未提供的细节：中央男子身后有一名白衣女子，左前方男子身后有一名背迷彩包的男子举枪瞄准。整体氛围紧张。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. The scene is a rocky lake with a mysterious creature in the distance. The man on the right uses Reference Image 1; the struggling man on the front-left uses Reference Image 2; the central man with a stick uses Reference Image 3. Add missing details: a woman in white follows the central man, and a man with a camo backpack behind the front-left man aims a rifle. Tense atmosphere.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man wearing a zebra-patterned hat",
+            "role_en": "man wading on the right side of the frame"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man wearing a black hat",
+            "role_en": "man struggling in the water at the front left of the frame"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man wearing a green coat",
+            "role_en": "man holding a long staff in the center of the frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/003",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "003",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/003/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/003/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。使用Reference Image 1作为主要人物及其服装参考。场景为室内客厅，背景有带装饰品的置物架和一扇门。主角坐在有图案抱枕的沙发上，身旁有黑色手提包。采用情景喜剧写实光照。片尾另一人物从左下方入画。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 for the main character and her clothing. The scene is an indoor living room with a decorated corner shelf and a doorway in the background. The character sits on a sofa with patterned pillows, a black handbag beside her. Apply realistic sitcom lighting. Another person enters from the bottom left at the end.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "blonde lady",
+            "role_en": "provide appearance and clothing references for the main character"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/004",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "004",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/004/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/004/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。视频中的人物及其服装请完全使用Reference Image 1。采用现代写实影视剧风格，背景设定为室内，带有模糊的窗帘和台灯，光线柔和偏冷调。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 for the character and their clothing. Generate in a realistic modern TV drama style. Set the background indoors with blurred curtains and a lamp under soft, slightly cool lighting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "young man",
+            "role_en": "appearance and clothing reference for the person in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/005",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "005",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/005/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/005/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。场景设定在充满粉蓝霓虹灯光的复古便利店。前方是一名未提供Reference Image 1的黑人男孩，戴迷彩头巾穿红白印花长袖T恤，手持可乐罐。后方的人物请完全使用Reference Image 1作为外观与服装参考。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. The scene is a retro convenience store with neon pink and blue lighting. In the foreground is an unreferenced Black boy wearing a camo headband and a white/red graphic long-sleeve shirt, holding a Coke can. For the character in the background, use Reference Image 1 for appearance and clothing.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "red-haired girl",
+            "role_en": "as the reference for the female character in the background of the video watching the boy"
+          }
+        ]
+      },
+      "evaluation_case_notes": [
+        {
+          "dimensions": [
+            "IR"
+          ],
+          "text": "The requested Coke can does not require a readable brand wordmark or logo to satisfy the object check. Do not introduce logo legibility as a necessary success condition; the instruction's prohibition on logos remains applicable."
+        }
+      ]
+    },
+    {
+      "case_id": "multi_reference_storyboard/006",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "006",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/006/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/006/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。画面左侧的主要人物请使用Reference Image 1中的人物形象及服装。画面右侧边缘需隐约露出另一个人的侧脸。整体场景设定在背景模糊的室内，采用具有电影感的暖色调光影氛围。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. For the main character on the left side of the frame, use the person and clothing from Reference Image 1. A partial profile of another person should be vaguely visible on the right edge of the frame. The overall scene is set in an indoor environment with a blurred background, featuring a cinematic, warm-toned lighting atmosphere.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman with dark curly hair wearing a pink top",
+            "role_en": "main character in the target video (woman on the left)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/007",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "007",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/007/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/007/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。场景为蓝红霓虹灯光的夜店，背景有流苏、迪斯科球及其他客人。左侧主体使用Reference Image 1的人物与服装；右侧主体穿红色网眼背心，带亮片妆。整体为电影质感的派对氛围。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. The scene is a neon-lit nightclub with tinsel, disco balls, and background patrons. Use Reference Image 1 for the left subject's identity and clothing. The right subject wears a red mesh top and glitter makeup. Maintain a cinematic party vibe.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man wearing a pink hoodie",
+            "role_en": "man on the left in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/008",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "008",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/008/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/008/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。使用Reference Image 1的人物及服装。场景设定为一名古装男子掀开花纹布帘向外窥视。采用写实古装剧风格与冷色调电影感光影。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use the character and clothing from Reference Image 1. Set the scene indoors with traditional Chinese wooden doors and a patterned curtain. Apply a realistic historical drama style with cool-toned cinematic lighting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man in period costume",
+            "role_en": "provide an appearance and clothing reference for the person in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/009",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "009",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/009/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/009/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。画面主体使用Reference Image 1中的人物。场景设定在室内窗边，背景布置有带白色灯罩的落地灯和印花窗帘，窗外可见绿植。整体采用柔和偏暗的电影感光照氛围。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use the person from Reference Image 1 as the main subject. Set the scene indoors near a window, featuring a floor lamp with a white shade and patterned curtains in the background, with greenery visible outside. Apply soft, slightly dim cinematic lighting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "main character in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/010",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "010",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/010/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/010/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/010/ref_2.jpg",
+          "cross_aspect/content_structure/storyboard/references/010/ref_3.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。画面左侧的人物使用Reference Image 1，中间的人物使用Reference Image 2，右侧的人物使用Reference Image 3。场景设定为明亮的仙侠风格，背景是云海和带有花纹的金色柱子，地面为白色石板。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 for the character on the left, Reference Image 2 for the character in the middle, and Reference Image 3 for the character on the right. Set the scene in a bright Xianxia style with a sea of clouds, golden patterned pillars, and a white stone floor.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man in white clothing",
+            "role_en": "man on the left in the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman in pink",
+            "role_en": "woman in the middle of the target video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man in blue clothing wearing a crown",
+            "role_en": "man on the right in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/011",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "011",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/011/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/011/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。画面右侧的人物使用Reference Image 1。左侧人物设定为长发女性，穿着灰色开衫和白色内搭。场景设定在温馨的居家客厅，两人坐在浅蓝色沙发上，背景有暖光落地灯、绿色储物柜和木质陈列柜，整体光照柔和。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 for the character on the right. The character on the left is a long-haired woman wearing a grey cardigan and a white inner top. The scene is a cozy living room with a light blue sofa, featuring a warm floor lamp, a green cabinet, and a wooden display cabinet in the background under soft lighting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "short-haired woman wearing a green cardigan",
+            "role_en": "woman on the right in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/012",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "012",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/012/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/012/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/012/ref_2.jpg",
+          "cross_aspect/content_structure/storyboard/references/012/ref_3.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。画面右侧的人物使用Reference Image 1，中间的人物使用Reference Image 2，左后方的人物使用Reference Image 3。场景设定为明亮的现代室内，前景是白色吧台，上面放着几套灰色咖啡杯碟，背景有红色柜子和插着白花的白花瓶。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 for the character on the right, Reference Image 2 for the middle character, and Reference Image 3 for the back-left character. The scene is a bright modern interior with a white counter holding grey coffee cups in the foreground, and a red cabinet with a white flower vase in the background.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman on the right",
+            "role_en": "provide the appearance reference for the character on the right"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man in the middle",
+            "role_en": "provide the appearance reference for the middle character"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man in the back left",
+            "role_en": "provide an appearance reference for the person in the back left"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/013",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "013",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/013/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/013/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。画面右侧男子使用Reference Image 1作为主体参考。左侧坐着一位长发女子，穿浅蓝色外套和白色裤袜。场景为户外，背景有红砖建筑和灌木丛，两人坐在木椅上。写实风格，自然柔和光照。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 for the man on the right. A woman with long hair in a light blue coat and white tights sits on the left. The scene is outdoors with a wooden bench, brick building, and bushes. Realistic style, soft lighting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "young man",
+            "role_en": "man seated on the right side of the bench in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/014",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "014",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/014/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/014/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/014/ref_2.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。画面左侧的人物使用Reference Image 1作为主体外观，右侧的人物使用Reference Image 2作为主体外观。场景设定在明亮的户外大排档，桌上摆放着碗筷和杯子，整体为写实生活风格。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 for the person on the left and Reference Image 2 for the person on the right. Set the scene in a bright outdoor food stall with bowls and utensils on the table, maintaining a realistic live-action style.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man on the left",
+            "role_en": "as the appearance reference for the man dining on the left in the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man on the right",
+            "role_en": "appearance reference for the man watching on the right in the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/015",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "015",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/015/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/015/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/015/ref_2.png",
+          "cross_aspect/content_structure/storyboard/references/015/ref_3.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。使用Reference Image 2作为场景。让Reference Image 1的人物站在右侧，Reference Image 3的人物站在左侧，两人均手持长剑。背景补充抬着黑色轿子的铠甲士兵，前景地上添加几具士兵尸体，营造紧张严肃的古装剧氛围。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 2 as the scene. Place the character from Reference Image 1 on the right and the character from Reference Image 3 on the left, both holding swords. Add armored soldiers carrying a black palanquin in the background and dead soldiers on the floor in the foreground, creating a tense historical drama atmosphere.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man wearing a crown",
+            "role_en": "subject character on the right"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "grand hall setting",
+            "role_en": "background setting"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man wearing a blue scarf",
+            "role_en": "subject character on the left"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/016",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "016",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/016/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/016/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/016/ref_2.png"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。让Reference Image 1的人物处于Reference Image 2的场景中。画面右侧补充一个背对镜头的次要人物，佩戴与Reference Image 1类似的帽子和外套。主要人物手中拿着一个灰黄色物体。整体采用明亮色彩的电影级光照风格。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Place the person from Reference Image 1 in the scene from Reference Image 2. Add a secondary character on the right, seen from behind, wearing a hat and jacket similar to Reference Image 1. The main character holds a grey-yellow object. Use bright, cinematic lighting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman wearing a cowboy hat",
+            "role_en": "primary speaker"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "laboratory scene",
+            "role_en": "background environment"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/017",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "017",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/017/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/017/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/017/ref_2.png",
+          "cross_aspect/content_structure/storyboard/references/017/ref_3.png"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。在这个复古风格、暖色调灯光的室内场景中，让Reference Image 1中的人物作为画面中的女子。在背景墙上挂上Reference Image 3中的画作，并在右侧的桌子上放置Reference Image 2中的台灯。画面中的男子需穿着白色衬衫、浅黄色马甲和棕色长裤。场景中还需包含左侧的木制书桌和椅子、后方的木制陈列柜及摆件、一扇半开的白门，以及右侧的一张红色皮质单人沙发，沙发上隐约可见另一人的手臂。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. In this vintage-style indoor scene with warm lighting, use the person in Reference Image 1 as the woman in the video. Hang the painting from Reference Image 3 on the background wall, and place the lamp from Reference Image 2 on the table on the right. The man in the scene should wear a white shirt, a light yellow vest, and brown trousers. The scene must also include a wooden desk and chairs on the left, a wooden display cabinet with ornaments in the back, a half-open white door, and a red leather armchair on the right, with another person's arm faintly visible resting on it.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman",
+            "role_en": "woman emerging from behind the man in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "desk lamp",
+            "role_en": "table lamp on the right side of the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "landscape painting",
+            "role_en": "serve as the painting hanging on the background wall in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/018",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "018",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/018/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/018/ref_1.png",
+          "cross_aspect/content_structure/storyboard/references/018/ref_2.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。使用Reference Image 1作为场景，让Reference Image 2中的人物出现其中。人物下身穿黑色短裙，手中拿着白色荷叶边织物。整体呈现温暖的室内光照与电影质感。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 as the scene and place the person from Reference Image 2 in it. The person wears a black mini skirt and holds a white ruffled fabric. Apply warm indoor lighting and a cinematic style.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "indoor scene",
+            "role_en": "provide the background environment of the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman",
+            "role_en": "provide the target video's main character appearance and top"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/019",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "019",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/019/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/019/ref_1.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。生成一段古装仙侠风格的视频，让Reference Image 1中的人物出现在画面中。场景设定在明亮的户外，地面为白色石板，背景虚化处散落着几具倒下的躯体。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Generate a Xianxia-style video featuring the person from Reference Image 1. The scene is set outdoors in bright lighting with a white stone floor, and blurred fallen bodies are scattered in the background.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man in period costume",
+            "role_en": "provide references for the main video character’s appearance, hairstyle, clothing, makeup, and styling"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/020",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "020",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/020/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/020/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/020/ref_2.jpg",
+          "cross_aspect/content_structure/storyboard/references/020/ref_3.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。场景设定为复古风格的传统中药铺，背景有木制药柜和几名忙碌的伙计。将Reference Image 1用于草稿中率先出场并匆忙行走的男子；Reference Image 2用于随后出场的两人中较年长的一位；Reference Image 3用于与他同行的另一位男子。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Set the scene in a retro traditional Chinese pharmacy with wooden medicine cabinets and busy clerks in the background. Use Reference Image 1 for the first man walking hurriedly in the draft. Use Reference Image 2 for the older of the two men who enter later, and Reference Image 3 for his companion.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "bald elderly man wearing a gray long gown",
+            "role_en": "serve as the appearance reference for the man who appears first and walks hurriedly in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "elderly man wearing a magua jacket",
+            "role_en": "as the appearance reference for the older man who appears later in the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man in a suit",
+            "role_en": "serve as the appearance reference for the man accompanying the older man in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/021",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "021",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/021/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/021/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/021/ref_2.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。视频中包含一男一女，请使用Reference Image 2作为女性角色的外观参考，使用Reference Image 1作为男性角色的外观参考。场景设定在一个现代、昏暗的酒吧吧台前，背景有微弱的蓝色环境光，整体呈现写实、电影般的质感。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. The video features a man and a woman; use Reference Image 2 for the woman's appearance and Reference Image 1 for the man's appearance. Set the scene at a modern, dimly lit bar counter with a faint blue ambient light in the background, maintaining a realistic, cinematic style.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man in a suit",
+            "role_en": "provide appearance and clothing references for the male character in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman wearing a pink coat",
+            "role_en": "provide the appearance and clothing reference for the female character in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/022",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "022",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/022/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/022/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/022/ref_2.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。将Reference Image 1作为左侧人物，Reference Image 2作为右侧人物，两人均穿着各自Reference Image 1、Reference Image 2中的服装。补充环境为户外枯树林，背景散落干枝落叶。采用写实电影风格，自然光照，呈现偏暗的大地色调氛围。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 1 for the left person and Reference Image 2 for the right person, both wearing their referenced clothing. Set the environment in an outdoor dead forest with dry branches and leaves. Apply a realistic cinematic style with natural lighting and muted earthy tones.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "Black man wearing a beanie",
+            "role_en": "man talking on the left of the target video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "short-haired woman",
+            "role_en": "woman turning her head on the right side of the target video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/023",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "023",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/023/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/023/ref_1.png",
+          "cross_aspect/content_structure/storyboard/references/023/ref_2.png",
+          "cross_aspect/content_structure/storyboard/references/023/ref_3.jpg",
+          "cross_aspect/content_structure/storyboard/references/023/ref_4.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。以Reference Image 2为背景。左侧坐着Reference Image 3的男子，右侧是Reference Image 4的女子。桌上放置Reference Image 1的糕点，补充金色酒具与葡萄。古装剧风格，室内光线柔和。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Follow the draft video for structure and motion. Use Reference Image 2 as background. The man from Reference Image 3 sits left, the woman from Reference Image 4 is right. Place Reference Image 1's pastries on the table, adding golden wine vessels and grapes. Ancient costume drama style, soft indoor lighting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "green pastry",
+            "role_en": "food on the table"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "indoor furnishings",
+            "role_en": "background setting"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man in a dark traditional robe",
+            "role_en": "man sitting on the left"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "woman in light-colored clothing",
+            "role_en": "woman standing up on the right"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/024",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "024",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/024/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/024/ref_1.png",
+          "cross_aspect/content_structure/storyboard/references/024/ref_2.png",
+          "cross_aspect/content_structure/storyboard/references/024/ref_3.jpg"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。使用Reference Image 3作为人物，Reference Image 1作为桌上杯子，Reference Image 2作为背景。采用写实风格，自然光照。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 3 as the character, Reference Image 1 as the cup, and Reference Image 2 as the background. Maintain a realistic style with natural lighting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "stainless-steel cup",
+            "role_en": "cup on the table"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "indoor scene",
+            "role_en": "as the background environment"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "woman",
+            "role_en": "as the main character"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_storyboard/025",
+      "task_id": "multi_reference_storyboard",
+      "sample_id": "025",
+      "category": null,
+      "modalities": [
+        "video",
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "cross_aspect/content_structure/storyboard/references/025/reference_video_01.mp4"
+        ],
+        "image": [
+          "cross_aspect/content_structure/storyboard/references/025/ref_1.jpg",
+          "cross_aspect/content_structure/storyboard/references/025/ref_2.png"
+        ],
+        "text_cn": "请以Reference Video 1作为主要结构控制，将其中的画面视为按时序排列的关键锚点。成片应依次贴合这些锚点，并自然补全锚点之间的连续运动，保持动作节奏、空间关系和叙事连贯。草稿中的线条、灰稿、文字及标记仅用于结构引导，不得出现在最终视频中；成片不得包含字幕、logo、水印或时间戳。使用Reference Image 2作为整个视频的场景参考。让Reference Image 1中的人物作为画面左侧的主体。在画面右侧，补充一个未在Reference Image 1、Reference Image 2中出现的年轻男孩，他穿着黑白条纹毛衣内搭带领衬衫，下身穿深色长裤和深色鞋子。男孩手里拿着一本书。在两人中间的茶几上，补充几个骷髅头摆件。整体保持温馨的室内暖光氛围。",
+        "text_en": "Use Reference Video 1 as the primary structural guide and treat its frames as ordered key anchors. Match these anchors closely while synthesizing smooth, natural motion between them, preserving action timing, spatial relationships, and narrative continuity. Sketch lines, grey drafts, text, and annotations are structural guides only and must not appear in the final video, which must contain no subtitles, logos, watermarks, or timestamps. Use Reference Image 2 as the scene reference for the entire video. Feature the person from Reference Image 1 as the main subject on the left side of the frame. On the right side, add a young boy not seen in Reference Image 1, Reference Image 2; he should be wearing a black and white striped sweater over a collared shirt, dark pants, and dark shoes. The boy is holding a book. On the coffee table between them, add a few skull ornaments. Maintain a cozy, warm indoor lighting atmosphere throughout.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "girl wearing glasses",
+            "role_en": "character reference for the girl on the left in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "indoor room",
+            "role_en": "serve as the background setting reference for the video"
+          }
+        ]
+      }
+    }
+  ]
+}

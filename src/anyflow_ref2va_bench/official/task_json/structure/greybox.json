@@ -1,0 +1,331 @@
+{
+  "task_family": "Structure",
+  "subtask": "Greybox",
+  "path_base": "task_assets",
+  "sample_count": 19,
+  "samples": [
+    {
+      "case_id": "greybox/001",
+      "task_id": "greybox",
+      "sample_id": "001",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/001/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. An outdoor street market features green vendor tents adorned with lanterns under bright daylight. In the foreground, a dark-haired man in a teal shirt with a pink stripe stands near a purple-haired woman wearing a yellow and blue top. Behind them, a woman in a yellow jacket and green shorts stands on a stage. Several bystanders in casual clothing populate the paved area.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，阳光明媚的集市设有绿色帐篷。前景中，穿青色衬衫男子与穿黄蓝上衣紫发女子并立。后方舞台上站着穿黄夹克绿短裤的女子，周围有旁观者。"
+      }
+    },
+    {
+      "case_id": "greybox/002",
+      "task_id": "greybox",
+      "sample_id": "002",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/002/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. An outdoor street market features green vendor tents adorned with lanterns under bright daylight. In the foreground, a dark-haired man in a teal shirt with a pink stripe stands near a purple-haired woman wearing a yellow and blue top. Behind them, a woman in a yellow jacket and green shorts stands on a stage. Several bystanders in casual clothing populate the paved area, surrounded by vibrant colors.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，阳光明媚的集市设有绿色帐篷。前景中，穿青色衬衫男子与穿黄蓝上衣紫发女子并立。后方舞台上站着穿黄夹克绿短裤的女子，周围有旁观者，色彩鲜艳。"
+      }
+    },
+    {
+      "case_id": "greybox/003",
+      "task_id": "greybox",
+      "sample_id": "003",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/003/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. Giant, skeletal claw structures composed of a dark, textured material dominate the scene. They are heavily veined with glowing, intense red and orange light resembling molten lava, with small glowing particles floating nearby. The background features a dramatic sky filled with dark, turbulent clouds. A bright, ethereal blue light pierces the cloud cover, illuminating a vast, dark body of water below.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，巨大的深色骨骼状利爪表面布满熔岩般发光的红橙色脉络，伴有发光微粒。背景是暗色云层密布的天空，明亮的蓝光穿透云层，照亮下方幽暗的水面。"
+      }
+    },
+    {
+      "case_id": "greybox/004",
+      "task_id": "greybox",
+      "sample_id": "004",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/004/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. A man with long silver hair tied in a low ponytail and fair skin wears a dark grey button-down shirt and a small earring. Behind him stands a woman with long teal hair in a high ponytail, wearing a pink off-the-shoulder top. The background consists of abstract, radiating wavy lines in shades of orange, pink, and white. The lighting is bright and even.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，银色长发低马尾男子身穿深灰衬衫，戴着耳环。身后是一位青色高马尾女子，穿着粉色露肩上衣。背景为橙、粉、白相间的抽象放射状波浪线。光线明亮。"
+      }
+    },
+    {
+      "case_id": "greybox/005",
+      "task_id": "greybox",
+      "sample_id": "005",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/005/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. A man with long silver hair tied in a low ponytail and fair skin wears a dark grey button-down shirt and a small earring. Behind him stands a woman with long teal hair in a high ponytail, wearing a pink off-the-shoulder top. The background consists of abstract, radiating wavy lines in shades of orange, pink, and white. The lighting is bright and even.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，银色长发低马尾男子身穿深灰衬衫，戴着耳环。身后是一位青色高马尾女子，穿着粉色露肩上衣。背景为橙、粉、白相间的抽象放射状波浪线。光线明亮。"
+      }
+    },
+    {
+      "case_id": "greybox/006",
+      "task_id": "greybox",
+      "sample_id": "006",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/006/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. A young man with spiky red hair is outdoors under a bright blue sky with white clouds. He wears a vibrant red jacket, a dark patterned shirt, and a black belt. Beside him are two dark-haired young women; one wears a dark suit with a red tie, and the other wears glasses and a similar outfit. The background features a stepped structure under bright, sunny lighting.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，红发男子在户外，背景是蓝天白云。他穿红夹克、深色衬衫与黑腰带。两名黑发女子穿深色西装在旁，一人戴眼镜。背景有阶梯结构，光线明亮。"
+      }
+    },
+    {
+      "case_id": "greybox/007",
+      "task_id": "greybox",
+      "sample_id": "007",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/007/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. A young man with spiky red hair is outdoors under a bright blue sky with white clouds. He wears a vibrant red jacket, a dark patterned shirt, and a black belt. Beside him are two dark-haired young women; one wears a dark suit with a red tie, and the other wears glasses and a similar outfit. The background features a stepped structure under bright, sunny lighting.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，红发男子在户外，背景是蓝天白云。他穿红夹克、深色衬衫与黑腰带。两名黑发女子穿深色西装在旁，一人戴眼镜。背景有阶梯结构，光线明亮。"
+      }
+    },
+    {
+      "case_id": "greybox/008",
+      "task_id": "greybox",
+      "sample_id": "008",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/008/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. A young man with long, straight, dark hair and pale skin features sharp facial contours and light-colored eyes. He wears dark, leather-like armor adorned with intricate, silver metallic patterns on the shoulders and collar. The background is out of focus, showing a textured, rocky surface and a glowing, horizontal orange and gold element. Soft, dramatic lighting highlights the man's face against the darker surroundings.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，黑发白肤的男子五官立体。他身穿深色皮质铠甲，肩颈处饰有银色金属纹理。模糊背景呈现粗糙岩石和发光的橙金色水平结构。柔和光线照亮他的脸庞。"
+      }
+    },
+    {
+      "case_id": "greybox/009",
+      "task_id": "greybox",
+      "sample_id": "009",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/009/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. A young man with long, straight, dark hair and pale skin features sharp facial contours and light-colored eyes. He wears dark, leather-like armor adorned with intricate, silver metallic patterns on the shoulders and collar. The background is out of focus, showing a textured, rocky surface and a glowing, horizontal orange and gold element. Soft, dramatic lighting highlights the man's face against the darker surroundings.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，黑发白肤的男子五官立体。他身穿深色皮质铠甲，肩颈处饰有银色金属纹理。模糊背景呈现粗糙岩石和发光的橙金色水平结构。柔和光线照亮他的脸庞。"
+      }
+    },
+    {
+      "case_id": "greybox/010",
+      "task_id": "greybox",
+      "sample_id": "010",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/010/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. A young man with dark eyebrows and black hair wears a dark high-collared garment in the foreground. Behind him is a figure with red hair, animal ears, and a white fur collar. The background features a dark starry sky and glowing golden buildings. Cool purple ambient light mixes with warm golden highlights on their faces.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，黑发浓眉男子身穿深色高领衣位于前方。身后是红发兽耳、戴白毛领的人物。背景为黑暗星空与发光金色建筑。冷紫色环境光与温暖金色面部高光交织。"
+      }
+    },
+    {
+      "case_id": "greybox/011",
+      "task_id": "greybox",
+      "sample_id": "011",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/011/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. A young man with dark eyebrows and black hair wears a dark high-collared garment in the foreground. Behind him is a figure with red hair, animal ears, and a white fur collar. The background features a dark starry sky and glowing golden buildings. Cool purple ambient light mixes with warm golden highlights on their faces.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，黑发浓眉男子身穿深色高领衣位于前方。身后是红发兽耳、戴白毛领的人物。背景为黑暗星空与发光金色建筑。冷紫色环境光与温暖金色面部高光交织。"
+      }
+    },
+    {
+      "case_id": "greybox/012",
+      "task_id": "greybox",
+      "sample_id": "012",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/012/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. A young man with long dark hair and a red hairpiece wears an elaborate white robe with teal and gold accents. Behind him are three other men in traditional dark green and red robes. The environment features a dark, stormy sky filled with a massive vertical swirl of shattered, reddish-brown floating rocks. The lighting is moody and dramatic, highlighting the white garments against the dark grey background.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，黑发男子戴红发饰，穿青金点缀的白袍。身后有三名穿红绿长袍的男子。背景是阴沉的深灰天空，布满破碎的红棕色悬浮岩石，光线昏暗，色调冷峻。"
+      }
+    },
+    {
+      "case_id": "greybox/013",
+      "task_id": "greybox",
+      "sample_id": "013",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/013/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. A young man with long dark hair and a red hairpiece wears an elaborate white robe with teal and gold accents. Behind him are three other men in traditional dark green and red robes. The environment features a dark, stormy sky filled with a massive vertical swirl of shattered, reddish-brown floating rocks. The lighting is moody and dramatic, highlighting the white garments against the dark grey background.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，黑发男子戴红发饰，穿青金点缀的白袍。身后有三名穿红绿长袍的男子。背景是阴沉的深灰天空，布满破碎的红棕色悬浮岩石，光线昏暗，色调冷峻。"
+      }
+    },
+    {
+      "case_id": "greybox/014",
+      "task_id": "greybox",
+      "sample_id": "014",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/014/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. A young woman features pale skin, closed eyes with long dark eyelashes, soft pink blush, and pink lips. Short, dark, slightly messy bangs frame her face. A bright cyan crystalline dangling earring hangs from her ear on a gold chain. The dark, out-of-focus background displays intricate gold and black circular patterns. Soft, diffused lighting highlights her delicate facial features against the moody backdrop.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，一位年轻女子皮肤白皙，双眼微闭，有着深色长睫毛、柔和的粉色腮红和嘴唇。黑色短刘海略显凌乱地垂在脸颊旁。她的耳朵上戴着带有金色链条的明亮青色水晶吊坠耳环。深色背景中隐约可见复杂的黑金圆形图案。柔和的光线突出了她精致的面部特征。"
+      }
+    },
+    {
+      "case_id": "greybox/015",
+      "task_id": "greybox",
+      "sample_id": "015",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/015/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. A young woman features pale skin, closed eyes with long dark eyelashes, soft pink blush, and pink lips. Short, dark, slightly messy bangs frame her face. A bright cyan crystalline dangling earring hangs from her ear on a gold chain. The dark, out-of-focus background displays intricate gold and black circular patterns. Soft, diffused lighting highlights her delicate facial features against the moody backdrop.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，一位年轻女子皮肤白皙，双眼微闭，有着深色长睫毛、柔和的粉色腮红和嘴唇。黑色短刘海略显凌乱地垂在脸颊旁。她的耳朵上戴着带有金色链条的明亮青色水晶吊坠耳环。深色背景中隐约可见复杂的黑金圆形图案。柔和的光线突出了她精致的面部特征。"
+      }
+    },
+    {
+      "case_id": "greybox/016",
+      "task_id": "greybox",
+      "sample_id": "016",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/016/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. Two silhouetted figures are positioned on a rocky peak against a fiery, dark red and orange sky filled with swirling clouds. The larger, muscular figure on the left has one arm extended, connecting to the neck area of the smaller, slimmer figure suspended in the air. The ground below is dark and uneven, featuring indistinct shapes resembling fallen bodies. A bright, intense light source shines directly behind the figures, casting them in deep shadow with a strong backlight effect. The color palette is dominated by intense reds, oranges, and blacks.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，两个剪影人物立于岩石堆上，背景是暗红与橙色交织、云层翻滚的如火天空。左侧魁梧的身影伸出一臂，与悬空的瘦小身影颈部相连。下方地面崎岖昏暗，散布着形似躯体的黑影。耀眼的强光从两人正后方射出，形成强烈的逆光，使人物隐入暗影。画面被浓烈的红、橙、黑色主导。"
+      }
+    },
+    {
+      "case_id": "greybox/017",
+      "task_id": "greybox",
+      "sample_id": "017",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/017/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. Two silhouetted figures are positioned on a rocky peak against a fiery, dark red and orange sky filled with swirling clouds. The larger, muscular figure on the left has one arm extended, connecting to the neck area of the smaller, slimmer figure suspended in the air. The ground below is dark and uneven, featuring indistinct shapes resembling fallen bodies. A bright, intense light source shines directly behind the figures, casting them in deep shadow with a strong backlight effect. The color palette is dominated by intense reds, oranges, and blacks.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，两个剪影人物立于岩石堆上，背景是暗红与橙色交织、云层翻滚的如火天空。左侧魁梧的身影伸出一臂，与悬空的瘦小身影颈部相连。下方地面崎岖昏暗，散布着形似躯体的黑影。耀眼的强光从两人正后方射出，形成强烈的逆光，使人物隐入暗影。画面被浓烈的红、橙、黑色主导。"
+      }
+    },
+    {
+      "case_id": "greybox/018",
+      "task_id": "greybox",
+      "sample_id": "018",
+      "category": "photoreal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/018/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a photoreal live-action style video. A dark, stormy forest environment features massive, swirling gray tornadoes rising into a cloudy sky. Suspended between the funnels is a figure glowing with bright purple light, wearing dark garments. In the foreground, the back of a character with long, straight black hair is visible, wearing a light-colored outfit with metallic gold shoulder details. The lighting is dim and moody, dominated by cool blues, grays, and striking purple luminescence.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段真人实拍风格视频，黑暗森林中，巨大的灰色龙卷风盘旋升空。半空悬浮着闪烁紫光的人影。前景可见黑色长直发的背影，身穿浅色衣物。光线昏暗，以冷蓝、灰和紫光为主。"
+      }
+    },
+    {
+      "case_id": "greybox/019",
+      "task_id": "greybox",
+      "sample_id": "019",
+      "category": "cg_realistic",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/greybox/references/019/reference_video_01.mp4"
+        ],
+        "text_en": "Strictly based on the geometry and motion of the greybox reference, generate a high-quality realistic 3D animated render style video with refined materials, global illumination, and clean cinematic lighting. A dark, stormy forest environment features massive, swirling gray tornadoes rising into a cloudy sky. Suspended between the funnels is a figure glowing with bright purple light, wearing dark garments. In the foreground, the back of a character with long, straight black hair is visible, wearing a light-colored outfit with metallic gold shoulder details. The lighting is dim and moody, dominated by cool blues, grays, and striking purple luminescence.",
+        "text_cn": "以白模参考的几何与运动为依据，生成一段高质量写实3D动画渲染风格视频，黑暗森林中，巨大的灰色龙卷风盘旋升空。半空悬浮着闪烁紫光的人影。前景可见黑色长直发的背影，身穿浅色衣物。光线昏暗，以冷蓝、灰和紫光为主。"
+      }
+    }
+  ]
+}

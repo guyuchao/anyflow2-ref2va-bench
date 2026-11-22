@@ -1,0 +1,1528 @@
+{
+  "task_family": "Cross-aspect",
+  "subtask": "Content + Style",
+  "path_base": "task_assets",
+  "sample_count": 40,
+  "samples": [
+    {
+      "case_id": "mr2v_content_presentation/001",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "001",
+      "category": "coupling_冲突·东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/001/ref_1.png",
+          "cross_aspect/content_style/references/001/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Inside a large airport departure hall, the subject from Reference Image 1 pushes a silver luggage cart through the check-in area beneath a glass roof while flight boards update in the distance.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：大型机场出发大厅内，Reference Image 1中的主体推着银色行李车穿过玻璃穹顶下的值机区，电子航班牌在远处不断刷新。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "ink-wash young martial hero in a moon-white long robe with a red hair ribbon",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "ink-wash style (rarity T1_common)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/002",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "002",
+      "category": "coupling_中立·东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/002/ref_1.png",
+          "cross_aspect/content_style/references/002/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: In the produce section of a modern supermarket, the subject from Reference Image 1 pulls a small shopping basket along the shelves as several apples roll from a tilted display into the aisle.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：现代超市的果蔬区里，Reference Image 1中的主体拖着一只小购物篮沿货架前行，几只圆苹果从倾斜的陈列台滚到过道中央。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "round and chubby giant panda cub",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "Shanghai Art Factory style (rarity T1_common)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/003",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "003",
+      "category": "coupling_中立·东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/003/ref_1.png",
+          "cross_aspect/content_style/references/003/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: On the platform of a seaside weather station, the subject from Reference Image 1 hops from the railing to an anemometer and pecks at a loose red switch while waves strike the rocks below.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：海边气象站的平台上，Reference Image 1中的主体从栏杆跳到风速仪旁，低头啄动一枚松动的红色开关，远处浪花拍打礁石。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "blue-and-yellow macaw",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "Gongbi style (rarity T2_medium)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/004",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "004",
+      "category": "coupling_冲突·数字艺术",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/004/ref_1.png",
+          "cross_aspect/content_style/references/004/ref_2.png",
+          "cross_aspect/content_style/references/004/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for the subject. Reference Image 1 and Reference Image 2 show different views of the same subject. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: Inside a self-service laundromat, the subject turns away from a row of dryers, walks to a long table, shakes out a freshly dried white sheet, and folds it neatly.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2作为主体外观参考；Reference Image 1、Reference Image 2展示同一主体的不同视角。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：自助洗衣店内，主体从一排滚筒洗衣机前转身走向长桌，抖开一张刚烘干的白色床单并将它整齐折叠。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "pixel-art style (rarity T1_common)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/005",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "005",
+      "category": "coupling_中立·材质艺术",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/005/ref_1.png",
+          "cross_aspect/content_style/references/005/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Inside a glass greenhouse, the subject from Reference Image 1 carries a green watering can along the central path and waters rows of tomato plants of varying heights.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：玻璃温室中，Reference Image 1中的主体提起绿色浇水壶沿中央小径缓慢前行，为两侧高低错落的番茄苗逐株浇水。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "sci-fi mecha with olive-green armor and yellow-black warning stripes",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "stained-glass mosaic style (rarity T2_medium)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/006",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "006",
+      "category": "coupling_冲突·东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/006/ref_1.png",
+          "cross_aspect/content_style/references/006/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: In a children's library area, the subject from Reference Image 1 jumps from a low bookshelf onto a cushion and nudges a thick picture book back from the shelf edge with its forehead.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：图书馆儿童阅览区里，Reference Image 1中的主体从矮书架顶端跳到软垫上，用额头推回一本伸出书架边缘的厚绘本。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "plush unicorn with a rainbow mane and golden spiral horn",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "shadow-puppet style (rarity T3_rare)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/007",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "007",
+      "category": "coupling_中立·手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/007/ref_1.png",
+          "cross_aspect/content_style/references/007/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Inside a ferry repair shed, the subject from Reference Image 1 assembles a small sailboat model at a wooden bench, then lifts it to inspect the newly attached white sail.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：渡轮维修棚内，Reference Image 1中的主体坐在木质工作台前组装一艘小帆船模型，随后举起船身检查刚装好的白色船帆。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "3D cartoon girl with brown explosive curls and work overalls",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "paper-cut collage style (rarity T2_medium)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/008",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "008",
+      "category": "coupling_冲突·手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/008/ref_1.png",
+          "cross_aspect/content_style/references/008/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Inside an indoor fencing hall, the subject from Reference Image 1 advances along a training mat with a sword, blocks a suspended swinging weight with the shield, and then strikes a wooden target ahead.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：室内击剑训练馆中，Reference Image 1中的主体持剑沿训练垫向前迈步，用盾牌挡开吊起的摆锤，随后挥剑击中前方的木制标靶。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "knight in cobalt-blue heavy armor with gold trim and a red-plumed helmet",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "fabric/patchwork style (rarity T3_rare)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/009",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "009",
+      "category": "coupling_中立·手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/009/ref_1.png",
+          "cross_aspect/content_style/references/009/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Outside a subway entrance after rain, the subject from Reference Image 1 runs through shallow puddles toward the steps and stops beneath a glass canopy to shake water from an umbrella.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：雨后的地铁入口外，Reference Image 1中的主体踩过浅水洼跑向台阶，停在玻璃雨棚下甩去雨伞上的水珠。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "little girl with yellow raincoat, pigtails, and a teddy bear",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "clay style (rarity T3_rare)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/010",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "010",
+      "category": "coupling_自然·手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/010/ref_1.png",
+          "cross_aspect/content_style/references/010/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Inside an equestrian training arena, the subject from Reference Image 1 trots along a white rail and then uses its muzzle to push a large blue ball between two marker poles.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：室内马术训练场中，Reference Image 1中的主体沿白色围栏小跑，随后用鼻尖推动一只蓝色大球穿过两根标志杆。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "black Friesian horse with a diamond-shaped white mark on its forehead",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "felt style (rarity T3_rare)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/011",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "011",
+      "category": "coupling_自然·手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/011/ref_1.png",
+          "cross_aspect/content_style/references/011/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Inside a busy supermarket, the subject from Reference Image 1 flies from a shopping-cart handle to the top of a produce shelf, pecks at a tilted small sign, and then spreads its wings and returns to the cart.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：营业中的大型超市里，Reference Image 1中的主体从购物车把手飞到果蔬货架顶端，低头啄动一只倾斜的小标牌，随后展翅飞回购物车。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "gray cockatiel",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "watercolor style (rarity T1_common)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/012",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "012",
+      "category": "coupling_中立·手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/012/ref_1.png",
+          "cross_aspect/content_style/references/012/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: In a pottery classroom, the subject from Reference Image 1 presses wet clay on a wheel and gradually shapes it into a tall-necked jar as the wheel speeds up.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：陶艺教室内，Reference Image 1中的主体坐在转盘前按压一团湿黏土，转盘加速后双手逐渐塑出一只高口陶罐。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "boxer with an eagle tattoo on his back and a scar on his left brow",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "pencil-sketch style (rarity T1_common)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/013",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "013",
+      "category": "coupling_中立·手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/013/ref_1.png",
+          "cross_aspect/content_style/references/013/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: At an afternoon rooftop skatepark, the subject from Reference Image 1 accelerates down a ramp, jumps over a low wooden box, lands on the concrete, and keeps moving.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：午后的屋顶滑板场上，Reference Image 1中的主体沿斜坡加速滑行，跃过一只低矮木箱后落回水泥地面继续前进。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "skateboarding boy in a purple hoodie and green baseball cap",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "impasto style (rarity T2_medium)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/014",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "014",
+      "category": "coupling_冲突·手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/014/ref_1.png",
+          "cross_aspect/content_style/references/014/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Inside a botanical conservatory, the subject from Reference Image 1 carries a wicker basket through rose trellises and stops at a stone table to trim freshly cut white flowers.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：植物园的玻璃花房中，Reference Image 1中的主体提着藤篮穿过玫瑰花架，停在石桌旁修剪一束刚采下的白色花枝。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "princess with long wavy golden hair and a sapphire crown",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "black-and-white woodcut-print style (rarity T2_medium)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/015",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "015",
+      "category": "coupling_中立·日系动漫",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/015/ref_1.png",
+          "cross_aspect/content_style/references/015/ref_2.png",
+          "cross_aspect/content_style/references/015/ref_3.png",
+          "cross_aspect/content_style/references/015/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2 and Reference Image 3 only as appearance references for the subject. Reference Image 1, Reference Image 2, and Reference Image 3 show different views of the same subject. Use Reference Image 4 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3, Reference Image 4. Following the reference requirements above, generate a video depicting the following: Inside a modern observatory, the subject climbs a spiral staircase to the viewing platform, turns the handwheel of a large telescope, and slides open one panel of the domed roof.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3作为主体外观参考；Reference Image 1、Reference Image 2、Reference Image 3展示同一主体的不同视角。请仅将Reference Image 4作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：现代天文台内，主体沿环形楼梯走上观测平台，转动大型望远镜的手轮并推开半圆穹顶的一扇滑门。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in Image 3: serve as the third appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 4,
+            "type": "style_image",
+            "subject_en": "Studio Ghibli style (rarity T1_common)",
+            "role_en": "Image 4: serve as the overall visual-style reference for the video; apply the style to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/016",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "016",
+      "category": "coupling_中立·日系动漫",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/016/ref_1.png",
+          "cross_aspect/content_style/references/016/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: In a bakery kitchen at dawn, the subject from Reference Image 1 examines a trail of footprints through spilled flour, then bends down to retrieve a fallen brass key beside the oven.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：清晨的面包房厨房里，Reference Image 1中的主体沿撒有面粉的地面查看一串脚印，随后弯腰从烤箱旁捡起一枚掉落的黄铜钥匙。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "old man with silver hair and a goatee, wearing a dark-brown Chinese tunic suit",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "Makoto Shinkai style (rarity T1_common)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/017",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "017",
+      "category": "coupling_中立·日系动漫",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/017/ref_1.png",
+          "cross_aspect/content_style/references/017/ref_2.png",
+          "cross_aspect/content_style/references/017/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for the subject. Reference Image 1 and Reference Image 2 show different views of the same subject. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: On the open deck of a cross-harbor ferry, the subject opens a transparent umbrella and turns once into the sea breeze, sending droplets from its edge toward the blue railing.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2作为主体外观参考；Reference Image 1、Reference Image 2展示同一主体的不同视角。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：跨海渡轮的露天甲板上，主体撑开一把透明雨伞迎着海风旋转一周，伞沿甩出的水珠落在蓝色栏杆旁。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "shoujo manga style (rarity T1_common)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/018",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "018",
+      "category": "coupling_中立·日系动漫",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/018/ref_1.png",
+          "cross_aspect/content_style/references/018/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: In a hospital rooftop garden, the subject from Reference Image 1 folds a paper airplane beside a bench and throws it over a low hedge covered with white flowers.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：医院屋顶花园里，Reference Image 1中的主体坐在长椅旁折好一架纸飞机，抬手将它掷过开满白花的矮树篱。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female mage in a deep-purple star-patterned robe holding a blue crystal staff",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "healing illustration style (rarity T2_medium)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/019",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "019",
+      "category": "coupling_中立·欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/019/ref_1.png",
+          "cross_aspect/content_style/references/019/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: At the entrance to an underground car park, the subject from Reference Image 1 directs traffic between reflective cones and raises a long pole to guide a white van through the turn.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：地下停车场的入口处，Reference Image 1中的主体站在反光路锥之间指挥车辆转弯，抬起长杆示意一辆白色货车缓慢通过。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Peking Opera martial male role with red-and-black face paint, four back flags, and a red-tasseled spear",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "cyberpunk style (rarity T1_common)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/020",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "020",
+      "category": "coupling_自然·欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/020/ref_1.png",
+          "cross_aspect/content_style/references/020/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Under the canopy of an early-morning fish market, the subject from Reference Image 1 repairs a torn net beside wooden crates and untangles its blue floats one by one.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：清晨鱼市的遮雨棚下，Reference Image 1中的主体坐在木箱旁修补一张破损渔网，随后把缠住的蓝色浮球逐个解开。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "old fisherman wearing a bamboo conical hat, holding a long pipe in his mouth, with a fishing net over his shoulder",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "pop-art style (rarity T1_common)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/021",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "021",
+      "category": "coupling_自然·欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/021/ref_1.png",
+          "cross_aspect/content_style/references/021/ref_2.png",
+          "cross_aspect/content_style/references/021/ref_3.png",
+          "cross_aspect/content_style/references/021/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2 and Reference Image 3 only as appearance references for the subject. Reference Image 1, Reference Image 2, and Reference Image 3 show different views of the same subject. Use Reference Image 4 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3, Reference Image 4. Following the reference requirements above, generate a video depicting the following: At an amusement park at dusk, the subject runs past a lit carousel after a straw hat carried by the wind and catches it beside the ticket booth.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3作为主体外观参考；Reference Image 1、Reference Image 2、Reference Image 3展示同一主体的不同视角。请仅将Reference Image 4作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：傍晚的游乐园里，主体跑过亮灯的旋转木马追赶一顶被风吹走的草帽，最后在售票亭旁伸手将它接住。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in Image 3: serve as the third appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 4,
+            "type": "style_image",
+            "subject_en": "classic Disney cartoon (rarity T1_common)",
+            "role_en": "Image 4: serve as the overall visual-style reference for the video; apply the style to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/022",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "022",
+      "category": "coupling_自然·欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/022/ref_1.png",
+          "cross_aspect/content_style/references/022/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Inside a corner arcade, the subject from Reference Image 1 inserts a token into a dance machine and follows the illuminated floor arrows while claw machines flash behind her.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：街角游戏厅内，Reference Image 1中的主体把代币投入跳舞机，跟随地面亮起的箭头连续踏步，身后的抓娃娃机闪烁彩灯。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "professional woman in a navy skirt suit and thin-framed glasses",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "vaporwave style (rarity T2_medium)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/023",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "023",
+      "category": "coupling_自然·欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/023/ref_1.png",
+          "cross_aspect/content_style/references/023/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: In a community boxing gym, the subject from Reference Image 1 hangs the magnifying glass on a corner post, puts red boxing gloves over both wings, then stands before a heavy bag and strikes it three times with the gloved wings.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：社区拳击馆中，Reference Image 1中的主体把放大镜挂在擂台角柱上，戴好一副红色拳击手套，随后站到沙袋前，用双翼连续击打沙袋三次。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "cartoon duck detective in a beige trench coat and deerstalker hat with a monocle",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "American retro cartoon/Fleischer style (rarity T3_rare)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/024",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "024",
+      "category": "coupling_中立·欧美卡通",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/024/ref_1.png",
+          "cross_aspect/content_style/references/024/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference. Use Reference Image 2 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2. Following the reference requirements above, generate a video depicting the following: Behind a convenience-store counter late at night, the subject from Reference Image 1 scans three items and places them in a paper bag as passing bus lights sweep across the window.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考。请仅将Reference Image 2作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：深夜便利店收银台后，Reference Image 1中的主体扫描三件商品并装入纸袋，门外驶过的公交车灯光扫过玻璃橱窗。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "chibi girl with pink hair, cat ears, and a strawberry-colored Lolita dress",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "style_image",
+            "subject_en": "lo-fi VHS style (rarity T3_rare)",
+            "role_en": "Image 2: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/025",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "025",
+      "category": "coupling_自然·卡通风格",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/025/ref_1.png",
+          "cross_aspect/content_style/references/025/ref_2.png",
+          "cross_aspect/content_style/references/025/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: In front of a community-garden tool shed, the subject from Reference Image 1 steadies a plank while the subject from Reference Image 2 paws at loose screws as they assemble a small birdhouse together.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：社区花园的工具棚前，Reference Image 1中的主体扶住一块木板，Reference Image 2中的主体用爪子拨动散落螺钉，两者合力组装一只小鸟屋。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "gray-haired grandmother in a jujube-red cardigan with a pearl brooch",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "orange tabby cat with four white-socked paws and a blue ribbon",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "plastic building-block toy style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/026",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "026",
+      "category": "coupling_自然·卡通风格",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/026/ref_1.png",
+          "cross_aspect/content_style/references/026/ref_2.png",
+          "cross_aspect/content_style/references/026/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: Inside a natural-history museum, the subject from Reference Image 2 chases a rolling globe past display cases while the subject from Reference Image 1 emerges from beneath a bench to stop it.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：自然博物馆大厅里，Reference Image 2中的主体追着一只滚动的地球模型跑过展柜，Reference Image 1中的主体从长椅下钻出挡住模型。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "gray lop-eared rabbit with a white left ear tip",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "little girl with yellow raincoat, pigtails, and a teddy bear",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "Chibi cartoon (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/027",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "027",
+      "category": "coupling_自然·卡通风格",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/027/ref_1.png",
+          "cross_aspect/content_style/references/027/ref_2.png",
+          "cross_aspect/content_style/references/027/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: At a mountain campsite, the subject from Reference Image 1 pulls a tent rope backward with its teeth while the subject from Reference Image 2 pins the other end with a paw, straightening the tilted tent together.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：山间露营地里，Reference Image 1中的主体咬住帐篷绳向后拉，Reference Image 2中的主体用前爪压住另一端，两者把歪斜帐篷重新固定。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "orange-and-white corgi wearing a red collar with a bone tag",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "orange tabby cat with four white-socked paws and a blue ribbon",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "Low Poly (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/028",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "028",
+      "category": "coupling_自然·手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/028/ref_1.png",
+          "cross_aspect/content_style/references/028/ref_2.png",
+          "cross_aspect/content_style/references/028/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: In a school art room, the subjects from Reference Image 1 and Reference Image 2 spread out a large sheet of poster paper and use rollers to apply red and blue paint.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：学校美术教室里，Reference Image 1、Reference Image 2中的主体并排铺开一张大型海报纸，分别用滚筒刷涂上红色和蓝色颜料。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "chibi girl with pink hair, cat ears, and a strawberry-colored Lolita dress",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "anime girl with mint-green twin tails in a sailor uniform",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "children's crayon style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/029",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "029",
+      "category": "coupling_中立·风格化",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/029/ref_1.png",
+          "cross_aspect/content_style/references/029/ref_2.png",
+          "cross_aspect/content_style/references/029/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: Inside a modern baking classroom, the subject from Reference Image 1 rolls dough into a circle while the subject from Reference Image 2 arranges sliced fruit on a tray, and they slide it into the oven together.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：现代烘焙教室内，Reference Image 1中的主体将面团擀成圆片，Reference Image 2中的主体把切好的水果整齐摆入烤盘，两人同时推盘入炉。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "ink-wash young martial hero in a moon-white long robe with a red hair ribbon",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "yarn 3D style (rarity T3_rare)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/030",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "030",
+      "category": "coupling_冲突·风格化",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/030/ref_1.png",
+          "cross_aspect/content_style/references/030/ref_2.png",
+          "cross_aspect/content_style/references/030/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: On a lake at dawn, the subject from Reference Image 1 watches the route from the bow of a wooden boat while the subject from Reference Image 2 rows rhythmically at the stern through beds of reeds.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：清晨湖面上，Reference Image 1中的主体坐在木船前端观察航向，Reference Image 2中的主体在后方有节奏地划桨，小船穿过成片芦苇。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "anime swordsman with short dark-red hair and a cross-shaped scar at the outer corner of his left eye",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "boxer with an eagle tattoo on his back and a scar on his left brow",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "origami 3D style (rarity T3_rare)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/031",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "031",
+      "category": "coupling_自然·影视·东方美学",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/031/ref_1.png",
+          "cross_aspect/content_style/references/031/ref_2.png",
+          "cross_aspect/content_style/references/031/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: In a narrow alley after rain, the subject from Reference Image 2 walks with a transparent umbrella while the subject from Reference Image 1 carries a sealed pastry box with both hands beneath it, and they weave around a series of puddles.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：雨后的狭窄街巷中，Reference Image 2中的主体撑着透明雨伞前行，Reference Image 1中的主体双手捧着一只封好的糕点盒走在伞下，两人绕过连续水洼。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "stout male chef in a white chef's uniform and black hat",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "Wong Kar-wai style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/032",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "032",
+      "category": "coupling_冲突·东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/032/ref_1.png",
+          "cross_aspect/content_style/references/032/ref_2.png",
+          "cross_aspect/content_style/references/032/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: At a desert archaeological camp, the subject from Reference Image 2 uses a mechanical arm to brush sand from a stone relief while the subject from Reference Image 1 picks up a pottery fragment beside a marker flag and carries it to the stone table, and they continue sorting the finds beneath a canopy.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：沙漠考古营地中，Reference Image 2中的主体用机械臂刷去石台浮雕上的沙土，Reference Image 1中的主体从标记旗旁叼起一块陶片送到石台边，两者在遮阳棚下继续整理发现物。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "orange-and-white corgi wearing a red collar with a bone tag",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "retro robot with a creamy-white and mint-green body, one blue eye, and a tracked base",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "Dunhuang mural style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/033",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "033",
+      "category": "coupling_冲突·东方传统",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/033/ref_1.png",
+          "cross_aspect/content_style/references/033/ref_2.png",
+          "cross_aspect/content_style/references/033/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: On a wooden pier at a harbor fish market, the subject from Reference Image 1 pulls an empty wicker basket while the subject from Reference Image 2 pushes from behind, weaving around passing carts to reach a stall.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：海港鱼市的木栈桥上，Reference Image 1中的主体拖着一只空藤篮，Reference Image 2中的主体推着篮沿前进，两者避开来往手推车抵达摊位。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "plush unicorn with a rainbow mane and golden spiral horn",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "gray lop-eared rabbit with a white left ear tip",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "ukiyo-e woodblock-print style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/034",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "034",
+      "category": "coupling_冲突·影视·东方美学",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/034/ref_1.png",
+          "cross_aspect/content_style/references/034/ref_2.png",
+          "cross_aspect/content_style/references/034/ref_3.png",
+          "cross_aspect/content_style/references/034/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for their corresponding subjects. Use Reference Image 4 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3, Reference Image 4. Following the reference requirements above, generate a video depicting the following: In an underground car park, the subject from Reference Image 1 holds an umbrella beneath dripping water, the subject from Reference Image 2 shines a flashlight at the deck, and the subject from Reference Image 3 steadies a tilted electric scooter as the three refit its loose wheel.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3分别作为对应主体的外观参考。请仅将Reference Image 4作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：地下停车场里，Reference Image 1中的主体举伞并用伞面挡住滴水，Reference Image 2中的主体用手电照向踏板，Reference Image 3中的主体扶住一辆倾斜的电动滑板车，三人合力重新装好脱落车轮。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "woman with side braids, wearing a white blue-floral qipao and holding a red oil-paper umbrella",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_3",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in image 3: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 4,
+            "type": "style_image",
+            "subject_en": "Hong Kong police-and-gangster film style (rarity T3_rare)",
+            "role_en": "Image 4: serve as the overall visual-style reference for the video; apply the style to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/035",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "035",
+      "category": "coupling_自然·摄影特效",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/035/ref_1.png",
+          "cross_aspect/content_style/references/035/ref_2.png",
+          "cross_aspect/content_style/references/035/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: In a snow-covered orchard, the subject from Reference Image 1 carries an empty basket between the trees while the subject from Reference Image 2 picks red apples from low branches, filling the basket beneath a wooden shelter.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：积雪覆盖的果园里，Reference Image 1中的主体提着空篮穿过树行，Reference Image 2中的主体从低枝摘下红苹果，两人在木棚下装满篮子。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "little girl with yellow raincoat, pigtails, and a teddy bear",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "gray-haired grandmother in a jujube-red cardigan with a pearl brooch",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "false-color infrared photography style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/036",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "036",
+      "category": "coupling_自然·平面设计",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/036/ref_1.png",
+          "cross_aspect/content_style/references/036/ref_2.png",
+          "cross_aspect/content_style/references/036/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: Inside an alpine cable-car station, the subject from Reference Image 1 pushes a luggage cart toward the cabin while the subject from Reference Image 2 catches a rolling backpack, and both board before the doors close.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：高山缆车站内，Reference Image 1中的主体推动一辆行李车靠近车厢，Reference Image 2中的主体抱住滚落的背包，两者在关门前进入缆车。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "retro robot with a creamy-white and mint-green body, one blue eye, and a tracked base",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "round and chubby giant panda cub",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "vintage travel-poster style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/037",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "037",
+      "category": "coupling_冲突·手绘肌理",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/037/ref_1.png",
+          "cross_aspect/content_style/references/037/ref_2.png",
+          "cross_aspect/content_style/references/037/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: Along a night-market street, the subject from Reference Image 1 leads with an umbrella while the subject from Reference Image 2 follows carrying a paper lantern, and both stop at the center of a stone bridge to look back.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：夜市长街上，Reference Image 1中的主体撑伞走在前方，Reference Image 2中的主体提着一盏纸灯跟随，两人在石桥中央同时停下回望。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "anime girl with mint-green twin tails in a sailor uniform",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "princess with long wavy golden hair and a sapphire crown",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "black-and-gold scratchboard style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/038",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "038",
+      "category": "coupling_中立·平面设计",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/038/ref_1.png",
+          "cross_aspect/content_style/references/038/ref_2.png",
+          "cross_aspect/content_style/references/038/ref_3.png",
+          "cross_aspect/content_style/references/038/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for their corresponding subjects. Use Reference Image 4 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3, Reference Image 4. Following the reference requirements above, generate a video depicting the following: Inside a modern art museum, a glass marble rolls down a ramp and the subjects from Reference Image 1, Reference Image 2, and Reference Image 3 chase it from three directions, surrounding it beside a circular display plinth.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3分别作为对应主体的外观参考。请仅将Reference Image 4作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：现代美术馆大厅里，一颗玻璃弹珠从斜坡滚下，Reference Image 1、Reference Image 2、Reference Image 3中的主体从三个方向追赶，最后在圆形展台旁将它围住。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "anthropomorphic blue-and-white porcelain teapot with scrolling lotus patterns and white gloves",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "plush unicorn with a rainbow mane and golden spiral horn",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_3",
+            "subject_en": "orange tabby cat with four white-socked paws and a blue ribbon",
+            "role_en": "subject in image 3: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 4,
+            "type": "style_image",
+            "subject_en": "minimal geometric illustration style (rarity T2_medium)",
+            "role_en": "Image 4: serve as the overall visual-style reference for the video; apply the style to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/039",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "039",
+      "category": "coupling_冲突·西方绘画",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/039/ref_1.png",
+          "cross_aspect/content_style/references/039/ref_2.png",
+          "cross_aspect/content_style/references/039/ref_3.png",
+          "cross_aspect/content_style/references/039/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for their corresponding subjects. Use Reference Image 4 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3, Reference Image 4. Following the reference requirements above, generate a video depicting the following: Inside a classical banquet hall, the subject from Reference Image 1 opens a tripod, the subject from Reference Image 2 carries over a long telescope, and the subject from Reference Image 3 adjusts the curtains as they aim it toward the full moon.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3分别作为对应主体的外观参考。请仅将Reference Image 4作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：古典宴会厅内，Reference Image 1中的主体展开三脚架，Reference Image 2中的主体搬来长筒望远镜，Reference Image 3中的主体调整窗帘，三人共同对准窗外的满月。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "hiker in an orange shell jacket carrying a backpack",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "skateboarding boy in a purple hoodie and green baseball cap",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_3",
+            "subject_en": "young man No. 23 in a black-and-white basketball jersey with dreadlocks",
+            "role_en": "subject in image 3: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 4,
+            "type": "style_image",
+            "subject_en": "Rococo oil-painting style (rarity T2_medium)",
+            "role_en": "Image 4: serve as the overall visual-style reference for the video; apply the style to the entire frame"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_presentation/040",
+      "task_id": "mr2v_content_presentation",
+      "sample_id": "040",
+      "category": "coupling_自然·手工材质",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_style/references/040/ref_1.png",
+          "cross_aspect/content_style/references/040/ref_2.png",
+          "cross_aspect/content_style/references/040/style_ref.png"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Use Reference Image 3 only as a visual-style reference, and ensure that the overall visual style matches it. Do not reproduce subtitles, channel logos, or watermarks from Reference Image 1, Reference Image 2, Reference Image 3. Following the reference requirements above, generate a video depicting the following: Inside the underwater tunnel of a large aquarium, the subject from Reference Image 1 checks an open toolbox while the subject from Reference Image 2 retrieves a brass key from beneath a bench and carries it to the toolbox.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。请仅将Reference Image 3作为视觉风格参考，并使整体视觉风格与其一致。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：大型水族馆的海底隧道里，Reference Image 1中的主体检查一只打开的工具箱，Reference Image 2中的主体从长椅下叼出一枚黄铜钥匙并送到工具箱旁。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "stout male chef in a white chef's uniform and black hat",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "orange-and-white corgi wearing a red collar with a bone tag",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "style_image",
+            "subject_en": "transparent film collage style (rarity T2_medium)",
+            "role_en": "Image 3: as the overall visual style reference for the video (stylization should apply to the entire frame)"
+          }
+        ]
+      }
+    }
+  ]
+}

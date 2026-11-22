@@ -1,0 +1,858 @@
+{
+  "task_family": "Narrative",
+  "subtask": "Story reference",
+  "path_base": "task_assets",
+  "sample_count": 50,
+  "samples": [
+    {
+      "case_id": "story_ref/001",
+      "task_id": "story_ref",
+      "sample_id": "001",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/001/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the setting to a futuristic space greenhouse, with adults and children wearing lightweight astronaut gardening suits. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景改为未来太空温室，角色改为穿轻型宇航园艺服的成人与孩子们。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/002",
+      "task_id": "story_ref",
+      "sample_id": "002",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/002/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: make all characters robots. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将所有人物设定为机器人。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/003",
+      "task_id": "story_ref",
+      "sample_id": "003",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/003/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the setting to a cyberpunk city. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景改为赛博朋克城市。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/004",
+      "task_id": "story_ref",
+      "sample_id": "004",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/004/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set the scene in a desert. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景设定为沙漠。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/005",
+      "task_id": "story_ref",
+      "sample_id": "005",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/005/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: make the protagonist an elderly woman. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将主角设定为一位老年女性。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/006",
+      "task_id": "story_ref",
+      "sample_id": "006",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/006/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set the scene in a secluded wooden cabin in the forest. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景设定为森林里的隐蔽木屋。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/007",
+      "task_id": "story_ref",
+      "sample_id": "007",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/007/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the character to an elderly man. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：人物改为年长男性。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/008",
+      "task_id": "story_ref",
+      "sample_id": "008",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/008/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the characters to firefighting robots and small drones. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：角色改为消防机器人和小型无人机。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/009",
+      "task_id": "story_ref",
+      "sample_id": "009",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/009/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set the scene on the arctic ice and snow plains. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景设定为北极的冰雪原。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/010",
+      "task_id": "story_ref",
+      "sample_id": "010",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/010/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set the scene on a bustling city street. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景设定为繁华的城市街道。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/011",
+      "task_id": "story_ref",
+      "sample_id": "011",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/011/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set it in ancient times. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：设定为古代。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/012",
+      "task_id": "story_ref",
+      "sample_id": "012",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/012/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the protagonist's gender to female. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将主角性别设定为女性。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/013",
+      "task_id": "story_ref",
+      "sample_id": "013",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/013/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the setting to an underwater research station. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景改为海底研究站。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/014",
+      "task_id": "story_ref",
+      "sample_id": "014",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/014/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: make the characters young children. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将人物设定为小朋友。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/015",
+      "task_id": "story_ref",
+      "sample_id": "015",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/015/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set the scene at the red-carpet entrance of a sci-fi awards ceremony, with hovering interview drones conducting interviews. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：场景为科幻颁奖礼外的红毯入口，悬浮采访无人机采访。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/016",
+      "task_id": "story_ref",
+      "sample_id": "016",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/016/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set the era in modern times. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将时代背景设定为现代。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/017",
+      "task_id": "story_ref",
+      "sample_id": "017",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/017/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set the era in ancient times. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将时代背景定为古代。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/018",
+      "task_id": "story_ref",
+      "sample_id": "018",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/018/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the scene to a snow-capped mountain. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：改场景为雪山。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/019",
+      "task_id": "story_ref",
+      "sample_id": "019",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/019/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: set the era in a futuristic tech studio. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将时代背景设定为未来的科技工作室。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/020",
+      "task_id": "story_ref",
+      "sample_id": "020",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/020/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: make the subject a drone. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将主体设定为一架无人机。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/021",
+      "task_id": "story_ref",
+      "sample_id": "021",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/021/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: make the protagonist male. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将主角设置为男性。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/022",
+      "task_id": "story_ref",
+      "sample_id": "022",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/022/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the setting to a floating dining table inside a space capsule. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景改为太空舱内的漂浮餐桌。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/023",
+      "task_id": "story_ref",
+      "sample_id": "023",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/023/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the setting to abandoned underwater city ruins, with the camera gliding past shattered glass towers, drifting debris, and blue underwater light; do not retain land-based city ruins, high-rise appearances, gloomy sky, or the source color palette. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景改为废弃的海底城市遗迹，镜头掠过破碎玻璃高塔、漂浮残骸与幽蓝水光；不要保留陆地城市废墟、高楼外观、阴沉天空或原色调。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/024",
+      "task_id": "story_ref",
+      "sample_id": "024",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/024/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the setting to a desert. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将场景改为沙漠。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/025",
+      "task_id": "story_ref",
+      "sample_id": "025",
+      "category": "Story Remixing",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/025/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video that preserves the same narrative function but MUST visually re-imagine the scene. Required transformation: change the protagonist's gender to female. Do NOT copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. The output should feel like a new scene with the same story logic, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。成片应保留相同的叙事功能，但必须在视觉上重新创作。强制改写条件：将主角性别设定为女性。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。成片应像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/026",
+      "task_id": "story_ref",
+      "sample_id": "026",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/026/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/027",
+      "task_id": "story_ref",
+      "sample_id": "027",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/027/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/028",
+      "task_id": "story_ref",
+      "sample_id": "028",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/028/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/029",
+      "task_id": "story_ref",
+      "sample_id": "029",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/029/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/030",
+      "task_id": "story_ref",
+      "sample_id": "030",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/030/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/031",
+      "task_id": "story_ref",
+      "sample_id": "031",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/031/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/032",
+      "task_id": "story_ref",
+      "sample_id": "032",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/032/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/033",
+      "task_id": "story_ref",
+      "sample_id": "033",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/033/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/034",
+      "task_id": "story_ref",
+      "sample_id": "034",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/034/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/035",
+      "task_id": "story_ref",
+      "sample_id": "035",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/035/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/036",
+      "task_id": "story_ref",
+      "sample_id": "036",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/036/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/037",
+      "task_id": "story_ref",
+      "sample_id": "037",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/037/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/038",
+      "task_id": "story_ref",
+      "sample_id": "038",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/038/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/039",
+      "task_id": "story_ref",
+      "sample_id": "039",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/039/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/040",
+      "task_id": "story_ref",
+      "sample_id": "040",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/040/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/041",
+      "task_id": "story_ref",
+      "sample_id": "041",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/041/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/042",
+      "task_id": "story_ref",
+      "sample_id": "042",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/042/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/043",
+      "task_id": "story_ref",
+      "sample_id": "043",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/043/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/044",
+      "task_id": "story_ref",
+      "sample_id": "044",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/044/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/045",
+      "task_id": "story_ref",
+      "sample_id": "045",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/045/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/046",
+      "task_id": "story_ref",
+      "sample_id": "046",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/046/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/047",
+      "task_id": "story_ref",
+      "sample_id": "047",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/047/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/048",
+      "task_id": "story_ref",
+      "sample_id": "048",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/048/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/049",
+      "task_id": "story_ref",
+      "sample_id": "049",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/049/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    },
+    {
+      "case_id": "story_ref/050",
+      "task_id": "story_ref",
+      "sample_id": "050",
+      "category": "Following",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/story_ref/references/050/reference_video_01.mp4"
+        ],
+        "text_en": "Reference the given video ONLY for its plot and narrative structure: character relationships, action order, and key story beats. Generate a new video with the same story logic, but do not copy or closely imitate the source video's setting, character appearance, costumes, props, color palette, camera composition, subtitles, logos, or timestamps. Freely re-design the characters, environment, and visual style so the result feels like a new scene, not a visual remake of the source video.",
+        "text_cn": "请只参考给定视频的剧情脉络（角色关系、动作顺序、关键情节转折），生成一段新的视频。不要复制或近似复刻原视频的场景、人物长相、服装、道具、色调、镜头构图、字幕、台标或时间戳。请自行重新设计人物、环境和视觉风格，使成片像一个拥有相同剧情逻辑的新场景，而不是原视频的视觉翻拍。"
+      }
+    }
+  ]
+}

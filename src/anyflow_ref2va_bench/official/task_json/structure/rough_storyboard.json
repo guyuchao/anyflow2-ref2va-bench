@@ -1,0 +1,789 @@
+{
+  "task_family": "Structure",
+  "subtask": "Rough Storyboards",
+  "path_base": "task_assets",
+  "sample_count": 45,
+  "samples": [
+    {
+      "case_id": "rough_storyboard/001",
+      "task_id": "rough_storyboard",
+      "sample_id": "001",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/001/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a classic 80s cel-shaded 2D anime style, a woman with short brown hair wears a bright red long-sleeved shirt and carries a blue shoulder bag. Beside her, a tall man with messy black hair wears a light blue blazer over a dark red t-shirt. The indoor hallway features light blue walls, a window with opaque white panes, and a dark green door under bright, flat lighting. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：经典80年代2D动画风格。棕发女子穿红上衣，背蓝色单肩包。黑发男子穿浅蓝西装与深红T恤。走廊有浅蓝墙壁、白色窗户和深绿色的门，光线明亮。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/002",
+      "task_id": "rough_storyboard",
+      "sample_id": "002",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/002/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a cel-shaded 2D anime style, a muscular man with spiky blonde hair and stubble wears a brown jacket with a white fur collar and a dark cross-body strap. An older, pale man with white hair wears a light grey uniform jacket and a matching peaked cap. The background features a dark brown wooden door with rectangular panels. The lighting is flat, utilizing a muted palette of browns and greys. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫风格。金发壮汉身穿带白毛领棕色夹克。白发老人面色苍白，穿浅灰色制服与大檐帽。背景为深棕色木门。画面光线平滑，采用柔和的棕灰色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/003",
+      "task_id": "rough_storyboard",
+      "sample_id": "003",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/003/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: This 2D anime scene depicts a dimly lit park at night with a cool, greenish-blue palette. A streetlamp casts a circular spotlight on a brick walkway near wooden benches and dark bushes. One young man features messy black hair, an olive-green fur-lined coat, and a grey messenger bag. The other has neat blonde hair, a long white trench coat, and a dark briefcase. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫风格的夜间公园，冷色调。路灯在砖步道投下圆形光斑，旁有木椅与灌木。黑发男子穿毛领橄榄绿外套，背灰包；金发男子穿白风衣，拿深色公文包。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/004",
+      "task_id": "rough_storyboard",
+      "sample_id": "004",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/004/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a photorealistic live-action scene, a man with short black hair and round glasses wears a dark suit, white shirt, and dark blue tie. Beside him, a woman with dark hair pulled back wears a dark pinstripe suit. The indoor setting features wood-paneled walls under soft, diffused lighting. The color palette is muted, blending cool tones with warm wooden accents. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实场景中，男子留黑短发，戴圆框眼镜，穿深色西装、白衬衫与深蓝领带。女子黑发后梳，穿深色条纹西装。室内木墙在柔和光线下显现，画面色调偏冷，带有温暖木色点缀。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/005",
+      "task_id": "rough_storyboard",
+      "sample_id": "005",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/005/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a photorealistic live-action scene, a young man with short black hair in a light pink t-shirt and a young woman with shoulder-length black hair in a light blue button-down shirt appear together. They are in a bedroom featuring a dark brown headboard and a purple patterned bedspread. A white pleated lamp and red gift bags rest on a bedside table under soft, warm indoor lighting. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实画面中，穿粉色T恤的黑短发男子与穿浅蓝衬衫的黑发女子在卧室中。背景有深棕色床头板、紫色花纹床罩、白色台灯和红色礼品袋，室内光线柔和温暖。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/006",
+      "task_id": "rough_storyboard",
+      "sample_id": "006",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/006/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A 2D cel-shaded anime style depicts a young character with light skin, striking magenta eyes, and green hair in a high ponytail secured by a gold band. They wear a purple garment with gold trim. The background features a smoky, dark sky with fiery orange tones. Strong, warm rim lighting illuminates the left side of the face, casting the right side in deep shadow, creating a dramatic, intense atmosphere. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫风格，角色皮肤白皙，紫红双眸，绿发扎高马尾，着金边紫衣。背景为烟雾缭绕的暗色天空与火热橙光。暖色边缘光照亮左脸，右脸隐于阴影。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/007",
+      "task_id": "rough_storyboard",
+      "sample_id": "007",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/007/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: Stylized 3D CG animation in a wuxia aesthetic. Two men are in a lush forest. One wears a white robe with purple trim and a white hair ribbon. The other wears a yellow tunic over a blue shirt, a high ponytail, and carries a sword on his back. The environment features tall trees, ferns, and mossy ground, illuminated by warm, glowing golden hour sunlight filtering through the canopy. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：3D武侠CG。两名男子背影，一人穿紫边白袍系白发带；另一人穿黄衣，扎高马尾，背着长剑。茂密森林长满树木与青苔，黄昏金光透过树冠洒落，色彩温暖。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/008",
+      "task_id": "rough_storyboard",
+      "sample_id": "008",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/008/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a 2D anime style, a man with messy black hair, dark eyes, and light stubble is featured. He has a small scar on his cheek. He wears a dark grey collared coat over a light grey shirt. The background is a soft, blurred expanse of pale blue and white, suggesting a foggy or snowy environment. The lighting is soft and diffused, with a muted, melancholic color palette. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫风格。男子留着凌乱黑发与胡茬，脸颊带疤，身穿深灰外套与浅灰衬衫。背景为模糊的浅蓝与白色，宛如雾气弥漫的雪景。光线柔和，色调偏冷。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/009",
+      "task_id": "rough_storyboard",
+      "sample_id": "009",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/009/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a cel-shaded 2D anime style, a young girl with light pink hair and large, bright green eyes features small horn-like hair ornaments. She wears a black uniform dress with gold trim, a white collar, a red ribbon tie, and a matching black beret. The indoor setting includes light wooden floorboards and a paneled wall with decorative wallpaper, illuminated by bright, even lighting with a warm color palette. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫风格，粉发绿眼女孩戴着角状发饰。她身穿带金边与红领结的黑色制服，头戴黑色贝雷帽。背景为浅色木地板和镶板墙，光线明亮，色调温暖。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/010",
+      "task_id": "rough_storyboard",
+      "sample_id": "010",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/010/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a cel-shaded 2D anime style, a young woman with fair skin and bright green eyes has blonde hair styled with a side braid and long bangs covering her right eye. She wears a black maid dress featuring a white ruffled collar and a black ribbon tie. The background is a brightly lit indoor room with a wooden shelf, a white wall, and the edge of a black monitor. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫风格。金发女子皮肤白皙，绿瞳，侧边编有麻花辫，刘海遮住右眼。她穿着带白色褶边领与黑色丝带的黑色女仆装。室内背景明亮，可见木架与白墙。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/011",
+      "task_id": "rough_storyboard",
+      "sample_id": "011",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/011/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A young male character is depicted in a 2D cel-shaded anime style, seen in profile. He features dark blue hair, fair skin, and a striking bright blue eye with a prominent white highlight. Dramatic lighting casts reddish-purple shadows across his face and neck. The background consists of a dark, textured purple surface, creating a moody and intense atmosphere with a cool color palette. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D赛璐璐动漫风格的年轻男性角色侧脸。他有着深蓝色的头发、白皙的皮肤和引人注目的亮蓝色眼睛，眼中有明显的白色高光。戏剧性的光线在他的脸部和颈部投下紫红色的阴影。背景是深色、有纹理的紫色表面，冷色调营造出一种忧郁而强烈的氛围。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/012",
+      "task_id": "rough_storyboard",
+      "sample_id": "012",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/012/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a bright 2D anime style, a pale hand holds a light pink picture frame over a wooden desk. The photograph inside shows a sunny school track event with a spiky black-haired boy in a white t-shirt at a red finish line. The background features a light blue cabinet with purple knobs and a wooden wall. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫风格。白皙的手在木桌上拿着浅粉色相框。照片里是阳光明媚的操场，一名黑发白衣男孩在红色终点线处。背景有带紫色把手的浅蓝色抽屉柜和木墙。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/013",
+      "task_id": "rough_storyboard",
+      "sample_id": "013",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/013/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a cel-shaded 2D anime style, a young man with fair skin, a brown ponytail, and purple eyes with yellow pupils is shown. He wears a blue high-necked shirt beneath a yellow and orange jacket. The background consists of a blurred gray and blue surface with vertical lines. Bright lighting casts shadows on his left face, highlighting the vibrant colors. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫中，男子皮肤白皙，扎棕色马尾，紫眼黄瞳。他身穿蓝色高领衫与黄橙相间的外套。背景为模糊的灰蓝色线条。光线在左脸投下阴影，色彩鲜艳。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/014",
+      "task_id": "rough_storyboard",
+      "sample_id": "014",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/014/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a retro 90s 2D anime style, basketball players wear white uniforms with red trim and red numbers. One black-haired player wears glasses and holds an orange basketball. The abstract background features diagonal hatching lines over a warm gradient of pale yellow, orange, and teal. The scene has flat cel-shaded lighting, emphasizing a nostalgic, warm color palette. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：复古2D动画风格。球员穿带红色数字的白色球衣，一黑发眼镜男拿着橙色篮球。抽象背景在黄橙青渐变上有对角线纹理。赛璐璐光影，色调温暖怀旧。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      },
+      "evaluation_case_notes": [
+        {
+          "dimensions": [
+            "IR"
+          ],
+          "text": "The explicitly requested red jersey numbers are required scene content and are permitted. Do not penalize those specified jersey numbers under the general text-suppression checks. The prohibition still applies to other text, subtitles, logos, watermarks and timestamps."
+        }
+      ]
+    },
+    {
+      "case_id": "rough_storyboard/015",
+      "task_id": "rough_storyboard",
+      "sample_id": "015",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/015/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a 2D cel-shaded anime style, a young girl with light pink hair wears a brown hooded cloak tied under her chin, a red coat, and large dark sunglasses with thick red frames. She holds the hand of an adult wearing a black glove. The background features a rich red carpet and warm wooden paneled walls under soft indoor lighting. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动画风格下，粉发女孩戴着棕色兜帽、红框深色大墨镜，身穿红外套。她牵着一只戴黑手套的大手。室内背景有红地毯与木制墙板，整体光线温暖柔和。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/016",
+      "task_id": "rough_storyboard",
+      "sample_id": "016",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/016/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A photorealistic live-action scene features a middle-aged Asian man with short, dark, neatly styled hair. He wears a light beige blazer over a crisp white collared shirt. The setting is a modern indoor space with large glass windows behind him, revealing a blurred cityscape. The lighting is soft and diffused, creating a cool color palette. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实真人场景中，中年亚洲男子留深色短发，穿浅米色西装与白衬衫。背景玻璃窗外是模糊的城市景观。柔和自然光营造出偏冷的色调与专业氛围。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/017",
+      "task_id": "rough_storyboard",
+      "sample_id": "017",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/017/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a vibrant 2D anime style, a round, golden-brown piece of toasted food is held by dark wooden chopsticks. The porous surface is heavily coated with red and orange spicy seasoning. A thick, glossy drop of reddish-orange sauce hangs from the bottom edge. The background is a blazing inferno of glowing red and yellow flames, casting a warm, fiery light on the highly textured, appetizing food. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫风格中，深色木筷夹着金黄色圆形食物。其多孔表面布满红橙色调料，底部挂着浓稠透亮的红色酱汁。背景是炽热的红黄色火焰，散发着温暖的火光。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/018",
+      "task_id": "rough_storyboard",
+      "sample_id": "018",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/018/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: This stylized 3D CG animation features a rustic wooden pavilion in a lush forest at dusk. Inside, one man wears an ornate purple and gold robe with a silver headpiece, and another wears a flowing white robe. Warm yellow light from hanging paper lanterns illuminates the wooden pillars and a central stone tea table, contrasting with the cool, bluish twilight of the surrounding woods. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：风格化3D动画展现暮色森林中的古朴木亭。一男子着紫金长袍戴银冠，另一人穿飘逸白袍。纸灯笼的暖黄光芒照亮石制茶桌，与幽蓝树林背景形成冷暖对比。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/019",
+      "task_id": "rough_storyboard",
+      "sample_id": "019",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/019/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: This 2D anime scene features two young women outdoors at night. The left woman has long dark hair, glasses, a dark blazer, a teal ribbon, and a pink smartphone. The right woman has short brown hair and an olive green jacket. The background consists of a gray tiled wall with posters, illuminated by warm yellow light from a cafe window and cool white light from a vending machine. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：2D动漫夜景。左侧女子黑长发戴眼镜，穿深色西装持粉色手机。右侧女子棕短发穿绿夹克。背景灰墙贴有海报，被咖啡馆的暖黄光与售货机的冷白光照亮。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/020",
+      "task_id": "rough_storyboard",
+      "sample_id": "020",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/020/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: This stylized 3D CG animation features aristocrats in a stone amphitheater. A bald, heavy-set man wears a high-collared cream tunic adorned with large red, green, and blue gems. Beside him, a dark-haired young man wears a burgundy jacket with gold trim and a white ruffled cravat. Dramatic lighting casts deep shadows, highlighting a rich palette of earthy browns, golds, and deep reds. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：这部风格化3D CG动画展示了石头看台上的贵族。一个魁梧的光头男子穿着高领奶油色外衣，点缀着红绿蓝宝石。旁边的黑发青年穿着带金边的酒红色夹克和白色褶边领结。戏剧性的灯光投下深邃阴影，凸显出棕色、金色和深红色的丰富色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/021",
+      "task_id": "rough_storyboard",
+      "sample_id": "021",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/021/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a photorealistic live-action scene, a balding man with a mustache and goatee wears a black mandarin-collar shirt. Beside him is a person with light blue-silver hair in a light shirt. The background is a laboratory with shelves of glass vessels. The indoor lighting is cool, with a blurred yellowish-green background. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实真人场景。光头胡须男穿黑色立领衬衫。旁人留浅蓝银发，穿浅色衬衫。背景为摆放玻璃器皿的实验室。室内灯光偏冷，背景呈模糊的黄绿色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/022",
+      "task_id": "rough_storyboard",
+      "sample_id": "022",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/022/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a photorealistic live-action historical setting, two men stand in a dimly lit room with wooden lattice screens. The older man has a mustache, goatee, and topknot, wearing a dark textured tunic. The younger man is clean-shaven with an ornate metal hairpiece, dressed in a light grey robe with floral embroidery. Warm ambient light from a background lantern highlights earthy browns, warm yellows, and muted greens. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实古装场景中，木格子屏风房间光线昏暗。左侧男子留须梳髻，穿深色粗纺衣。右侧青年戴金属发冠，穿浅灰刺绣长袍。暖光映衬出大地棕与暖黄色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/023",
+      "task_id": "rough_storyboard",
+      "sample_id": "023",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/023/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: This stylized 3D CG animation depicts a grand traditional Chinese courtyard under bright, sunny daylight. Ornate wooden buildings with tiled roofs, stone staircases, and large bronze crane statues fill the environment. Foreground characters wear crisp white robes with gold accents and dark topknots. A glowing orange energy aura surrounds a distant figure. The palette features warm architectural tones, grey stone, bright green foliage, and stark white clothing. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：3D动画呈现明亮中式庭院。木建筑、石阶与青铜仙鹤错落。前景人物着白袍金饰，梳发髻。远处一人被橙色光环环绕。画面以暖色建筑、灰石与绿树为主。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/024",
+      "task_id": "rough_storyboard",
+      "sample_id": "024",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/024/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a photorealistic live-action scene, a traditional Chinese room features teal walls and a light blue patterned carpet. White wooden furniture, including a low tea table and bookshelves, fills the space alongside lit candles and a decorative folding screen. One man wears flowing white traditional robes with a silver headpiece. Another man wears dark robes with red accents and a red hair ribbon. The lighting is soft and cool-toned. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实场景中，中式房间有青色墙壁与浅蓝地毯，陈设着白色木制茶几、屏风与烛台。一男子着白色汉服戴银饰；另一人穿黑袍。画面呈柔和冷色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/025",
+      "task_id": "rough_storyboard",
+      "sample_id": "025",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/025/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A photorealistic live-action scene in a dimly lit traditional Chinese room. A man wears a black robe with gold floral embroidery and a gold hairpiece. A woman wears a light blue robe, her dark hair in a bun. The room features wooden lattice screens, shelves, and calligraphy scrolls. Warm lighting from glowing candles casts golden hues across the dark wood and a round table with green teacups. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：真人实景。昏暗中式房间内，男人戴金冠穿金丝刺绣黑袍，女人穿浅蓝长袍。背景有木屏风与卷轴。温暖烛光营造金色调，照亮深色家具与青瓷茶具。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      },
+      "evaluation_case_notes": [
+        {
+          "dimensions": [
+            "IR"
+          ],
+          "text": "Assess the requested calligraphy scrolls as scene objects and decorative appearance. Do not require readable lettering as a success condition. Apply the instruction's prohibition on text without penalizing the presence of the required scroll objects."
+        }
+      ]
+    },
+    {
+      "case_id": "rough_storyboard/026",
+      "task_id": "rough_storyboard",
+      "sample_id": "026",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/026/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A photorealistic live-action scene features an older Caucasian man with wavy silver hair and a matching gray goatee. He wears a white t-shirt with a rectangular graphic print on the chest. The background consists of bright white paneled interior doors and a copper and wood decorative wall hanging. Soft, natural indoor lighting illuminates the space, creating a bright, neutral color palette dominated by crisp whites and soft grays. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实真人画面里，留着银色卷发与灰白山羊胡的长者身穿印花白T恤。背景是白色镶板门与铜质壁挂。柔和室内光营造出以纯白和浅灰为主的明亮色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/027",
+      "task_id": "rough_storyboard",
+      "sample_id": "027",
+      "category": "2D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/027/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A classic 2D cel-shaded anime scene features a young girl with pale skin, rosy cheeks, and short black hair with jagged bangs. She wears a white collared shirt and a red suspender skirt. A small, round, metallic pedometer with a digital screen rests in her hands. The background is a simple yellow wall with a horizontal black stripe behind a brown wooden table. The lighting is flat and bright. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：经典2D动画中，女孩有红润脸颊与锯齿状黑短发，穿白衬衫和红吊带裙，手持圆形金属计步器。背景为带黑条纹的黄墙与棕色木桌，光线明亮，色彩平涂。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/028",
+      "task_id": "rough_storyboard",
+      "sample_id": "028",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/028/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A young boy with pale skin, large brown eyes, and messy dark hair wears a high-tech, battle-worn purple and black armor suit with a clear visor and a red circular emblem. He is surrounded by a chaotic environment of shattered concrete, metal panels, and building debris in cool blue and gray tones. The scene features bright, diffused lighting and is rendered in a high-quality stylized 3D CG animation style. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：3D CG动画。黑发大眼男孩穿着带透明面罩与红色徽章的紫黑色战甲，表面略有磨损。背景为蓝灰色调的破碎混凝土与金属废墟。场景光线明亮柔和。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/029",
+      "task_id": "rough_storyboard",
+      "sample_id": "029",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/029/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a photorealistic live-action scene, two men in black suits and white shirts are in a modern office. One wears glasses, the other an ID lanyard. An abstract clear glass sculpture rests on a black table in front of a grey marble wall. Soft natural daylight illuminates the sophisticated grey, black, and white palette. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实场景中，两名穿黑西装的男子在办公室内。一人戴眼镜，一人挂工作牌。灰色大理石墙前的黑桌上摆着透明玻璃雕塑。柔和自然光凸显了灰黑白主色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/030",
+      "task_id": "rough_storyboard",
+      "sample_id": "030",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/030/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In this stylized 3D CG animation, a young man with pale skin, sharp features, and dark brown hair wears a bright orange hoodie. The dimly lit interior features textured wooden structures and dark vertical elements. Dramatic, warm side lighting highlights his face against a moody background, emphasizing a high-contrast palette of orange, brown, and deep shadows. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：3D动画中，白肤、五官立体的深棕发年轻男子身穿亮橙色连帽衫。昏暗室内左侧为木质结构，右侧是深色背景。温暖侧光照亮其面部，呈现高对比度色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/031",
+      "task_id": "rough_storyboard",
+      "sample_id": "031",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/031/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: Three men appear in a sunlit, arid desert environment with tan stone ruins. The central man has long, dark wavy hair and wears a simple white robe. The men on either side wear matching white robes and white turbans, featuring olive skin and dark facial hair. The harsh daylight creates a desaturated, earthy color palette dominated by whites and sandy beiges in a photorealistic live-action style. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：阳光强烈的沙漠废墟中，三名男子身穿白袍。中间男子留深色长发，两侧男子戴白头巾。画面为逼真真人电影风格，以白色和沙米色为主，呈现低饱和度色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/032",
+      "task_id": "rough_storyboard",
+      "sample_id": "032",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/032/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: This is a photorealistic live-action scene set on a flat concrete rooftop overlooking a lush park with green and autumn-orange trees. In the hazy distance, a pale cityscape features tall buildings and a smokestack under soft, diffused daylight. On the roof, a man wears a light blue short-sleeved shirt and dark trousers. Nearby objects include a wire pigeon coop, green plastic crates, cardboard boxes, and a patterned mattress. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实场景中，水泥屋顶俯瞰秋色公园与朦胧的城市天际线。柔和日光下，穿浅蓝短袖和深色长裤的男子站在屋顶，旁边有铁丝鸽笼、绿色塑料筐与纸箱。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/033",
+      "task_id": "rough_storyboard",
+      "sample_id": "033",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/033/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: Stylized 3D CG animation. A man with short dark hair wears a futuristic high-collared jacket featuring silver mesh armor and red accents. Beside him, a fair-skinned woman with brown hair in a high bun wears a sleek dark grey sleeveless top with orange piping. They are in a luxurious futuristic room with golden pillars, patterned ceilings, and large blue grid windows. The lighting is warm and golden. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：3DCG动画。男子穿银色网格与红边的高领外套。女子梳棕色发髻，穿橙色滚边深灰无袖上衣。背景为带金色圆柱与蓝色网格窗户的豪华室内，光线呈暖金色。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/034",
+      "task_id": "rough_storyboard",
+      "sample_id": "034",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/034/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: Photorealistic live-action. A young woman with fair skin and brown hair styled with small braids wears a black shirt with white polka dots, a silver necklace, and multiple ear piercings. The indoor setting features soft, warm lighting. In the blurred background, there is an easel displaying a red and yellow abstract painting, green potted plants, a bed with pink pillows, and a glowing warm lamp. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实真人风格。年轻女子肤色白皙，棕发微编，穿黑底白波点衬衫，戴银项链与耳饰。室内光线柔和，背景有红黄抽象画、绿植及暖光台灯，色调温馨。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/035",
+      "task_id": "rough_storyboard",
+      "sample_id": "035",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/035/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: This stylized 3D CG animation features an older man with a gray topknot, goatee, and dark blue robe over a brown tunic. Beside him is a young girl with black twin buns and an orange top. They are in a traditional room with wooden lattice doors, a dark blue curtain, and ceramic jars. Soft indoor lighting highlights a muted palette of blues and browns. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：3D动画中，梳灰发髻、穿深蓝袍的老者与梳黑双丫髻、穿橙衣的女孩同处一室。背景有木制格子门、深蓝布帘和陶罐。柔和光线映衬出蓝棕主色调。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/036",
+      "task_id": "rough_storyboard",
+      "sample_id": "036",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/036/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A photorealistic 3D CG scene features a pale, bald humanoid figure with shimmering, translucent skin resembling ice. She wears a sheer, iridescent light blue dress, elaborate crystal earrings, and a large pendant necklace. The background is a surreal, devastated coastal landscape with ruined shell-like structures, bright green palm trees, and dark smoke plumes under an overcast sky. The palette contrasts muted earthy tones with the figure's ethereal glow. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：逼真的3D CG场景中，一位苍白的光头人形生物拥有如冰晶般闪烁的半透明皮肤。她身穿透明的虹彩浅蓝色纱裙，佩戴精致的水晶耳环与硕大的吊坠项链。背景是超现实的废土海岸景观，散落着贝壳状废墟建筑与翠绿的棕榈树，阴沉的天空下升起黑色烟羽。画面以暗淡的泥土色调衬托人物空灵的蓝白光芒。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/037",
+      "task_id": "rough_storyboard",
+      "sample_id": "037",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/037/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A stylized 3D CG animation of a young man with pale skin, sharp facial features, and long, dark hair featuring loose strands framing his face. He wears a dark garment with a textured collar and a hint of red. The background is a blurred natural environment with dark greens and blues. The lighting is soft and cinematic, highlighting his profile against a muted, moody color palette. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：风格化3D CG动画。男子皮肤白皙、五官立体，黑色长发散落脸颊，穿深色衣物。背景为模糊的深绿与蓝色自然环境。柔和光线凸显轮廓，色调暗沉。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/038",
+      "task_id": "rough_storyboard",
+      "sample_id": "038",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/038/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A photorealistic live-action scene features a young Asian man with a short black buzz cut. His pale, sweaty face has fresh red blood staining his right forehead and cheek, alongside small cuts. He wears a dark navy blue corduroy jacket over a grey shirt. The background is a plain, light brown wooden surface. The lighting is low-key, featuring a cinematic greenish-cyan color grading and deep shadows. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：真人画面中，黑寸头男子满脸汗水，右额沾满鲜血。他穿深蓝灯芯绒夹克与灰衬衫。背景为浅棕木板。光线昏暗，呈现电影般的青绿色调与深邃阴影。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/039",
+      "task_id": "rough_storyboard",
+      "sample_id": "039",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/039/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: A photorealistic fantasy scene features four figures under an overcast, grey-blue sky. From left to right: a monkey-like humanoid with reddish fur and a golden circlet; a pale, pig-eared humanoid in a red robe; a fair-skinned monk wearing a light teal draped robe and an ornate silver crown; and a blue-skinned humanoid with a dark beard and beaded necklaces. The cinematic lighting is soft and diffused. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实奇幻场景，四人立于阴沉天空下。左为戴金箍的红毛猴人，次为穿红袍的白肤猪人，接着是披青袍戴银冠的僧侣，右为戴项珠的蓝肤黑须人。光线柔和。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/040",
+      "task_id": "rough_storyboard",
+      "sample_id": "040",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/040/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a photorealistic live-action scene, a man with short black hair in a dark jacket sits in a dimly lit observation room. On a wooden desk are two rugged black portable monitors with illuminated colorful buttons. The screens display a man in a blue and white striped gown with a heavily bandaged head. Through a glass window, a brightly lit, sterile white hospital room is visible. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实真人场景。昏暗房间内，黑发男子穿深色夹克。桌上黑色显示器中，显示着头缠白绷带、穿条纹病号服的男子。背景是明亮的白色病房。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/041",
+      "task_id": "rough_storyboard",
+      "sample_id": "041",
+      "category": "Live-action",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/041/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a bright, photorealistic modern office with light wood-slatted walls, a middle-aged man wears a brown textured blazer, dark blue sweater, and lanyard, accompanied by a white bottle brush and dark grey thermos. Beside him, a younger man features a black suit, white shirt, and wire-rimmed glasses, with a brown paper bag containing red and green items. The background includes a chart-filled whiteboard and a coral cabinet. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：写实明亮的办公室内，中年男穿棕西装与深蓝毛衣，带有白杯刷和深灰保温杯。年轻男穿黑西装戴眼镜，伴有牛皮纸袋。背景见图表白板和红柜子。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/042",
+      "task_id": "rough_storyboard",
+      "sample_id": "042",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/042/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: This stylized 3D CG animation features a dark stone environment illuminated by a dramatic shaft of volumetric light hitting an altar of white lilies. Several figures wear flowing black cloaks and flat red hats with gold trim over metallic bodices. Another figure features messy blue hair and a vibrant red and gold ornate jacket. The cinematic palette contrasts deep shadows with striking crimson, gold, and stark white accents. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：这段3D动画中，体积光照亮黑暗石阶上饰有白百合的祭坛。人物身穿黑斗篷与金边红帽。另一人留蓝发，着红金外套。画面呈现深邃阴影与红、白、金点缀的强烈对比。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/043",
+      "task_id": "rough_storyboard",
+      "sample_id": "043",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/043/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a stylized 3D CG animation with a painterly texture, a fair-skinned man with dark hair wears a white uniform featuring dark red accents and gold epaulets. Behind him sits a dark-skinned woman with gold hair accessories, wearing a white dress with gold shoulder armor. The ornate room features Art Deco geometric wall patterns in muted teal and gold, illuminated by soft, diffused daylight from tall windows. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：风格化3D动画具手绘质感。白肤男子穿配有暗红与金色肩章的白色制服。深肤色女子戴金发饰，穿带金甲的白裙。室内有青金色几何墙面，高窗透入柔和日光。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/044",
+      "task_id": "rough_storyboard",
+      "sample_id": "044",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/044/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a stylized 3D CG aesthetic, a young character with fair skin, soft pink lips, and messy brown hair wears intricate steampunk goggles. The goggles feature brass gear-like rims, thick reflective glass lenses, and dark leather straps. The character is dressed in a white shirt with gold collar embroidery. The background consists of warm, glowing orange and yellow bokeh lights, creating a cinematic atmosphere. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：3D CG风格。白皙皮肤、棕发角色戴着黄铜齿轮边缘的蒸汽朋克护目镜，穿着领口有金丝刺绣的白衬衫。背景是温暖的橙黄色散景光斑，充满电影质感。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    },
+    {
+      "case_id": "rough_storyboard/045",
+      "task_id": "rough_storyboard",
+      "sample_id": "045",
+      "category": "3D Animation",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/rough_storyboard/references/045/reference_video_01.mp4"
+        ],
+        "text_en": "Use the hand-drawn storyboard video as the primary structural guide. Treat its frames as ordered anchors/key poses defining the narrative, shot scale, framing, composition, relative character/object positions, main poses, and action beats—not as final frames to freeze or copy mechanically. Pass through each anchor in order and closely match its key visual moment, while generating continuous, plausible, natural motion between anchors. Give in-between motion equal importance, keeping action rhythm, spatial relationships, and narrative flow coherent and smooth. Preserve the story, shot order, camera language, main characters/objects, and their relationships; add no unrelated actions, characters, or objects. Sketch lines, grayscale draft styling, subtitles, and markings are structural guidance only and must not appear. Render the final video with this visual description: In a stylized 3D CG animation, a man with long dark hair wears flowing white and light blue traditional fantasy robes with silver accents. He is positioned on a ruined Chinese roof covered in broken clay tiles. Behind him are ethereal glowing figures in blue, yellow, pink, and green garments, plus a purple magical artifact. The scene features dramatic crimson ambient lighting and a hazy red sky. Produce a clean, complete video with no text, subtitles, logos, watermarks, or timestamps.",
+        "text_cn": "以手绘分镜草稿视频为主要结构控制。画面是顺序分镜锚点/关键姿态，限定叙事、镜头景别与取景、构图、角色/物体相对位置、主要姿态和动作节点，而非需冻结或机械临摹的最终帧。成片依次经过各锚点，关键画面尽量贴合参考，并补全其间连续、合理、自然的运动；补间运动同样重要，保持动作节奏、空间关系和叙事节拍连贯顺滑。保留原剧情、镜头顺序和镜头语言、主要角色/物体及空间关系，不添加无关动作、角色或物体。草稿线条、灰稿、字幕、标记仅作结构参考，不得进入成片。按以下视觉描述生成：在风格化的3D CG动画中，一名黑发男子身穿带银色装饰的白蓝相间传统奇幻长袍，立于铺满破碎红瓦的传统建筑废墟屋顶。他身后是身着蓝、黄、粉、绿服装、泛着光的空灵身影，以及一个紫色法器。场景笼罩在戏剧性的深红环境光与朦胧红霞中。成片须干净完整，不含文字、字幕、logo、水印或时间戳。"
+      }
+    }
+  ]
+}

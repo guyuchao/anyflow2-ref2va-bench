@@ -1,0 +1,756 @@
+{
+  "task_family": "Structure",
+  "subtask": "Line Art",
+  "path_base": "task_assets",
+  "sample_count": 44,
+  "samples": [
+    {
+      "case_id": "lineart/001",
+      "task_id": "lineart",
+      "sample_id": "001",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/001/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a live-action video: Several individuals stand outdoors in full black tactical gear, including helmets, vests, and boots, holding black rifles. One visible face has a dark beard. They are on a paved lot beside a large truck covered by a bright red tarp. Tan and brick buildings with pitched roofs are in the background under a clear blue sky. Bright, direct sunlight casts strong, dark shadows. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的真人实拍视频，身穿黑色战术装备、手持步枪的人员在户外场地上。旁边是一辆盖着红色防水布的大卡车。背景是棕褐色建筑和湛蓝天空。明亮的阳光投下浓重阴影。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/002",
+      "task_id": "lineart",
+      "sample_id": "002",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/002/reference_video_01.mp4"
+        ],
+        "text_en": "Following the shapes in this line-art reference, render the corresponding 3D animation video: A young male with pale skin and dark brown hair wears an olive green jacket, a gold chain, black fingerless gloves, and a wooden bead bracelet. He holds an intricately carved metallic cylinder emitting a glowing yellow diamond shape. The blurred outdoor background features metal railings and green foliage under bright daylight. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "参考给定的线稿视频，输出一段3D 动画成片，男子留深棕发，穿橄榄绿夹克，戴金链、黑手套与木珠手链。他拿着雕花金属圆柱体，散发耀眼的黄色菱形光芒。模糊背景有金属栏杆和绿植，光线明亮。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/003",
+      "task_id": "lineart",
+      "sample_id": "003",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/003/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 2D animation video: A slender, light brown meerkat with a red hair tuft is positioned inside a dark green leaf hammock suspended by twisted vines. The meerkat supports a large, hollowed-out brown coconut shell containing fluffy pink foam, a bright pink flower, and a green bamboo straw. The background displays a twilight sky with gradients of deep purple and orange above a silhouette of tall, dark grass. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的2D 动画视频，浅棕色狐獴在藤蔓悬挂的深绿树叶吊床中。它身前有装满粉色泡沫、粉花和绿色竹吸管的大椰子壳。背景是紫橙渐变的暮色天空与黑色草丛剪影。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/004",
+      "task_id": "lineart",
+      "sample_id": "004",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/004/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 2D animation video: Two muscular males appear on a cracked, barren rocky landscape of dark teal and blue hues. Both feature spiky golden-yellow hair, bright yellow jagged energy auras, and small white halos above their heads. The left character wears a dark blue sleeveless suit with white gloves. The right character wears an orange martial arts gi over a dark blue undershirt. The glowing auras contrast sharply with the cool-toned ground. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的2D 动画视频，两名肌肉男位于青蓝色开裂岩地上。他们有刺状金发与黄色能量光环，头顶悬浮白环。左侧穿深蓝紧身衣，右侧穿橙色武道服。金光与冷色地面对比鲜明。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/005",
+      "task_id": "lineart",
+      "sample_id": "005",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/005/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a 2D animation video: Six people sit around a glowing campfire in a dark forest at night. Warm orange firelight illuminates them against the dark background. On the left is a shirtless man; beside him, someone wears a white t-shirt with red characters. On the right are two men with glasses. In the foreground, a person with long reddish-brown hair faces the fire. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的2D 动画视频，夜晚幽暗森林中，六人围坐篝火旁。橙色火光照亮众人。左侧为赤膊男，其旁之人穿印红字白T恤。右侧两名男子戴眼镜。前景中一红棕长发者背对画面。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/006",
+      "task_id": "lineart",
+      "sample_id": "006",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/006/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 3D animation video: Five characters occupy an ornate hall with light stone walls and gold accents. The central chubby male has spiky orange hair and a green, white, and blue suit. Flanking him are four figures in metallic armor: a pink-haired female in pink armor, a red-haired male in red armor, a blue-haired male in blue armor, and a blonde male in gold armor. Glowing blue lamps illuminate the bright, polished space. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的3D 动画视频，华丽大厅内，中间胖胖的橙发男穿绿白蓝套装。两侧四人身穿金属盔甲：粉发女配粉甲，红发男配红甲，蓝发男配蓝甲，金发男配金甲。蓝色灯柱点缀四周。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/007",
+      "task_id": "lineart",
+      "sample_id": "007",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/007/reference_video_01.mp4"
+        ],
+        "text_en": "Generate a 2D animation video guided by this line-art reference clip: A tall, dark blue frog-like creature with a yellow chest and a pink tongue wrapped around its neck stands beside a small, white creature with a large pink crystal on its head. Next to them is a pale woman with red hair in horn-like buns, wearing a black top and red pants. The setting is a dark cavern with rough, textured walls under dim, cool lighting. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "根据这个线稿参考视频，生成一段对应的2D 动画视频，深蓝蛙类生物颈缠粉色舌头，旁有头顶粉色水晶的白色小生物。一名红发梳成角状、穿黑衣红裤的女子在侧。背景为黑暗洞穴，墙壁粗糙，光线昏暗偏冷。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/008",
+      "task_id": "lineart",
+      "sample_id": "008",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/008/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a 3D animation video: A young man with pale skin and long black hair tied with a white ornament wears a light grey and pale green robe. Behind him are numerous men in uniform white and grey robes with black belts. On the right, a figure with long black hair and dark clothing with silver bands is partially visible. The outdoor scene features a dark, overcast sky, rocky terrain, and cool, dim lighting. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的3D 动画视频，男子黑发束白冠，穿浅灰与淡绿相间长袍。后方人群着统一白灰长袍与黑腰带。右侧有黑衣带银饰的局部人影。背景天空阴沉，可见岩石，光线清冷昏暗。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/009",
+      "task_id": "lineart",
+      "sample_id": "009",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/009/reference_video_01.mp4"
+        ],
+        "text_en": "Following the shapes in this line-art reference, render the corresponding live-action video: Two men stand outdoors in a snowy setting. The man on the left wears an ornate red and gold robe with dragon patterns and a black hat topped with a red tassel and bead. The bearded man on the right wears a dark grey textured robe, a black skullcap, and a braided queue. Large, glowing white cylindrical lanterns hang in the blurred background, casting warm light over the scene. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "参考给定的线稿视频，输出一段真人实拍成片，雪景中，左侧男子身穿红金龙纹长袍，头戴饰有红缨的黑帽。右侧蓄须男子身穿深灰长袍，戴黑帽，留长辫。背景悬挂着发光的白色圆柱形灯笼，散发暖光。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/010",
+      "task_id": "lineart",
+      "sample_id": "010",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/010/reference_video_01.mp4"
+        ],
+        "text_en": "Generate a 2D animation video guided by this line-art reference clip: A young woman with fair skin, large dark blue eyes, and shoulder-length ash-blonde hair is the central focus. She wears a dark headband and a light brown collared shirt. The background features a dark red or maroon surface, possibly a high-backed chair or wall panel, accented with dark wood trim. The lighting is soft and warm, emphasizing a color palette of beige, tan, and deep red. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "根据这个线稿参考视频，生成一段对应的2D 动画视频，年轻女子有着白皙皮肤、深蓝大眼和齐肩浅金发，戴深色发箍，穿浅棕色衬衫。背景为带深色木边的深红色表面。柔和暖光突显了米色、浅棕与深红的主色调。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/011",
+      "task_id": "lineart",
+      "sample_id": "011",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/011/reference_video_01.mp4"
+        ],
+        "text_en": "Using the following line-art reference as guidance, produce a matching 2D animation video: Two young women stand in a brightly lit clothing store with yellow walls. The woman on the left has short brown hair and glasses, wearing a white and green sailor uniform with a yellow bow. The woman on the right has long reddish-brown hair, wearing a blue uniform, tie, and a matching cap with a gold star. A mannequin displaying pink lingerie stands beside racks of colorful garments. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以下面的线稿参考为引导，生成一段2D 动画视频，明亮的服装店内，左侧短发眼镜女孩穿白绿水手服系黄蝴蝶结。右侧红棕长发女孩穿蓝色制服，戴金星标志帽子。旁有粉色内衣模型及彩色衣架。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/012",
+      "task_id": "lineart",
+      "sample_id": "012",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/012/reference_video_01.mp4"
+        ],
+        "text_en": "Generate a 3D animation video guided by this line-art reference clip: Two elf-like characters with pale skin and pointed ears stand in a fiery environment. The left character has short brown hair and wears a dark grey textured top with a high collar. The right character has blonde hair tied back, wearing a dark grey sleeveless top with straps and arm bands. The background features burning wooden structures, illuminated by intense, warm orange and yellow firelight. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "根据这个线稿参考视频，生成一段对应的3D 动画视频，两个拥有苍白皮肤和尖耳朵的角色站在火光冲天的环境中。左侧角色留着棕色短发，身穿深灰色高领纹理上衣。右侧角色金发向后扎起，穿着带有绑带和臂环的深灰色无袖上衣。背景是燃烧的木制结构，被强烈温暖的橙黄色火光照亮。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/013",
+      "task_id": "lineart",
+      "sample_id": "013",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/013/reference_video_01.mp4"
+        ],
+        "text_en": "Using the following line-art reference as guidance, produce a matching 2D animation video: A close-up view features a young woman with pale skin and vibrant, dark magenta hair. Her large eyes have light yellowish-green irises and distinct eyelashes. Her mouth is slightly parted, revealing white teeth. The background is a solid, soft, glowing pale yellow, creating a bright, ethereal atmosphere. Soft lighting casts gentle highlights on her glossy hair and subtle shadows on her face and neck. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以下面的线稿参考为引导，生成一段2D 动画视频，皮肤白皙的女子留着鲜艳的深紫红色头发。她有着浅黄绿色的眼眸，嘴唇微张。背景为柔和发光的浅黄色。光线在她头发上投下高光，在脸部形成阴影。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/014",
+      "task_id": "lineart",
+      "sample_id": "014",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/014/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 3D animation video: A blonde female character with a large white hair bow is positioned on a concert stage. She wears a red top with yellow trim, a wide yellow belt, and a yellow pleated skirt. The stage features bright, dramatic orange and yellow spotlights piercing the darkness. Behind her, a large screen displays her image alongside a band setup. Below, a dense, dark crowd holds glowing yellow light sticks. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的3D 动画视频，金发女孩戴白色大蝴蝶结，穿黄边红衣与黄裙，位于舞台上。现场亮起橙黄色聚光灯。背景大屏幕显示其图像，旁有乐器。台下黑暗的人群举着黄色荧光棒。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/015",
+      "task_id": "lineart",
+      "sample_id": "015",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/015/reference_video_01.mp4"
+        ],
+        "text_en": "Following the shapes in this line-art reference, render the corresponding 3D animation video: A young man features short, messy silver hair, fair skin, and light amber eyes. Round steampunk-style goggles rest on his forehead. He wears a dark brown leather-like jacket with intricate metallic details on the collar, a dark arm bracer, and an orange-brown shoulder piece. The background consists of a hazy, cloudy sky in muted gray and blue tones under soft, diffused lighting. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "参考给定的线稿视频，输出一段3D 动画成片，银发男子额头佩戴复古护目镜。他身穿深棕色皮质夹克，衣领带有金属装饰，配有深色护腕与橙棕色肩甲。背景为灰蓝色调的朦胧云雾天空，整体光线柔和。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/016",
+      "task_id": "lineart",
+      "sample_id": "016",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/016/reference_video_01.mp4"
+        ],
+        "text_en": "Using the following line-art reference as guidance, produce a matching 3D animation video: A large, muscular man with dark hair and a beard wears a bright red sleeveless tunic with dark side lacing, dark arm guards with red details, and a metallic neck collar. Beneath him lies a person with pale skin, blue hair, dark clothing, purple accents, and chunky dark boots. The setting is a dimly lit, grey room with a tiled floor and a metal structure in the background. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以下面的线稿参考为引导，生成一段3D 动画视频，壮汉身穿红色无袖上衣、深色护臂和金属护颈。身下躺着皮肤苍白、蓝发的人，穿着深色衣服和黑靴。场景是昏暗的灰色房间，有瓷砖地板和金属结构。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/017",
+      "task_id": "lineart",
+      "sample_id": "017",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/017/reference_video_01.mp4"
+        ],
+        "text_en": "Generate a 2D animation video guided by this line-art reference clip: A black telephone with a green ribbon on its cord sits on a wooden table. Inside a wooden room are five people: a central wrinkled older woman in a brown kimono, surrounded by a green-clad cat-eared woman, a blue-clad green-haired woman, a bespectacled man, and an orange-haired woman in red. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "根据这个线稿参考视频，生成一段对应的2D 动画视频，黑电话在木桌上，线系绿丝带。木屋内有五人：中间是穿棕和服的皱纹老妇，周围是绿衣猫耳女、蓝衣绿发女、戴眼镜男子和红裙橙发女。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/018",
+      "task_id": "lineart",
+      "sample_id": "018",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/018/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a 2D animation video: A young male character with messy white hair and bright red eyes stands in a lush, green forest. He has a white bandage wrapped around his forehead and a heavy red blush across his cheeks. He wears white armor plating with small red accents over a dark grey undersuit. The background features tall trees with thick foliage, illuminated by bright, dappled sunlight filtering through the canopy. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的2D 动画视频，白发红眼的年轻男子在葱郁森林中。他额头缠白绷带，脸颊泛红，身穿带红色点缀的白色盔甲与深灰色内搭。背景是高大树木，斑驳阳光透过树冠洒落。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/019",
+      "task_id": "lineart",
+      "sample_id": "019",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/019/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 2D animation video: Inside a sunlit classroom, students are among wooden desks. A boy with glasses wears a striped shirt; others wear green jackets or brown clothes. A large window reveals green trees under a hazy sky. A bulletin board and fish tank sit against the wall. The palette features warm browns and bright greens. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的2D 动画视频，阳光明媚的教室里摆着木桌。戴眼镜男孩穿条纹衫，其他人穿绿外套或棕衣。窗外可见天空下的绿树。墙边有布告栏和鱼缸。画面以暖棕色和亮绿色为主。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/020",
+      "task_id": "lineart",
+      "sample_id": "020",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/020/reference_video_01.mp4"
+        ],
+        "text_en": "Following the shapes in this line-art reference, render the corresponding 2D animation video: A hand holds a metal cleaver with a wooden handle. The polished blade reflects the face of a young man with spiky red hair, pale skin, and golden-brown eyes. The background consists of a vibrant blue sky dotted with fluffy white clouds. Bright sunlight creates a brilliant glare on the metallic surface. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "参考给定的线稿视频，输出一段2D 动画成片，手握木柄金属菜刀。刀刃反射出一位红发、白肤、金棕色眼睛的年轻男子的脸庞。背景是飘浮着白云的蔚蓝天空。阳光在金属刀面上形成耀眼的眩光。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/021",
+      "task_id": "lineart",
+      "sample_id": "021",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/021/reference_video_01.mp4"
+        ],
+        "text_en": "Preserve the outlines from this line-art reference and generate a corresponding 2D animation video: A young woman with long brown twin tails and dark ribbons wears a dark blazer, white shirt, and blue-and-white striped bow tie, carrying a black guitar case. Behind her is a young man with short black hair in a matching blazer and blue tie. The indoor scene includes a wooden doorframe and a window with sheer white curtains, lit by bright daylight from the left. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "沿用线稿参考中的形状与轮廓，生成一段2D 动画视频，棕发双马尾女子穿深色西装、白衬衫及蓝白条纹领结，背黑色吉他盒。身后黑短发男子穿同款西装与蓝领带。室内有木门框与白纱窗帘，左侧光线明亮。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/022",
+      "task_id": "lineart",
+      "sample_id": "022",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/022/reference_video_01.mp4"
+        ],
+        "text_en": "Using the following line-art reference as guidance, produce a matching live-action video: A man stands before traditional sliding doors featuring dark wooden frames and translucent white panels. His black hair is styled in a topknot with a white hairpin and a back braid. He wears a pale, off-white traditional robe with patterned trim. The background room is dimly lit with warm, yellowish light, revealing green objects on a table. The foreground lighting has a cool, moody teal tint. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以下面的线稿参考为引导，生成一段真人实拍视频，男子站在深色木框推拉门前，黑发梳髻插白簪，身穿米白色传统长袍。背景房间光线昏暗，透出暖黄光，隐约可见桌上物品。画面整体呈现冷峻的青色调。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/023",
+      "task_id": "lineart",
+      "sample_id": "023",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/023/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 2D animation video: A fair-skinned hand holds a dip pen with a yellow grip and a silver metallic nib. The pen rests over a white paper marked with light blue lines and faint pencil sketches of a character. The background is entirely dark. Dramatic, focused lighting illuminates the hand, pen, and paper, casting distinct shadows and highlighting the metallic texture of the nib. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的2D 动画视频，白皙的手握着黄色握把与银色笔尖的蘸水笔，停在有蓝色线条及人物草图的白纸上。背景漆黑。明亮光线照亮手、笔和纸张，投射出阴影，明暗对比强烈。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/024",
+      "task_id": "lineart",
+      "sample_id": "024",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/024/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a live-action video: An older man with pale skin and long white hair tied in a topknot with a decorative hairpiece stands in a grand, dimly lit room. He wears a bright red robe over a garment with intricate gold embroidery. The background features a large, ornate stone platform, illuminated by warm light that contrasts with the cooler, shadowed stone floor. A blurred figure in dark clothing is visible in the foreground. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的真人实拍视频，白发老者身穿鲜红长袍与金色刺绣内搭，站在昏暗房间内。背景的华丽石台被暖光照亮，与阴暗的石质地板形成对比。前景可见一深色衣服的模糊身影。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/025",
+      "task_id": "lineart",
+      "sample_id": "025",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/025/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a live-action video: In a garden with green trees, individuals wear traditional Chinese attire under soft natural daylight. A young girl wears a light green top. Beside her, a woman features a bright red dress with gold embroidery and gold hair ornaments. A woman in a white robe and white hair ribbon holds a small red pouch. On the right, a man in a white robe and grey sash holds a sword. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的真人实拍视频，绿树成荫的花园中光线柔和。小女孩穿浅绿上衣。红衣女子配金绣与金发饰。白衣女子系白发带，手持红荷包。右侧男子穿白袍系灰腰带，手持长剑。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/026",
+      "task_id": "lineart",
+      "sample_id": "026",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/026/reference_video_01.mp4"
+        ],
+        "text_en": "Preserve the outlines from this line-art reference and generate a corresponding 2D animation video: An elderly man with a long white beard occupies a high-backed orange chair. He features a blue pointed hat, a blue robe, and round glasses. A large open red book is positioned before him. Green and brown books, a light blue teapot, and a teacup are arranged on the table. The background consists of a dimly lit stone room with deep blue shadows. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "沿用线稿参考中的形状与轮廓，生成一段2D 动画视频，一位留着白色长须的老人位于高靠背橙色椅子中。他头戴蓝色尖顶帽和圆框眼镜，身穿蓝色长袍。他面前摆放着一本红皮大书。桌上布置着绿色和棕色的书，以及浅蓝色的茶壶和茶杯。背景是光线昏暗的石头房间，带有深蓝色的阴影。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/027",
+      "task_id": "lineart",
+      "sample_id": "027",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/027/reference_video_01.mp4"
+        ],
+        "text_en": "Following the shapes in this line-art reference, render the corresponding live-action video: A younger woman with dark hair, dangling earrings, and a gold textured top over a white shirt sits beside an older woman with short dark hair in a light blue striped shirt. They hold a dark photo album. The indoor setting includes a wooden bookshelf filled with books, a patterned sofa, and a warm glowing lamp. The scene features soft, warm lighting with dominant gold, blue, and brown tones. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "参考给定的线稿视频，输出一段真人实拍成片，一位年轻女子和一位年长女子坐在室内。年轻女子有着黑发，戴着长耳环，身穿白色衬衫和金色纹理上衣。年长女子留着黑色短发，穿着浅蓝色条纹衬衫。她们拿着一本深色的相册。室内环境包括一个装满书的木制书架、一张带图案的沙发和一盏散发着暖光的台灯。场景光线柔和温暖，以金色、蓝色和棕色为主色调。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/028",
+      "task_id": "lineart",
+      "sample_id": "028",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/028/reference_video_01.mp4"
+        ],
+        "text_en": "Preserve the outlines from this line-art reference and generate a corresponding 2D animation video: A young male with spiky light brown hair and tanned skin stands shirtless in an indoor pool area. In the foreground, a fair-skinned young female with long blonde hair wears a dark blue one-piece swimsuit, holding a blue beverage container. The background features a bright, airy structure with a white metal grid ceiling and green palm leaves under soft daylight illumination. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "沿用线稿参考中的形状与轮廓，生成一段2D 动画视频，室内泳池中，浅棕色短发男子赤裸上身。前景的白肤金发女子身穿深蓝色泳衣，手持蓝色饮料盒。背景为白色金属网格天花板与绿色植物，光线明亮。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/029",
+      "task_id": "lineart",
+      "sample_id": "029",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/029/reference_video_01.mp4"
+        ],
+        "text_en": "Preserve the outlines from this line-art reference and generate a corresponding live-action video: A woman with dark skin and long dark wavy hair wears a sculptural brown fascinator and a camel coat. Beside her is a man with light skin, reddish-blonde hair, and a beard, dressed in a grey overcoat, white shirt, and blue tie. They are outdoors in soft, diffused daylight. The background features blurred figures, including one wearing a prominent blue hat, set against a muted palette of greys and browns. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "沿用线稿参考中的形状与轮廓，生成一段真人实拍视频，深肤色长卷发女士戴棕色礼帽穿驼色大衣。旁边的浅肤色红金发须男士穿灰大衣、白衬衫系蓝领带。户外光线柔和。背景人群模糊，可见蓝帽子，整体色调偏灰棕。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/030",
+      "task_id": "lineart",
+      "sample_id": "030",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/030/reference_video_01.mp4"
+        ],
+        "text_en": "Preserve the outlines from this line-art reference and generate a corresponding live-action video: A dark-skinned woman with dark hair wears neon green glasses and silver lipstick. She is dressed in a light purple short-sleeved t-shirt. The scene is heavily illuminated by intense green lighting. A secondary magenta light reflects on her cheek, and a glowing purple orb appears in the dark, blurred background. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "沿用线稿参考中的形状与轮廓，生成一段真人实拍视频，深肤色女子戴绿色眼镜和银色唇膏，穿浅紫色短袖。场景被强烈绿光笼罩，洋红色光反射在她脸颊上，黑暗模糊的背景中有一个紫红色光球。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/031",
+      "task_id": "lineart",
+      "sample_id": "031",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/031/reference_video_01.mp4"
+        ],
+        "text_en": "Preserve the outlines from this line-art reference and generate a corresponding 3D animation video: A young man with messy, short white hair and pale skin stands near a dark door frame. He wears round, brown leather steampunk goggles resting on his forehead and a small earring. His attire consists of a brown leather jacket featuring bronze-colored metallic shoulder armor over a dark shirt with red accents. The softly lit, blurred background reveals a bright interior space with white walls and subtle pink floral arrangements. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "沿用线稿参考中的形状与轮廓，生成一段3D 动画视频，白发男子在深色门框旁。他额头架着复古圆形护目镜，身穿带青铜色金属肩甲的棕色皮夹克。柔光下的模糊背景是明亮的室内，可见白墙与粉色花卉。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/032",
+      "task_id": "lineart",
+      "sample_id": "032",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/032/reference_video_01.mp4"
+        ],
+        "text_en": "Following the shapes in this line-art reference, render the corresponding live-action video: A boxy white car sits on a paved rural road marked with a solid white line. Beside the road is a dense row of dark green and brown evergreen trees. Beyond the trees lies a flat field covered in dry, brownish-green grass, featuring a few scattered bare deciduous trees. The lighting is diffused and overcast, creating a muted, earthy color palette dominated by olive greens, browns, and greys. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "参考给定的线稿视频，输出一段真人实拍成片，白色汽车位于乡村公路上。路旁是深绿与棕色的常青树。树林外是长满棕绿色干草的田野，散落着秃树。阴天光线呈现以橄榄绿和棕灰色为主的柔和色调。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/033",
+      "task_id": "lineart",
+      "sample_id": "033",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/033/reference_video_01.mp4"
+        ],
+        "text_en": "Preserve the outlines from this line-art reference and generate a corresponding 3D animation video: Three men are in a dark, rocky cavern. The left man wears heavy white and blue mechanical armor with a large metallic apparatus. The center man is dressed in a flowing white and purple robe with silver accents. The right man, with long reddish-brown hair, wears a dark red and black coat and holds a glowing purple crystal. The scene features dim lighting and cool gray tones. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "沿用线稿参考中的形状与轮廓，生成一段3D 动画视频，幽暗岩洞内有三名男子。左侧男子穿蓝白重型机械装甲。中间男子着白紫相间长袍。右侧红发男子穿红黑大衣，手持发光紫水晶。光线昏暗，呈冷灰色调。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/034",
+      "task_id": "lineart",
+      "sample_id": "034",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/034/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a 3D animation video: A fluffy white rabbit with pink eyes and pink inner ears sits on a thick, moss-covered tree root. The surrounding environment is a dense forest filled with large, twisting branches and lush foliage. Thick mist permeates the air, catching bright, ethereal sunbeams filtering down through the canopy. The color palette features earthy browns and greens contrasting with the bright white rabbit and soft, purplish-blue atmospheric haze. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的3D 动画视频，一只粉眼白兔在青苔树根上。背景是幽深森林与交错树枝。阳光穿透浓密的紫蓝色雾气，洒下明亮光束。整体色调以棕绿色为主，突出洁白的兔子。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/035",
+      "task_id": "lineart",
+      "sample_id": "035",
+      "category": "mid",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/035/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 3D animation video: In a ruined environment under a dark, stormy sky with rain, two figures are positioned on a concrete slab amidst floating debris and fiery embers. One figure features short white hair, a white shirt, dark pants, and a massive red rectangular object. The other has dark hair, a dark outfit, and a long weapon. Orange glow from background fires illuminates the dark atmosphere. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的3D 动画视频，暴雨废墟中，两人立于石板上，四周悬浮碎石与火星。白发者着白衬衫深色裤，带有巨大红色长方体。黑发者着黑衣，配有长武器。橙色火光照亮黑暗场景。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/036",
+      "task_id": "lineart",
+      "sample_id": "036",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/036/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 3D animation video: Two young characters are positioned in a dark, cloudy sky among large, rough-textured floating rocks. The female on the left wears a light pink and white dress with flowing sleeves and hair ornaments. The male on the right wears a yellow and white robe with his dark hair tied up. The background features misty mountains under dramatic, cool bluish lighting. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的3D 动画视频，幽暗多云的天空悬浮着粗糙巨岩。左侧女性穿粉白裙装，戴发饰。右侧男性着黄白长袍，黑发束起。背景为雾气缭绕的山脉，整体笼罩在冷蓝色光影中。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/037",
+      "task_id": "lineart",
+      "sample_id": "037",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/037/reference_video_01.mp4"
+        ],
+        "text_en": "Using the following line-art reference as guidance, produce a matching live-action video: A brightly lit living room features an older woman in a blue floral blouse and a young woman in a pink t-shirt. On a light sofa sit a young man in a white shirt and an older man in a white t-shirt and straw hat. A coffee table displays teacups, fruit, and a calendar. The background includes a potted plant, a red Chinese knot, and framed calligraphy. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以下面的线稿参考为引导，生成一段真人实拍视频，客厅内，老妇穿蓝碎花衣，年轻女子穿粉T恤。沙发上，年轻男子穿白衣，老汉戴草帽。茶几上有茶杯、水果和日历。背景有盆栽、中国结和书法画框。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/038",
+      "task_id": "lineart",
+      "sample_id": "038",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/038/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding live-action video: An older man with a ruddy complexion and messy light brown hair wears a purple polo shirt with a white-striped collar and a thick silver chain. Beside him is another man in a light blue and white checkered shirt. A bright red piece of farm machinery with black metal tines sits on the left. The background features green fields under warm, golden hour sunlight with a visible lens flare. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的真人实拍视频，面色红润的男子穿紫衫戴银项链，旁边男子穿浅蓝白格衬衫。左侧有带黑齿的红色农机。背景为绿色田野，沐浴在温暖金色阳光下，带有镜头光晕。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/039",
+      "task_id": "lineart",
+      "sample_id": "039",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/039/reference_video_01.mp4"
+        ],
+        "text_en": "Generate a live-action video guided by this line-art reference clip: A young Asian man with short, dark, slicked-back hair sits in a dimly lit room. He has dirt and a red scrape on his right cheek. He wears a brown leather jacket over a reddish-brown collared shirt. Another man, seen from behind and out of focus, wears a brown jacket. The dark background features warm, glowing bokeh lights. The scene has a warm yellowish-green lighting palette. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "根据这个线稿参考视频，生成一段对应的真人实拍视频，昏暗房间内，黑发背头男子身穿棕色皮夹克，右脸有污垢与擦伤。对面是背对镜头的模糊男子。黑暗背景中点缀着温暖的散景光斑，整体呈现黄绿色调。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/040",
+      "task_id": "lineart",
+      "sample_id": "040",
+      "category": "coarse",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/040/reference_video_01.mp4"
+        ],
+        "text_en": "Guided by this line-drawing reference, generate a corresponding 3D animation video: In a brightly lit living room with a pink wall, a middle-aged man and a young girl sit on a teal sofa. The man has short dark hair, glasses, a green sweater vest, and a white shirt. The girl has dark hair in two buns, a pink long-sleeved shirt, and blue jeans. A wooden table holds a bowl of noodle soup. Framed pictures of a corgi decorate the wall. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以线稿参考为条件，生成对应的3D 动画视频，明亮客厅的粉墙前有青色沙发。戴眼镜男子穿绿背心和白衬衫。女孩梳双丸子头，穿粉色长袖和蓝牛仔裤。木桌上有一碗汤面，墙上挂着柯基犬装饰画。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/041",
+      "task_id": "lineart",
+      "sample_id": "041",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/041/reference_video_01.mp4"
+        ],
+        "text_en": "Using the following line-art reference as guidance, produce a matching live-action video: A large ocean liner with a black hull and white superstructure sits in a harbor channel. Two tall red funnels on the ship release thick black smoke. The deep blue water reflects the warm sky. A distant city skyline stands against the horizon. The sky features vibrant hues of orange, yellow, and pink from a setting sun, casting golden, atmospheric lighting across the coastal environment. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以下面的线稿参考为引导，生成一段真人实拍视频，一艘黑底白身的大型客轮停在港口航道中，两个红色烟囱冒着黑烟。深蓝水面映照着天空，远处可见城市天际线。夕阳将天空染成橙黄色，投下金色光芒。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/042",
+      "task_id": "lineart",
+      "sample_id": "042",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/042/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a live-action video: In a warmly lit room, a woman with short brown hair wears a white collared shirt. She sits across from a man whose shoulder and dark hair appear in the foreground. A glass of red wine and a silver fork rest on the table. Behind her, a white cabinet holds a lamp, and a red board with photographs hangs on the wall. The scene features a cozy, yellowish color palette. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的真人实拍视频，暖光下，棕色短发女士穿白衬衫坐在桌前，前景是男子肩膀与黑发。桌上有红酒杯与银叉。背景有白柜子、台灯和贴满照片的红板。画面呈现温馨黄色调。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/043",
+      "task_id": "lineart",
+      "sample_id": "043",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/043/reference_video_01.mp4"
+        ],
+        "text_en": "Using the following line-art reference as guidance, produce a matching live-action video: A young man with fair skin and long black hair, partially tied up with a red ribbon, wears a dark, textured traditional garment. The background is an outdoor setting with a blurred view of a building and other figures resting on the ground. The lighting is soft and natural, creating a muted color palette dominated by dark tones, earthy colors, and the striking red hair ribbon. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "以下面的线稿参考为引导，生成一段真人实拍视频，白皙男子黑长发以红丝带半束，身穿深色暗纹古装。户外背景模糊，隐约可见建筑与人影。光线柔和自然，画面以深色和大地色为主，红丝带醒目。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    },
+    {
+      "case_id": "lineart/044",
+      "task_id": "lineart",
+      "sample_id": "044",
+      "category": "fine",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "structure/lineart/references/044/reference_video_01.mp4"
+        ],
+        "text_en": "Use this line-art reference clip as a conditioning input to synthesize a live-action video: An underwater scene featuring a vibrant coral reef teeming with marine life. The reef is composed of various textured corals in shades of white, grey, and brown. Numerous small fish, predominantly bright yellow and orange, are scattered throughout the water. The surrounding water is clear with a blueish-grey tint, and natural sunlight filters down from the surface above, illuminating the aquatic environment. The generated result must not contain any subtitles, station logos, or watermarks from the reference video.",
+        "text_cn": "按照这段线稿的结构，生成对应的真人实拍视频，充满海洋生物的生机勃勃的珊瑚礁水下场景。珊瑚礁由各种质地的珊瑚组成，呈白色、灰色和棕色。水中散布着许多小鱼，主要是明亮的黄色和橙色。周围的水很清澈，带有蓝灰色调，自然阳光从上面的水面透射下来，照亮了水生环境。 生成结果中不得出现参考视频里的字幕、台标或水印。"
+      }
+    }
+  ]
+}

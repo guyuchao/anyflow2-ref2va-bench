@@ -1,0 +1,433 @@
+{
+  "task_family": "Narrative",
+  "subtask": "Preceding-shot reference",
+  "path_base": "task_assets",
+  "sample_count": 25,
+  "samples": [
+    {
+      "case_id": "continuation/001",
+      "task_id": "continuation",
+      "sample_id": "001",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/001/reference_video_01.mp4"
+        ],
+        "text_en": "Regard this clip as the previous shot in a scene and continue with the next shot: camera viewpoint and framing may change, and new characters or objects may enter. Do not retain any text or timestamps in the output. Next-shot brief: Cut to a close-up: the little girl drops a red fruit into a bamboo basket.",
+        "text_cn": "把这段视频当作叙事中的前一镜头，续接生成下一段镜头，推进同一段叙事；输出中不要保留文字或时间戳。下一镜头简述：镜头切至特写，小女孩把红果放入竹篮。"
+      }
+    },
+    {
+      "case_id": "continuation/002",
+      "task_id": "continuation",
+      "sample_id": "002",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/002/reference_video_01.mp4"
+        ],
+        "text_en": "Based on the given clip (treated as the previous shot), generate the next shot in the same narrative. Camera angle, framing, and shot size may vary freely, and new objects or characters may reasonably appear. The output must not contain any text or timestamps. Next-shot brief: Cut to a frontal medium shot: the two men who were just pulled away drop to their knees, clasp their hands, and plead for mercy.",
+        "text_cn": "根据给定视频（作为前一镜头），生成叙事上紧接其后的下一段视频：视角、机位和景别可自由变换，且可让新元素合理进入画面；成品中请勿出现任何文字或时间戳。下一镜头简述：镜头切至正面中景，刚被拉走的两名男子跪倒在地，双手作揖求饶。"
+      }
+    },
+    {
+      "case_id": "continuation/003",
+      "task_id": "continuation",
+      "sample_id": "003",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/003/reference_video_01.mp4"
+        ],
+        "text_en": "Take the following clip as the preceding shot in a scene, then generate the next shot. Change viewpoint / framing / shot size as you like, and optionally introduce new objects or characters. The final frames must not contain any text, subtitles, or timestamps. Next-shot brief: Cut to a high wide shot: the two figures clash swords, sparks flying between the snowy peaks.",
+        "text_cn": "以下面这段视频为叙事上一 shot，生成下一 shot：镜头视角、机位、景别可变，可自然引入新的物体或人物。成品画面不要出现文字、字幕或时间戳。下一镜头简述：镜头切至俯视远景，两人在雪峰间交剑迸出火光。"
+      }
+    },
+    {
+      "case_id": "continuation/004",
+      "task_id": "continuation",
+      "sample_id": "004",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/004/reference_video_01.mp4"
+        ],
+        "text_en": "Treat the given clip as the previous shot and generate the immediately following shot in the same story. You may change camera angle, framing, or lens, and may naturally introduce new objects or characters. Do NOT include any text, subtitles, station logos, or timestamps in the output. Next-shot brief: Cut to a frontal tracking shot: the woman on the back seat smiles and spreads her arms.",
+        "text_cn": "请以给定视频作为前一个镜头，续接生成叙事上紧接其后的下一个镜头。允许自然的视角切换、机位移动或景别变化，也允许有新的物体或人物进入画面。成品中不要出现文字、字幕、台标或时间戳。下一镜头简述：镜头切至正面跟拍，女子在后座笑着张开双臂。"
+      }
+    },
+    {
+      "case_id": "continuation/005",
+      "task_id": "continuation",
+      "sample_id": "005",
+      "category": "reveal_new",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/005/reference_video_01.mp4"
+        ],
+        "text_en": "Based on the given clip (treated as the previous shot), generate the next shot in the same narrative. Camera angle, framing, and shot size may vary freely, and new objects or characters may reasonably appear. The output must not contain any text or timestamps. Next-shot brief: Cut to her point of view: a kitten peeks through the crack of the door.",
+        "text_cn": "根据给定视频（作为前一镜头），生成叙事上紧接其后的下一段视频：视角、机位和景别可自由变换，且可让新元素合理进入画面；成品中请勿出现任何文字或时间戳。下一镜头简述：镜头切至她视线方向，门缝里露出一只小猫。"
+      }
+    },
+    {
+      "case_id": "continuation/006",
+      "task_id": "continuation",
+      "sample_id": "006",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/006/reference_video_01.mp4"
+        ],
+        "text_en": "Based on the given clip (treated as the previous shot), generate the next shot in the same narrative. Camera angle, framing, and shot size may vary freely, and new objects or characters may reasonably appear. The output must not contain any text or timestamps. Next-shot brief: Cut to the boy's point of view, looking up at the man's outstretched hand.",
+        "text_cn": "根据给定视频（作为前一镜头），生成叙事上紧接其后的下一段视频：视角、机位和景别可自由变换，且可让新元素合理进入画面；成品中请勿出现任何文字或时间戳。下一镜头简述：镜头切至男孩视角，仰望男子伸出的手。"
+      }
+    },
+    {
+      "case_id": "continuation/007",
+      "task_id": "continuation",
+      "sample_id": "007",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/007/reference_video_01.mp4"
+        ],
+        "text_en": "Regard this clip as the previous shot in a scene and continue with the next shot: camera viewpoint and framing may change, and new characters or objects may enter. Do not retain any text or timestamps in the output. Next-shot brief: Cut to a close-up: their clasped hands are trembling.",
+        "text_cn": "把这段视频当作叙事中的前一镜头，续接生成下一段镜头，推进同一段叙事；允许视角与景别切换，允许新的角色或物体登场；输出中不要保留文字或时间戳。下一镜头简述：镜头切至特写，两人交握的手在颤抖。"
+      }
+    },
+    {
+      "case_id": "continuation/008",
+      "task_id": "continuation",
+      "sample_id": "008",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/008/reference_video_01.mp4"
+        ],
+        "text_en": "Take the following clip as the preceding shot in a scene, then generate the next shot. Change viewpoint / framing / shot size as you like, and optionally introduce new objects or characters. The final frames must not contain any text, subtitles, or timestamps. Next-shot brief: Cut to the puppy shaking off water on the distant plaza.",
+        "text_cn": "以下面这段视频为叙事上一 shot，生成下一 shot：镜头视角、机位、景别可变，可自然引入新的物体或人物。成品画面不要出现文字、字幕或时间戳。下一镜头简述：镜头切至小狗，它在远处广场上抖水。"
+      }
+    },
+    {
+      "case_id": "continuation/009",
+      "task_id": "continuation",
+      "sample_id": "009",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/009/reference_video_01.mp4"
+        ],
+        "text_en": "Given this clip as the preceding shot in a story, produce the shot that comes right after. Feel free to change the camera viewpoint, framing, and scale, and to bring in new objects or characters that advance the story. Output must contain no text or timestamps. Next-shot brief: Cut to a close-up of the masked man's hand: glowing runes rise in his palm.",
+        "text_cn": "请把这段视频视为叙事中的前一 shot，生成紧接其后的下一 shot；可以变换镜头视角与景别，可以引入新的物体或角色以推进剧情；请勿出现文字或时间戳。下一镜头简述：镜头切至面罩男子的手部特写，掌心浮起符文。"
+      }
+    },
+    {
+      "case_id": "continuation/010",
+      "task_id": "continuation",
+      "sample_id": "010",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/010/reference_video_01.mp4"
+        ],
+        "text_en": "Use the provided clip as the previous shot and continue with the next shot. Camera angle and framing may change and new elements may enter the frame. Do not include subtitles, logos, or timestamps in the output. Next-shot brief: Cut to a high wide shot: the two figures become tiny dots in the fog.",
+        "text_cn": "以给定视频为参考的前一个镜头，续拍一段合乎叙事的下一镜头。镜头视角可以改变，画面中可以自然加入新的物体或人物；输出中不要保留字幕、台标或时间戳。下一镜头简述：镜头切至俯拍远景，两人化作雾中两个小点。"
+      }
+    },
+    {
+      "case_id": "continuation/011",
+      "task_id": "continuation",
+      "sample_id": "011",
+      "category": "reveal_new",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/011/reference_video_01.mp4"
+        ],
+        "text_en": "Regard this clip as the previous shot in a scene and continue with the next shot: camera viewpoint and framing may change, and new characters or objects may enter. Do not retain any text or timestamps in the output. Next-shot brief: Cut to the doorway: a woman pushes the door open and steps in.",
+        "text_cn": "把这段视频当作叙事中的前一镜头，续接生成下一段镜头，推进同一段叙事；允许视角与景别切换，允许新的角色或物体登场；输出中不要保留文字或时间戳。下一镜头简述：镜头切至门口，一名女子推门进来。"
+      }
+    },
+    {
+      "case_id": "continuation/012",
+      "task_id": "continuation",
+      "sample_id": "012",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/012/reference_video_01.mp4"
+        ],
+        "text_en": "Based on the given clip (treated as the previous shot), generate the next shot in the same narrative. Camera angle, framing, and shot size may vary freely, and new objects or characters may reasonably appear. The output must not contain any text or timestamps. Next-shot brief: Slowly push in on the man's trembling hand.",
+        "text_cn": "根据给定视频（作为前一镜头），生成叙事上紧接其后的下一段视频：视角、机位和景别可自由变换，且可让新元素合理进入画面；成品中请勿出现任何文字或时间戳。下一镜头简述：镜头缓缓推近男子颤抖的手。"
+      }
+    },
+    {
+      "case_id": "continuation/013",
+      "task_id": "continuation",
+      "sample_id": "013",
+      "category": "reveal_new",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/013/reference_video_01.mp4"
+        ],
+        "text_en": "Given this clip as the preceding shot in a story, produce the shot that comes right after. Feel free to change the camera viewpoint, framing, and scale, and to bring in new objects or characters that advance the story. Output must contain no text or timestamps. Next-shot brief: Cut to outside the window: morning light falls on his face.",
+        "text_cn": "请把这段视频视为叙事中的前一 shot，生成紧接其后的下一 shot；可以变换镜头视角与景别，可以引入新的物体或角色以推进剧情；请勿出现文字或时间戳。下一镜头简述：镜头切至窗外，晨光洒在他脸上。"
+      }
+    },
+    {
+      "case_id": "continuation/014",
+      "task_id": "continuation",
+      "sample_id": "014",
+      "category": "reveal_new",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/014/reference_video_01.mp4"
+        ],
+        "text_en": "Regard this clip as the previous shot in a scene and continue with the next shot: camera viewpoint and framing may change, and new characters or objects may enter. Do not retain any text or timestamps in the output. Next-shot brief: The camera cuts to the view in front of the screen.",
+        "text_cn": "把这段视频当作叙事中的前一镜头，续接生成下一段镜头，推进同一段叙事；允许视角与景别切换，允许新的角色或物体登场；输出中不要保留文字或时间戳。下一镜头简述：镜头切至银幕前"
+      }
+    },
+    {
+      "case_id": "continuation/015",
+      "task_id": "continuation",
+      "sample_id": "015",
+      "category": "reveal_new",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/015/reference_video_01.mp4"
+        ],
+        "text_en": "Treat the given clip as the previous shot and generate the immediately following shot in the same story. You may change camera angle, framing, or lens, and may naturally introduce new objects or characters. Do NOT include any text, subtitles, station logos, or timestamps in the output. Next-shot brief: Cut to the entrance: a black sedan pulls up.",
+        "text_cn": "请以给定视频作为前一个镜头，续接生成叙事上紧接其后的下一个镜头。允许自然的视角切换、机位移动或景别变化，也允许有新的物体或人物进入画面。成品中不要出现文字、字幕、台标或时间戳。下一镜头简述：镜头切至门口，一辆黑色轿车停下。"
+      }
+    },
+    {
+      "case_id": "continuation/016",
+      "task_id": "continuation",
+      "sample_id": "016",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/016/reference_video_01.mp4"
+        ],
+        "text_en": "Take the following clip as the preceding shot in a scene, then generate the next shot. Change viewpoint / framing / shot size as you like, and optionally introduce new objects or characters. The final frames must not contain any text, subtitles, or timestamps. Next-shot brief: Cut to a close-up: the metal spearhead fills the foreground, with his alert eyes visible just behind it.",
+        "text_cn": "以下面这段视频为叙事上一 shot，生成下一 shot：镜头视角、机位、景别可变，可自然引入新的物体或人物。成品画面不要出现文字、字幕或时间戳。下一镜头简述：镜头切至特写，金属矛头占据画面前景，他警觉的双眼出现在矛头后方。"
+      }
+    },
+    {
+      "case_id": "continuation/017",
+      "task_id": "continuation",
+      "sample_id": "017",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/017/reference_video_01.mp4"
+        ],
+        "text_en": "Treat the given clip as the previous shot and generate the immediately following shot in the same story. You may change camera angle, framing, or lens, and may naturally introduce new objects or characters. Do NOT include any text, subtitles, station logos, or timestamps in the output. Next-shot brief: Cut to a medium two-shot in the corridor: the two patients turn toward each other and speak quietly.",
+        "text_cn": "请以给定视频作为前一个镜头，续接生成叙事上紧接其后的下一个镜头。允许自然的视角切换、机位移动或景别变化，也允许有新的物体或人物进入画面。成品中不要出现文字、字幕、台标或时间戳。下一镜头简述：镜头切至走廊里的双人中景，两名病人转向彼此，轻声交谈。"
+      }
+    },
+    {
+      "case_id": "continuation/018",
+      "task_id": "continuation",
+      "sample_id": "018",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/018/reference_video_01.mp4"
+        ],
+        "text_en": "Regard this clip as the previous shot in a scene and continue with the next shot: camera viewpoint and framing may change, and new characters or objects may enter. Do not retain any text or timestamps in the output. Next-shot brief: Cut to a close-up as one person carefully wraps a clean bandage around the other person's injured, blood-streaked upper arm just above the elbow.",
+        "text_cn": "把这段视频当作叙事中的前一镜头，续接生成下一段镜头，推进同一段叙事；允许视角与景别切换，允许新的角色或物体登场；输出中不要保留文字或时间戳。下一镜头简述：镜头切至特写，一人小心地用干净绷带包扎另一人肘部上方受伤且带有血迹的上臂。"
+      }
+    },
+    {
+      "case_id": "continuation/019",
+      "task_id": "continuation",
+      "sample_id": "019",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/019/reference_video_01.mp4"
+        ],
+        "text_en": "Given this clip as the preceding shot in a story, produce the shot that comes right after. Feel free to change the camera viewpoint, framing, and scale, and to bring in new objects or characters that advance the story. Output must contain no text or timestamps. Next-shot brief: Cut to a close-up on the paper: it is a torn old map.",
+        "text_cn": "请把这段视频视为叙事中的前一 shot，生成紧接其后的下一 shot；可以变换镜头视角与景别，可以引入新的物体或角色以推进剧情；请勿出现文字或时间戳。下一镜头简述：镜头切至纸上特写，是一张残破的地图。"
+      }
+    },
+    {
+      "case_id": "continuation/020",
+      "task_id": "continuation",
+      "sample_id": "020",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/020/reference_video_01.mp4"
+        ],
+        "text_en": "Regard this clip as the previous shot in a scene and continue with the next shot: camera viewpoint and framing may change, and new characters or objects may enter. Do not retain any text or timestamps in the output. Next-shot brief: Cut to the raptor's first-person view.",
+        "text_cn": "把这段视频当作叙事中的前一镜头，续接生成下一段镜头，推进同一段叙事；允许视角与景别切换，允许新的角色或物体登场；输出中不要保留文字或时间戳。下一镜头简述：镜头切至猛禽的第一视角。"
+      }
+    },
+    {
+      "case_id": "continuation/021",
+      "task_id": "continuation",
+      "sample_id": "021",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/021/reference_video_01.mp4"
+        ],
+        "text_en": "Regard this clip as the previous shot in a scene and continue with the next shot: camera viewpoint and framing may change, and new characters or objects may enter. Do not retain any text or timestamps in the output. Next-shot brief: Cut to a frontal medium shot onstage as the musicians raise their violins into playing position and begin performing together.",
+        "text_cn": "把这段视频当作叙事中的前一镜头，续接生成下一段镜头，推进同一段叙事；允许视角与景别切换，允许新的角色或物体登场；输出中不要保留文字或时间戳。下一镜头简述：镜头切至舞台正面中景，乐手们举起小提琴摆出演奏姿势，开始共同演奏。"
+      }
+    },
+    {
+      "case_id": "continuation/022",
+      "task_id": "continuation",
+      "sample_id": "022",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/022/reference_video_01.mp4"
+        ],
+        "text_en": "Take the following clip as the preceding shot in a scene, then generate the next shot. Change viewpoint / framing / shot size as you like, and optionally introduce new objects or characters. The final frames must not contain any text, subtitles, or timestamps. Next-shot brief: Cut from the overhead view to an eye-level medium shot from the front of the dining table, with the diners continuing to pick up food and eat.",
+        "text_cn": "以下面这段视频为叙事上一 shot，生成下一 shot：镜头视角、机位、景别可变，可自然引入新的物体或人物。成品画面不要出现文字、字幕或时间戳。下一镜头简述：镜头从俯视视角切换为餐桌正面的平视中景，众人继续夹菜用餐。"
+      }
+    },
+    {
+      "case_id": "continuation/023",
+      "task_id": "continuation",
+      "sample_id": "023",
+      "category": "reveal_new",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/023/reference_video_01.mp4"
+        ],
+        "text_en": "Treat the given clip as the previous shot and generate the immediately following shot in the same story. You may change camera angle, framing, or lens, and may naturally introduce new objects or characters. Do NOT include any text, subtitles, station logos, or timestamps in the output. Next-shot brief: Cut to a ground-level shot: a pair of boots steps through the rubble.",
+        "text_cn": "请以给定视频作为前一个镜头，续接生成叙事上紧接其后的下一个镜头。允许自然的视角切换、机位移动或景别变化，也允许有新的物体或人物进入画面。成品中不要出现文字、字幕、台标或时间戳。下一镜头简述：镜头切至地面视角，一双靴子踏过瓦砾。"
+      }
+    },
+    {
+      "case_id": "continuation/024",
+      "task_id": "continuation",
+      "sample_id": "024",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/024/reference_video_01.mp4"
+        ],
+        "text_en": "Use the provided clip as the previous shot and continue with the next shot. Camera angle and framing may change and new elements may enter the frame. Do not include subtitles, logos, or timestamps in the output. Next-shot brief: Cut to a wide shot ahead: a towering city gate comes into view.",
+        "text_cn": "以给定视频为参考的前一个镜头，续拍一段合乎叙事的下一镜头。镜头视角可以改变，画面中可以自然加入新的物体或人物；输出中不要保留字幕、台标或时间戳。下一镜头简述：镜头切至前方远景，出现一座巍峨的城门。"
+      }
+    },
+    {
+      "case_id": "continuation/025",
+      "task_id": "continuation",
+      "sample_id": "025",
+      "category": "no_new_element",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "narrative/continuation/references/025/reference_video_01.mp4"
+        ],
+        "text_en": "Use the provided clip as the previous shot and continue with the next shot. Camera angle and framing may change and new elements may enter the frame. Do not include subtitles, logos, or timestamps in the output. Next-shot brief: Cut to a close-up of the energy orb spinning in his palm.",
+        "text_cn": "以给定视频为参考的前一个镜头，续拍一段合乎叙事的下一镜头。镜头视角可以改变，画面中可以自然加入新的物体或人物；输出中不要保留字幕、台标或时间戳。下一镜头简述：镜头切至能量球特写，光芒在掌心旋转。"
+      }
+    }
+  ]
+}

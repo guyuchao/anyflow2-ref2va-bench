@@ -1,0 +1,2072 @@
+{
+  "task_family": "Multi-content",
+  "subtask": "Direct entity composition",
+  "path_base": "task_assets",
+  "sample_count": 62,
+  "samples": [
+    {
+      "case_id": "multi_content_reference/001",
+      "task_id": "multi_content_reference",
+      "sample_id": "001",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/001/ref_1.png",
+          "multi_content/multi_content_reference/references/001/ref_2.jpg",
+          "multi_content/multi_content_reference/references/001/ref_3.jpg"
+        ],
+        "text_cn": "在Reference Image 1的场景中，让Reference Image 2的女孩站在画面前方，手持麦克风唱歌并左右转头；同时让Reference Image 3的女孩坐在她身后的背景中，安静地看着她并露出微笑。",
+        "text_en": "In the scene of Reference Image 1, have the girl from Reference Image 2 stand in the foreground holding a microphone, singing and turning her head side to side; meanwhile, have the girl from Reference Image 3 sit in the background behind her, quietly watching her and smiling.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "green tiled feature wall",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "black-haired woman",
+            "role_en": "stand at the front of the video holding a microphone and singing"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "brown-haired woman",
+            "role_en": "sitting in the back of the video watching and smiling"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/002",
+      "task_id": "multi_content_reference",
+      "sample_id": "002",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/002/ref_1.png",
+          "multi_content/multi_content_reference/references/002/ref_2.jpg",
+          "multi_content/multi_content_reference/references/002/ref_3.jpg"
+        ],
+        "text_cn": "在夜晚有汽车驶过的街道上，让Reference Image 2的女子穿着Reference Image 1的衣服，与Reference Image 3的男子面对面站着交谈。随后男子转身离开，女子看着他走开后，也转身向镜头方向走来。",
+        "text_en": "On a street at night with passing cars, have the woman from Reference Image 2, wearing the clothing from Reference Image 1, stand face-to-face and talk with the man from Reference Image 3. The man then turns and walks away; after watching him leave, the woman also turns and walks toward the camera.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "white coat",
+            "role_en": "as the coat worn by the woman in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman",
+            "role_en": "female lead in the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man",
+            "role_en": "male protagonist in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/003",
+      "task_id": "multi_content_reference",
+      "sample_id": "003",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/003/ref_1.jpg",
+          "multi_content/multi_content_reference/references/003/ref_2.png",
+          "multi_content/multi_content_reference/references/003/ref_3.png",
+          "multi_content/multi_content_reference/references/003/ref_4.png"
+        ],
+        "text_cn": "生成一段视频，让Reference Image 1的女子端坐着说话。她头上戴着Reference Image 2里的头饰，身上穿着Reference Image 3里的衣服，脖子上佩戴着Reference Image 4里的项链。背景是一个带有莲花图案和文字的圆形标志。",
+        "text_en": "Generate a video where the woman from Reference Image 1 is sitting and talking. She should wear the headwear from Reference Image 2, the clothes from Reference Image 3, and the necklace from Reference Image 4. The background should feature a circular logo with a lotus pattern and text.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman’s facial features",
+            "role_en": "as the protagonist in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "crown",
+            "role_en": "worn on the protagonist's head"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "long red dress",
+            "role_en": "worn by the protagonist"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "gemstone necklace",
+            "role_en": "worn around the protagonist’s neck"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/004",
+      "task_id": "multi_content_reference",
+      "sample_id": "004",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/004/ref_1.jpg",
+          "multi_content/multi_content_reference/references/004/ref_2.png"
+        ],
+        "text_cn": "让Reference Image 1中的人物，头上戴着Reference Image 2中的物品，身穿带有红色泡泡袖的紫色复古长裙，在古色古香的室内满脸愁容地思考，微微低头。",
+        "text_en": "Make the person in Reference Image 1 wear the item in Reference Image 2 on their head. They are wearing a vintage purple dress with red puffy sleeves, thinking with a sad face and slightly lowering their head in an antique indoor setting.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman’s facial features",
+            "role_en": "serve as the main character in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "ornate black headdress",
+            "role_en": "worn on the head of the person in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/005",
+      "task_id": "multi_content_reference",
+      "sample_id": "005",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/005/ref_1.jpg",
+          "multi_content/multi_content_reference/references/005/ref_2.png"
+        ],
+        "text_cn": "在一个夜市摊位前，一名男子坐着，让Reference Image 1里的女子穿着Reference Image 2里的衣服站在他面前。两人正在交谈，女子微笑着伸出手轻轻抚摸男子的肩膀，男子抬头看着她。",
+        "text_en": "At a night market stall, a man is sitting. Have the woman from Reference Image 1, wearing the clothing from Reference Image 2, stand in front of him. They are talking; the woman smiles and reaches out to gently touch the man's shoulder, and the man looks up at her.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "half-body portrait of a woman",
+            "role_en": "as the facial feature reference for the standing woman in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "a knitted cardigan",
+            "role_en": "clothing reference for the standing woman in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/006",
+      "task_id": "multi_content_reference",
+      "sample_id": "006",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/006/ref_1.jpg",
+          "multi_content/multi_content_reference/references/006/ref_2.png"
+        ],
+        "text_cn": "生成一段夜间户外的视频，让Reference Image 1里的女士换上红色露肩上衣，脖子上佩戴着Reference Image 2里的物品。她正伤心地哭泣着说话，表情十分痛苦和恳切，背景中隐约站着一个男人的身影。",
+        "text_en": "Generate an outdoor night video where the woman in Reference Image 1 is wearing a red off-the-shoulder top and wearing the item in Reference Image 2 around her neck. She is crying sadly and speaking with a very pained and earnest expression, while a blurred figure of a man stands in the background.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman wearing a black suit",
+            "role_en": "main character in the video, providing facial features and identity"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "multiple-strand pearl necklace",
+            "role_en": "accessory worn around the woman’s neck in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/007",
+      "task_id": "multi_content_reference",
+      "sample_id": "007",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/007/ref_1.jpg",
+          "multi_content/multi_content_reference/references/007/ref_2.png"
+        ],
+        "text_cn": "让Reference Image 1里的人物穿上Reference Image 2里的衣服。她被画面外的人搀扶着双臂，眉头微皱，神情略显焦急地开口说话。",
+        "text_en": "Make the person in Reference Image 1 wear the clothing from Reference Image 2. She is being held by the arms by someone off-screen, frowning slightly and looking a bit anxious as she speaks.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman with a long braid",
+            "role_en": "provide the video character’s appearance and hairstyle"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "blue Chinese-style top",
+            "role_en": "provide the clothing style worn by the character in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/008",
+      "task_id": "multi_content_reference",
+      "sample_id": "008",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/008/ref_1.jpg",
+          "multi_content/multi_content_reference/references/008/ref_2.jpg",
+          "multi_content/multi_content_reference/references/008/ref_3.png",
+          "multi_content/multi_content_reference/references/008/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 3的场景中，让Reference Image 1的男子戴着渔夫帽、穿着马甲，胸前挂着Reference Image 4的物品站在左侧；让Reference Image 2的男子穿着连帽外套站在右侧，他正情绪激动地对着画面右下角的一个女子的背影说话。",
+        "text_en": "In the scene of Reference Image 3, have the man from Reference Image 1 wearing a bucket hat and a vest, with the item from Reference Image 4 hanging on his chest, standing on the left. Have the man from Reference Image 2 wearing a hooded jacket standing on the right, speaking agitatedly to the back of a woman in the bottom right corner of the frame.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "portray the man on the left in the video, wearing a hat and a hanging mask"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "play the emotionally agitated man on the right in the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "supermarket aisle scene",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "gas mask",
+            "role_en": "hang on the left man's chest"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/009",
+      "task_id": "multi_content_reference",
+      "sample_id": "009",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/009/ref_1.jpg",
+          "multi_content/multi_content_reference/references/009/ref_2.png",
+          "multi_content/multi_content_reference/references/009/ref_3.png"
+        ],
+        "text_cn": "让Reference Image 1的女士穿上Reference Image 3的围裙，站在Reference Image 2的场景中，微笑着看向镜头。",
+        "text_en": "Make the woman in Reference Image 1 wear the apron in Reference Image 3, stand in the scene of Reference Image 2, and smile at the camera.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "lady",
+            "role_en": "protagonist in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "fried chicken restaurant",
+            "role_en": "background scene of the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "dark brown apron",
+            "role_en": "clothing worn by the woman"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/010",
+      "task_id": "multi_content_reference",
+      "sample_id": "010",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/010/ref_1.jpg",
+          "multi_content/multi_content_reference/references/010/ref_2.png",
+          "multi_content/multi_content_reference/references/010/ref_3.jpg"
+        ],
+        "text_cn": "在一个有大松树的户外庭院里，让Reference Image 1里的女人站在左边，双手抱胸微笑着看向右边。让Reference Image 3里的男人站在她右边，穿着Reference Image 2里的外套，正激动地指着前方说话。两人面前有一张铺着白布的桌子，上面放着几个透明塑料盒。背景里有几个男人在围观。",
+        "text_en": "In an outdoor courtyard with a large pine tree, have the woman from Reference Image 1 stand on the left, smiling with her arms crossed, looking to the right. Have the man from Reference Image 3 stand on her right, wearing the jacket from Reference Image 2, pointing forward excitedly while talking. In front of them is a table covered with a white cloth, holding several clear plastic boxes. In the background, there are several men watching.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman",
+            "role_en": "serve as the woman on the left in the video, smiling with her arms crossed"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "suit jacket",
+            "role_en": "serve as the coat worn by the man on the right in the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man",
+            "role_en": "as the excited man on the right in the video, speaking and pointing ahead"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/011",
+      "task_id": "multi_content_reference",
+      "sample_id": "011",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/011/ref_1.jpg",
+          "multi_content/multi_content_reference/references/011/ref_2.png"
+        ],
+        "text_cn": "让Reference Image 1里的男子身穿浅色古装长袍，右臂佩戴着Reference Image 2里的物品站在户外。他先是抬起右臂向前指点并说话，随后转头看向一侧，最后开怀大笑。",
+        "text_en": "Make the man in Reference Image 1 wear a light-colored ancient robe and wear the item from Reference Image 2 on his right arm, standing outdoors. He first raises his right arm to point forward while speaking, then turns his head to the side, and finally laughs heartily.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "main character in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "forearm guard",
+            "role_en": "item worn on the man’s right arm"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/012",
+      "task_id": "multi_content_reference",
+      "sample_id": "012",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/012/ref_1.jpg",
+          "multi_content/multi_content_reference/references/012/ref_2.png"
+        ],
+        "text_cn": "生成一段视频，开始时一名穿白大褂的男子正看着窗外。接着，让Reference Image 1里的女子穿着Reference Image 2里的衣服走进房间，站在门边看着他。随后男子转身走到办公桌前坐下，用手揉着头显得很疲惫，而女子则站在原地注视着他。",
+        "text_en": "Generate a video where a man in a white lab coat is initially looking out a window. Then, have the woman from Reference Image 1, wearing the outfit from Reference Image 2, enter the room and stand by the door watching him. The man then turns, walks to a desk, and sits down, rubbing his head looking exhausted, while the woman remains standing and looking at him.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman",
+            "role_en": "woman entering the room and standing by the door in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "dress",
+            "role_en": "clothing worn by the woman in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/013",
+      "task_id": "multi_content_reference",
+      "sample_id": "013",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/013/ref_1.jpg",
+          "multi_content/multi_content_reference/references/013/ref_2.png",
+          "multi_content/multi_content_reference/references/013/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 2的场景中，让Reference Image 1的女子向前走过。她的身后站着一排士兵，这些士兵都戴着Reference Image 3里的头盔。镜头跟随女子移动。",
+        "text_en": "In the scene of Reference Image 2, make the woman from Reference Image 1 walk forward. Behind her stands a row of soldiers, all wearing the helmet from Reference Image 3. The camera follows the woman as she moves.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "blonde woman",
+            "role_en": "female protagonist walking forward in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "sailboat deck",
+            "role_en": "background scene where the video takes place"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "detailed helmet",
+            "role_en": "helmets worn by the soldiers in the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/014",
+      "task_id": "multi_content_reference",
+      "sample_id": "014",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/014/ref_1.jpg",
+          "multi_content/multi_content_reference/references/014/ref_2.png"
+        ],
+        "text_cn": "让Reference Image 1的男子戴着Reference Image 2的帽子，身穿深色金线刺绣古装，站在户外的庭院里。他一开始低着头，神情严肃，随后抬起头看向前方并开口说话。",
+        "text_en": "Make the man in Reference Image 1 wear the hat in Reference Image 2 and a dark ancient costume with gold embroidery, standing in an outdoor courtyard. He initially looks down with a serious expression, then looks up forward and starts speaking.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "main character in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "hat",
+            "role_en": "hat worn on the man's head"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/015",
+      "task_id": "multi_content_reference",
+      "sample_id": "015",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/015/ref_1.png",
+          "multi_content/multi_content_reference/references/015/ref_2.jpg"
+        ],
+        "text_cn": "让Reference Image 2里的女子，顶着Reference Image 1里的发型和发饰，穿着古装在一个点着蜡烛的昏暗房间里说话。她一边说，一边抬起右手，用袖子半掩着脸颊，轻轻抚摸耳边。",
+        "text_en": "Make the woman in Reference Image 2 wear the hairstyle and accessories from Reference Image 1. She is dressed in traditional clothing and speaking in a dimly lit room with candles. As she speaks, she raises her right hand, partially covering her cheek with her sleeve, and gently touches near her ear.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "hairstyle and hair accessories",
+            "role_en": "serve as the woman's headwear in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman",
+            "role_en": "as the subject character in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/016",
+      "task_id": "multi_content_reference",
+      "sample_id": "016",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/016/ref_1.png",
+          "multi_content/multi_content_reference/references/016/ref_2.png"
+        ],
+        "text_cn": "生成一个餐厅场景，让Reference Image 1的女士坐在Reference Image 2的吧台前，手里端着带蜡烛的小蛋糕。她旁边坐着一位戴眼镜的男士，吧台后面站着一位厨师看着她。画面前景还有一男一女背对镜头坐在吧台前。",
+        "text_en": "Generate a restaurant scene where the woman in Reference Image 1 sits at the counter from Reference Image 2, holding a small cake with candles. A man with glasses sits next to her, and a chef stands behind the counter looking at her. In the foreground, a man and a woman sit at the counter with their backs to the camera.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "long-haired lady",
+            "role_en": "customer seated in the middle of the bar holding a cake"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "bar counter",
+            "role_en": "bar counter where customers sit and tableware is placed in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/017",
+      "task_id": "multi_content_reference",
+      "sample_id": "017",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/017/ref_1.png",
+          "multi_content/multi_content_reference/references/017/ref_2.png",
+          "multi_content/multi_content_reference/references/017/ref_3.jpg"
+        ],
+        "text_cn": "在Reference Image 2的场景中，让Reference Image 3的男人穿着Reference Image 1的衣服站在画面中央，闭着眼睛，单手竖起食指结印。背景左侧站着一个穿深色长衫的男人，右侧有一个女人转身走向后面的门并离开。",
+        "text_en": "In the scene of Reference Image 2, have the man from Reference Image 3 wear the outfit from Reference Image 1 and stand in the center of the frame, eyes closed, performing a hand gesture with one finger pointing up. In the background, a man in a dark robe stands on the left, while a woman turns and walks towards the door in the back to exit.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "orange Taoist robe",
+            "role_en": "serve as the foreground man's clothing"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "wooden room scene",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "bearded man",
+            "role_en": "man forming hand seals in the foreground"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/018",
+      "task_id": "multi_content_reference",
+      "sample_id": "018",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/018/ref_1.png",
+          "multi_content/multi_content_reference/references/018/ref_2.jpg"
+        ],
+        "text_cn": "在夜晚的户外，让Reference Image 2里的人穿上Reference Image 1里的衣服，头上戴着一顶黑色的古装帽子。他右手拿着一把剑，指着画面左下角一个只露出背影的人，面带微笑地对那个人说话。",
+        "text_en": "In an outdoor night scene, make the person in Reference Image 2 wear the clothes from Reference Image 1, with a black ancient-style hat on his head. He holds a sword in his right hand, pointing it at someone whose back is partially visible in the lower left corner, and speaks to that person with a smile.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "red dragon-patterned traditional costume",
+            "role_en": "clothing worn by the man in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man wearing a suit",
+            "role_en": "serve as the main character in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/019",
+      "task_id": "multi_content_reference",
+      "sample_id": "019",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/019/ref_1.png",
+          "multi_content/multi_content_reference/references/019/ref_2.png",
+          "multi_content/multi_content_reference/references/019/ref_3.jpg"
+        ],
+        "text_cn": "在Reference Image 1的场景中，让Reference Image 3的女子穿着Reference Image 2的衣服，面对着一个背对镜头的女子站着。Reference Image 3的女子起初低着头，然后抬起头看着对面的女子说话。",
+        "text_en": "In the scene of Reference Image 1, make the woman from Reference Image 3, wearing the clothing from Reference Image 2, stand facing another woman whose back is to the camera. The woman from Reference Image 3 initially looks down, then looks up to speak to the woman opposite her.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "room with a white door and green wallpaper",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "white patterned shirt",
+            "role_en": "serve as the clothing worn by the woman facing the camera in the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "woman wearing a hat",
+            "role_en": "main character speaking to the other woman in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/020",
+      "task_id": "multi_content_reference",
+      "sample_id": "020",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/020/ref_1.png",
+          "multi_content/multi_content_reference/references/020/ref_2.png",
+          "multi_content/multi_content_reference/references/020/ref_3.png"
+        ],
+        "text_cn": "生成一段视频，背景使用Reference Image 3的场景，并且场景里原本冰箱的位置替换为Reference Image 2的冰箱。画面左侧有一名金发女子拿着水瓶在说话和打手势。画面右侧站着Reference Image 1的人物，他手里拿着一个本子在听女子说话，随后把手里的本子放下并双手叉腰。",
+        "text_en": "Generate a video using the scene from Reference Image 3 as the background, and place the refrigerator from Reference Image 2 in the background. On the left side of the screen, a blonde woman holding a water bottle is talking and gesturing. On the right side stands the person from Reference Image 1; he is holding a folder and listening to the woman, then he lowers the folder and puts his hands on his hips.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "character on the right in the video listening to the woman with both hands on their hips"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "refrigerator",
+            "role_en": "refrigerator in the background"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "room setting",
+            "role_en": "overall background environment of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/021",
+      "task_id": "multi_content_reference",
+      "sample_id": "021",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/021/ref_1.png",
+          "multi_content/multi_content_reference/references/021/ref_2.png"
+        ],
+        "text_cn": "在Reference Image 2的背景下，让Reference Image 1里的男孩站在画面中央，表情严肃地说话。他身后左侧站着一个穿连帽衫的小男孩，画面右侧前景有一个巨大的黑色背影。",
+        "text_en": "Set in the background of Reference Image 2, have the boy from Reference Image 1 stand in the center of the frame, talking with a serious expression. Behind him to the left is a smaller boy in a hoodie, and in the right foreground, there is a large dark silhouette.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "boy wearing a blue suit and pink bow tie",
+            "role_en": "protagonist speaking in the center of the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "evening tree background",
+            "role_en": "overall background setting of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/022",
+      "task_id": "multi_content_reference",
+      "sample_id": "022",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/022/ref_1.png",
+          "multi_content/multi_content_reference/references/022/ref_2.png",
+          "multi_content/multi_content_reference/references/022/ref_3.png",
+          "multi_content/multi_content_reference/references/022/ref_4.png",
+          "multi_content/multi_content_reference/references/022/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5的场景中，让Reference Image 1、Reference Image 2、Reference Image 3、Reference Image 4的角色站在一起。Reference Image 1在最左边，Reference Image 2在它右后方，Reference Image 3在中间，Reference Image 4在最右边。它们一起注视着前方，期间Reference Image 3、Reference Image 4的角色眨了眨眼睛。",
+        "text_en": "In the scene of Reference Image 5, have the characters from Reference Image 1, Reference Image 2, Reference Image 3, and Reference Image 4 stand together. Reference Image 1 is on the far left, Reference Image 2 is behind and to its right, Reference Image 3 is in the middle, and Reference Image 4 is on the far right. They all look forward, and during the video, the characters from Reference Image 3 and Reference Image 4 blink their eyes.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "yellow pom-pom monster",
+            "role_en": "character at the far left of the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "panda",
+            "role_en": "character in the back left of the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "blue penguin-like creature",
+            "role_en": "character in the middle of the video"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "red pom-pom monster",
+            "role_en": "character on the far right of the video"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "glowing crystal forest",
+            "role_en": "background scene of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/023",
+      "task_id": "multi_content_reference",
+      "sample_id": "023",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/023/ref_1.png",
+          "multi_content/multi_content_reference/references/023/ref_2.png"
+        ],
+        "text_cn": "以Reference Image 2为背景，让Reference Image 1中的人物站在画面左侧向右看，随后转身向右侧奔跑。",
+        "text_en": "Using Reference Image 2 as the background, make the character in Reference Image 1 stand on the left side looking to the right, then turn and run towards the right.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "3D animated-style woman",
+            "role_en": "main subject in the video, performing turning and running actions"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "forest scene",
+            "role_en": "background environment of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/024",
+      "task_id": "multi_content_reference",
+      "sample_id": "024",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/024/ref_1.png",
+          "multi_content/multi_content_reference/references/024/ref_2.png"
+        ],
+        "text_cn": "生成一段视频，画面中有一位女子，她梳着Reference Image 1里的发型并佩戴着该图中的头饰，身上穿着Reference Image 2里的服装。女子站在室内，双手交叠放在身前，正转头向画面左侧说话。",
+        "text_en": "Generate a video of a woman styled with the hairstyle and headpiece from Reference Image 1, wearing the outfit from Reference Image 2. The woman is standing indoors with her hands clasped in front of her, turning her head slightly to the left side of the frame and speaking.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "traditional hairstyle and hair ornaments",
+            "role_en": "woman’s hairstyle and head ornament in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "traditional costume",
+            "role_en": "woman’s clothing in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/025",
+      "task_id": "multi_content_reference",
+      "sample_id": "025",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/025/ref_1.png",
+          "multi_content/multi_content_reference/references/025/ref_2.png",
+          "multi_content/multi_content_reference/references/025/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3的场景中，左边是Reference Image 1里的人物，右边是一个老人，老人手里拿着Reference Image 2里的物品。Reference Image 1里的人物一开始双手握拳看着前方，随后转头看向右边的老人，并伸出手指着他。",
+        "text_en": "In the scene from Reference Image 3, the character from Reference Image 1 is on the left, and an old man is on the right, holding the object from Reference Image 2. The character from Reference Image 1 initially looks forward with clenched fists, then turns to look at the old man and points at him with his finger.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "boy",
+            "role_en": "person on the left in the video, making a fist and turning to point at someone"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "cane",
+            "role_en": "prop held by the elderly man on the right in the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "forest",
+            "role_en": "video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/026",
+      "task_id": "multi_content_reference",
+      "sample_id": "026",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/026/ref_1.jpg",
+          "multi_content/multi_content_reference/references/026/ref_2.png"
+        ],
+        "text_cn": "在厨房场景中，一个背对镜头的男人正在和另一个男人交谈。让面对镜头的男人是Reference Image 1里的人，他身上穿着Reference Image 2，肩膀上搭着一条毛巾。他右手拿着一个小平底锅，左手一边比划一边说话。台面上放着一些罐子和碗。",
+        "text_en": "In a kitchen scene, a man with his back to the camera is talking to another man. Make the man facing the camera the person in Reference Image 1, wearing Reference Image 2, with a towel draped over his shoulder. He is holding a small saucepan in his right hand and gesturing with his left hand while talking. There are jars and bowls on the counter.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "Joey (man)",
+            "role_en": "man facing the camera, holding a frying pan, and speaking"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "sauce-stained apron",
+            "role_en": "apron worn by the man facing the camera in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/027",
+      "task_id": "multi_content_reference",
+      "sample_id": "027",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/027/ref_1.png",
+          "multi_content/multi_content_reference/references/027/ref_2.jpg"
+        ],
+        "text_cn": "生成一段视频，让Reference Image 2中的男子穿上Reference Image 1中的衣服，并给他戴上一副眼镜。画面中他站在室内，左臂被旁边未露脸女人的手挽着，男子表情略显严肃，微微向右侧转头。",
+        "text_en": "Generate a video where the man in Reference Image 2 is wearing the outfit from Reference Image 1 and has glasses on. He is standing indoors, with his left arm linked by the hand of an unseen woman next to him. The man has a slightly serious expression and turns his head slightly to the right.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "dark pinstriped suit",
+            "role_en": "clothing worn by the man in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man",
+            "role_en": "serve as the male lead in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/028",
+      "task_id": "multi_content_reference",
+      "sample_id": "028",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/028/ref_1.png",
+          "multi_content/multi_content_reference/references/028/ref_2.jpg"
+        ],
+        "text_cn": "让Reference Image 2里的女子，头上戴着Reference Image 1里的发饰，端详并抚摸自己左手腕上的手镯，一边看一边说话。镜头从手部特写逐渐上移到她的脸部。",
+        "text_en": "Make the woman in Reference Image 2 wear the hair accessory from Reference Image 1 on her head. She should be examining and touching a bracelet on her left wrist while speaking. The camera should tilt up from a close-up of her hands to her face.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "tasseled hair accessory",
+            "role_en": "as the hair ornament worn on the woman's head in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman in historical costume",
+            "role_en": "main character in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/029",
+      "task_id": "multi_content_reference",
+      "sample_id": "029",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/029/ref_1.jpg",
+          "multi_content/multi_content_reference/references/029/ref_2.png"
+        ],
+        "text_cn": "让Reference Image 1的女子头上戴着Reference Image 2的发箍，在Reference Image 1的场景中微微转头说话。",
+        "text_en": "Make the woman in Reference Image 1 wear the headband in Reference Image 2 on her head, slightly turning her head and talking in the scene of Reference Image 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "short-haired woman wearing glasses",
+            "role_en": "main character in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "black-and-white checkered headband",
+            "role_en": "hair ornament worn by the woman"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/030",
+      "task_id": "multi_content_reference",
+      "sample_id": "030",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/030/ref_1.png",
+          "multi_content/multi_content_reference/references/030/ref_2.jpg"
+        ],
+        "text_cn": "让Reference Image 2里的女子，梳着Reference Image 1里的发型和头饰，身穿蓝色古装。她在一个点着蜡烛的房间里说话，随后抬起右手轻抚耳边的发饰并微微一笑。",
+        "text_en": "Make the woman in Reference Image 2 have the hairstyle and headpiece from Reference Image 1, and wear a blue ancient costume. She is speaking in a candlelit room, then raises her right hand to gently touch the hair ornament near her ear and smiles slightly.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "period hairstyle and buyao hair ornament",
+            "role_en": "as the hairstyle and headwear of the woman in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman's face",
+            "role_en": "serve as the character appearance of the woman speaking in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/031",
+      "task_id": "multi_content_reference",
+      "sample_id": "031",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/031/ref_1.png",
+          "multi_content/multi_content_reference/references/031/ref_2.jpg"
+        ],
+        "text_cn": "让Reference Image 2里的人，穿着Reference Image 1里的衣服，头上戴着羽毛发饰，在蓝色背景前说话，表情显得有些悲伤，特写镜头。",
+        "text_en": "Make the person in Reference Image 2 wear the clothing from Reference Image 1. She should have feather hair accessories on her head and be speaking in front of a blue background with a slightly sad expression, in a close-up shot.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "white wedding dress",
+            "role_en": "serve as the clothing worn by the woman in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman",
+            "role_en": "woman speaking in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/032",
+      "task_id": "multi_content_reference",
+      "sample_id": "032",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/032/ref_1.png",
+          "multi_content/multi_content_reference/references/032/ref_2.png"
+        ],
+        "text_cn": "在Reference Image 2的场景中，让Reference Image 1的男子坐在病床边，双手在胸前比划着，正在与躺在床上的另一名男病人交谈。",
+        "text_en": "In the setting of Reference Image 2, make the man from Reference Image 1 sit next to the hospital bed, gesturing with his hands while talking to another male patient lying in the bed.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "older man",
+            "role_en": "main character sitting beside the hospital bed, talking and gesturing in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "hospital-room background",
+            "role_en": "background scene where the video takes place"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/033",
+      "task_id": "multi_content_reference",
+      "sample_id": "033",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/033/ref_1.png",
+          "multi_content/multi_content_reference/references/033/ref_2.png"
+        ],
+        "text_cn": "生成一段动漫风格的视频，让Reference Image 1的女孩和Reference Image 2的女孩在夜晚的街道上并排走着，两人手里都拉着行李箱。她们边走边聊天，Reference Image 2的女孩摸了摸肚子，Reference Image 1的女孩笑着回应她。",
+        "text_en": "Generate an anime-style video where the girl in Reference Image 1 and the girl in Reference Image 2 are walking side-by-side down a street at night, both pulling suitcases. They are chatting as they walk; the girl in Reference Image 2 touches her stomach, and the girl in Reference Image 1 smiles and responds to her.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "brown-haired girl wearing a red coat",
+            "role_en": "girl who walks beside the girl from Reference Image 2, smiles, and responds to her"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "brown-haired girl wearing a white hat",
+            "role_en": "girl who walks beside the girl from Reference Image 1 and touches her own stomach"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/034",
+      "task_id": "multi_content_reference",
+      "sample_id": "034",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/034/ref_1.png",
+          "multi_content/multi_content_reference/references/034/ref_2.png"
+        ],
+        "text_cn": "在Reference Image 2的场景里，让Reference Image 1的男子站在柜台后。背景中安排一名女子在整理物品。Reference Image 1的男子先是低头看着柜台，随后抬头与一名走到柜台前右侧的双马尾女子交谈。",
+        "text_en": "In the scene of Reference Image 2, have the man from Reference Image 1 stand behind a counter. In the background, place a woman organizing items. The man from Reference Image 1 initially looks down at the counter, then looks up and talks to a woman with pigtails who walks up to the right side of the counter.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "young man",
+            "role_en": "play the main person standing behind the counter in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "shelf filled with merchandise",
+            "role_en": "as the background setting of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/035",
+      "task_id": "multi_content_reference",
+      "sample_id": "035",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/035/ref_1.png",
+          "multi_content/multi_content_reference/references/035/ref_2.png"
+        ],
+        "text_cn": "在Reference Image 2的场景中，让Reference Image 1的女士一开始背对镜头站在操作台前，然后转身端着两个装有食物的盘子走到桌前放下，最后站在桌边看着前方说话。",
+        "text_en": "In the scene of Reference Image 2, make the woman from Reference Image 1 initially stand facing away from the camera at the counter, then turn around holding two plates of food, walk to the table and set them down, and finally stand by the table looking forward and talking.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "lady",
+            "role_en": "main character in the video, performing turning, carrying a plate, and speaking"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "kitchen",
+            "role_en": "background environment of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/036",
+      "task_id": "multi_content_reference",
+      "sample_id": "036",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/036/ref_1.png",
+          "multi_content/multi_content_reference/references/036/ref_2.png"
+        ],
+        "text_cn": "让Reference Image 1的男子坐在Reference Image 2的场景中，与画面右侧前景里（仅露出部分背影）的人交谈。男子说话时双手放在身前并伴随自然的手势动作，面部表情生动丰富。",
+        "text_en": "Make the man in Reference Image 1 sit in the scene of Reference Image 2, talking to a person whose back is partially visible in the right foreground. The man should keep his hands in front of him, making natural gestures and showing vivid facial expressions while speaking.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "man",
+            "role_en": "main character in the video, sitting on the sofa and talking"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "sofa and background",
+            "role_en": "background scene of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/037",
+      "task_id": "multi_content_reference",
+      "sample_id": "037",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/037/ref_1.png",
+          "multi_content/multi_content_reference/references/037/ref_2.jpg",
+          "multi_content/multi_content_reference/references/037/ref_3.jpg"
+        ],
+        "text_cn": "在Reference Image 1的场景中，让Reference Image 3的男人和Reference Image 2的女人站在一起。女人一开始看着男人，然后低头拿出一本书开始阅读。男人原本看着前方，随后转头看向正在读书的女人。",
+        "text_en": "In the scene of Reference Image 1, make the man from Reference Image 3 and the woman from Reference Image 2 stand together. The woman initially looks at the man, then looks down and brings up a book to read. The man, originally looking forward, turns his head to look at the reading woman.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "outdoor garden scene with green trees and street lamps",
+            "role_en": "background of the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman wearing a light-colored dress",
+            "role_en": "female character who looks at the man, then takes out and reads a book"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man wearing a dark suit",
+            "role_en": "male character who first looks forward, then turns to look at the woman"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/038",
+      "task_id": "multi_content_reference",
+      "sample_id": "038",
+      "category": "Character + Object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/038/ref_1.png",
+          "multi_content/multi_content_reference/references/038/ref_2.jpg",
+          "multi_content/multi_content_reference/references/038/ref_3.jpg"
+        ],
+        "text_cn": "在夜晚的街道上，让Reference Image 2的女子穿着Reference Image 1的外套，与Reference Image 3的男子面对面站着交谈。随后，Reference Image 3的男子转身离开，留下女子独自站在原地。背景有行驶的汽车。",
+        "text_en": "On a night street, make the woman in Reference Image 2, wearing the coat in Reference Image 1, stand face-to-face and talk with the man in Reference Image 3. Afterwards, the man in Reference Image 3 turns and walks away, leaving the woman standing alone. There are moving cars in the background.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "white coat",
+            "role_en": "coat worn by the woman in the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "woman",
+            "role_en": "woman talking with the man in the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man",
+            "role_en": "man who talks with the woman and then leaves in the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/039",
+      "task_id": "multi_content_reference",
+      "sample_id": "039",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/039/ref_1.png",
+          "multi_content/multi_content_reference/references/039/ref_2.png"
+        ],
+        "text_cn": "在一个古色古香的房间内，让Reference Image 1的女子站在画面左侧，随后Reference Image 2的男子出现在画面右侧。两人相对而立，Reference Image 2的男子对Reference Image 1的女子说话。",
+        "text_en": "In an antique room, have the woman in Reference Image 1 stand on the left side of the frame, and then the man in Reference Image 2 appear on the right. They stand facing each other, and the man in Reference Image 2 speaks to the woman in Reference Image 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman wearing light-purple historical costume",
+            "role_en": "woman standing on the left in the video and listening"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man wearing white period costume",
+            "role_en": "man standing and speaking on the right side of the video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/040",
+      "task_id": "multi_content_reference",
+      "sample_id": "040",
+      "category": "Character + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/040/ref_1.png",
+          "multi_content/multi_content_reference/references/040/ref_2.png"
+        ],
+        "text_cn": "在Reference Image 2的场景中，视频开始时一个男子笑着转身离开，随后镜头拉远。长桌两端坐着两个人，让Reference Image 1里的男子坐在桌子右侧吃东西并擦手，桌子左侧坐着另一个男子正在对他说话，背景角落站着一个仆人。",
+        "text_en": "In the scene of Reference Image 2, the video starts with a man laughing and turning away, then the camera pulls back. Two men are sitting at opposite ends of a long table. Make the man in Reference Image 1 sit on the right side of the table, eating and wiping his hands, while another man sits on the left side talking to him. A servant stands in the background corner.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "long-haired bearded man",
+            "role_en": "sit on the right side of the long table, eat, wipe hands, and listen to the person opposite"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "indoor room scene",
+            "role_en": "serve as the background setting for the entire video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/041",
+      "task_id": "multi_content_reference",
+      "sample_id": "041",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/041/ref_1.jpg",
+          "multi_content/multi_content_reference/references/041/ref_2.jpg"
+        ],
+        "text_cn": "让Reference Image 1、Reference Image 2中的两人并肩站在一处传统中式建筑前。两人起初惊讶地望向画外，随后神情逐渐放松，先后露出笑容并转头看向彼此。镜头保持固定中景。",
+        "text_en": "Have the people from Reference Image 1 and Reference Image 2 stand side by side in front of a traditional Chinese building. They initially look off-screen in surprise, then relax, smile, and turn toward each other. Keep a fixed medium shot.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "middle-aged man",
+            "role_en": "man who changes from surprise to a relaxed smile and turns toward the woman"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "middle-aged woman",
+            "role_en": "woman who changes from surprise to a relaxed smile and turns toward the man"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/042",
+      "task_id": "multi_content_reference",
+      "sample_id": "042",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/042/ref_1.jpg",
+          "multi_content/multi_content_reference/references/042/ref_2.jpg"
+        ],
+        "text_cn": "在未来感舱室中，让Reference Image 1中的人物站在Reference Image 2中的人物右侧，先把手搭在对方肩胸位置，随后收回手并转身走出画面。Reference Image 2中的人物留在原地，低头查看手里的小型方形装置。",
+        "text_en": "In a futuristic chamber, place the person from Reference Image 1 to the right of the person from Reference Image 2. The first person rests a hand near the other's shoulder and chest, then withdraws it and walks out of frame. The second remains behind and examines a small square device.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "silver-haired man",
+            "role_en": "interact with another character, then turn and leave"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "heavy-armored character",
+            "role_en": "remain in place and inspect the device in hand"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/043",
+      "task_id": "multi_content_reference",
+      "sample_id": "043",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/043/ref_1.jpg",
+          "multi_content/multi_content_reference/references/043/ref_2.jpg",
+          "multi_content/multi_content_reference/references/043/ref_3.jpg"
+        ],
+        "text_cn": "在繁忙的开放式办公室里，让Reference Image 1中的人物起初抱臂站立。Reference Image 2中的人物拿着文件夹走近并与Reference Image 1中的人物严肃交谈；随后Reference Image 1中的人物转身走向Reference Image 3中的人物，两人并肩向前走并轻松交谈。镜头跟随移动。",
+        "text_en": "In a busy open-plan office, have the person from Reference Image 1 initially stand with arms crossed. The person from Reference Image 2 approaches with a folder for a serious conversation. The person from Reference Image 1 then joins the person from Reference Image 3, and the two walk side by side while chatting more casually as the camera follows.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "office woman",
+            "role_en": "first talk with the person in reference image 2, then walk and talk with the person in reference image 3"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man holding a folder",
+            "role_en": "approach the person in Reference Image 1 and talk seriously"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "man wearing a suit",
+            "role_en": "walk and talk side by side with the person in Reference Image 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/044",
+      "task_id": "multi_content_reference",
+      "sample_id": "044",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/044/ref_1.jpg",
+          "multi_content/multi_content_reference/references/044/ref_2.jpg"
+        ],
+        "text_cn": "在明亮的现代医院护士站里，让Reference Image 1、Reference Image 2中的两人近距离面对面严肃交谈。Reference Image 1中的人物手持亮屏平板电脑，二人保持专注的眼神交流；采用固定中近景。",
+        "text_en": "In a bright modern hospital nurses' station, have the people from Reference Image 1 and Reference Image 2 hold a serious face-to-face conversation. The person from Reference Image 1 holds a lit tablet, and both maintain focused eye contact in a fixed medium close-up.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "female doctor",
+            "role_en": "hold a tablet and talk with another doctor"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "older male doctor",
+            "role_en": "have a serious conversation with the person in reference image 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/045",
+      "task_id": "multi_content_reference",
+      "sample_id": "045",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/045/ref_1.jpg",
+          "multi_content/multi_content_reference/references/045/ref_2.jpg"
+        ],
+        "text_cn": "采用日系二维动画风格，让Reference Image 1、Reference Image 2中的学生并排坐在教室课桌前。Reference Image 2中的人物拿铅笔在笔记本上书写，Reference Image 1中的人物微笑着靠近并注视对方，两人轻声交谈。",
+        "text_en": "In a Japanese 2D animation style, have the students from Reference Image 1 and Reference Image 2 sit side by side at classroom desks. The second writes in a notebook with a pencil while the first smiles, leans closer, watches, and chats quietly.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "male student wearing glasses",
+            "role_en": "student who sits beside the other student, smiles, leans closer, and watches"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "long-haired female student",
+            "role_en": "student who sits beside the other student and writes with a pencil"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/046",
+      "task_id": "multi_content_reference",
+      "sample_id": "046",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/046/ref_1.jpg",
+          "multi_content/multi_content_reference/references/046/ref_2.jpg"
+        ],
+        "text_cn": "在夜晚的中式古建筑前，让Reference Image 1中的人物站在前景左侧，Reference Image 2中的人物站在她的右后方。两人神情自信地抬头望向远处，镜头以低角度仰拍并缓慢推进。",
+        "text_en": "At night before a traditional Chinese building, place the person from Reference Image 1 in the left foreground and the person from Reference Image 2 behind her to the right. Both look confidently upward as the low-angle camera slowly pushes in.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "woman in historical costume",
+            "role_en": "standing in the left foreground, looking up into the distance"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "man in period costume",
+            "role_en": "stand at the back right and look into the distance with the woman"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/047",
+      "task_id": "multi_content_reference",
+      "sample_id": "047",
+      "category": "Multi-character",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/047/ref_1.jpg",
+          "multi_content/multi_content_reference/references/047/ref_2.jpg"
+        ],
+        "text_cn": "在室外建筑旁，让Reference Image 1中的人物站在左侧，Reference Image 2中的人物站在右侧，两人中间再站一名短发女子。三人并排望向画外：中间女子低头，Reference Image 2中的人物面带笑意并开口说话，Reference Image 1中的人物安静倾听。",
+        "text_en": "Outside beside a building, place the person from Reference Image 1 on the left and the person from Reference Image 2 on the right, with a short-haired woman between them. The middle woman looks down, the second referenced person smiles and speaks, and the first listens quietly.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "bearded man",
+            "role_en": "stand on the left, look off-screen, and listen"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "curly-haired woman",
+            "role_en": "standing on the right, smiling, and speaking"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/048",
+      "task_id": "multi_content_reference",
+      "sample_id": "048",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/048/ref_1.jpg",
+          "multi_content/multi_content_reference/references/048/ref_2.jpg",
+          "multi_content/multi_content_reference/references/048/ref_3.jpg",
+          "multi_content/multi_content_reference/references/048/ref_4.jpg",
+          "multi_content/multi_content_reference/references/048/ref_5.jpg"
+        ],
+        "text_cn": "在阳光充足的户外庭院中，让一名金发女子坐在Reference Image 1上，穿着Reference Image 2并戴上Reference Image 3中的太阳镜。将Reference Image 5铺在Reference Image 1上，Reference Image 4放在她手边。她先面向镜头说话并做手势，随后后仰、抬起双腿，镜头逐渐拉远。",
+        "text_en": "In a sunny outdoor courtyard, have a blonde woman sit on Reference Image 1, wear Reference Image 2, and put on Reference Image 3. Place Reference Image 5 over the first item and keep Reference Image 4 within reach. She talks to the camera with gestures, then reclines and raises her legs as the camera pulls back.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "inflatable lounge chair",
+            "role_en": "serve as the seat used by the woman"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "translucent rhinestone-studded long tunic",
+            "role_en": "worn by the woman"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "large-framed sunglasses",
+            "role_en": "wear on the woman's face"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "drink with a straw",
+            "role_en": "placed beside the recliner"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "striped towel",
+            "role_en": "spread over the recliner"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/049",
+      "task_id": "multi_content_reference",
+      "sample_id": "049",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/049/ref_1.jpg",
+          "multi_content/multi_content_reference/references/049/ref_2.jpg",
+          "multi_content/multi_content_reference/references/049/ref_3.jpg",
+          "multi_content/multi_content_reference/references/049/ref_4.jpg"
+        ],
+        "text_cn": "生成一段现代开放式居家空间里的生活场景：把Reference Image 1放在右侧，Reference Image 2放在中央，Reference Image 3靠墙摆放，Reference Image 4悬挂在上方。一名女子从左侧转身走向厨房，一名男子躺在Reference Image 1上看手机。采用固定中远景。",
+        "text_en": "Create an everyday scene in a modern open-plan home: place Reference Image 1 on the right, Reference Image 2 in the center, Reference Image 3 against the wall, and Reference Image 4 overhead. A woman walks toward the kitchen while a man lies on Reference Image 1 looking at his phone. Use a fixed medium-wide shot.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "fabric sofa",
+            "role_en": "placed on the right for the man to lie down"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "wooden dining table and chairs",
+            "role_en": "placed in the center of the space"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "children’s toy storage cabinet",
+            "role_en": "place against the wall"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "paper lantern",
+            "role_en": "hang overhead indoors"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/050",
+      "task_id": "multi_content_reference",
+      "sample_id": "050",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/050/ref_1.jpg",
+          "multi_content/multi_content_reference/references/050/ref_2.jpg",
+          "multi_content/multi_content_reference/references/050/ref_3.jpg"
+        ],
+        "text_cn": "在欧式古典房间里，将Reference Image 1放在左侧墙边、Reference Image 2放在右侧，并让Reference Image 3位于中央。两名穿复古长裙的女子从Reference Image 2后方站起。随后Reference Image 3打开，一名军装男子和一名年长女子走进来，两名女子转身迎向门口。",
+        "text_en": "In a classical European room, place Reference Image 1 along the left wall, Reference Image 2 on the right, and Reference Image 3 in the center. Two women in period dresses rise from behind Reference Image 2. Reference Image 3 then opens, and a uniformed man and an older woman enter.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "carved fireplace",
+            "role_en": "placed by the wall on the left side of the room"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "European-style sofa",
+            "role_en": "place on the right side of the room"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "white double doors",
+            "role_en": "positioned in the center and opened for the character to enter"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/051",
+      "task_id": "multi_content_reference",
+      "sample_id": "051",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/051/ref_1.jpg",
+          "multi_content/multi_content_reference/references/051/ref_2.jpg",
+          "multi_content/multi_content_reference/references/051/ref_3.jpg"
+        ],
+        "text_cn": "在一间采光明亮、摆满书架的古典书房里，把Reference Image 1放在前景，把Reference Image 2放在人物两侧，并将Reference Image 3摆在中央。两名军装男子隔着Reference Image 3与一名背对镜头的长裙女子交谈，其中一人俯身查看桌面文件，随后两名男子站直继续对话。",
+        "text_en": "In a bright classical study lined with bookshelves, place Reference Image 1 in the foreground, Reference Image 2 on either side of the people, and Reference Image 3 in the center. Two uniformed men speak with a woman seen from behind. One man leans over documents, then both stand upright and continue the conversation.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three-arm candlestick",
+            "role_en": "foreground furnishing"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "high-backed armchair",
+            "role_en": "placed on both sides of the person"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "wooden square table",
+            "role_en": "placed between the characters and used to hold documents"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/052",
+      "task_id": "multi_content_reference",
+      "sample_id": "052",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/052/ref_1.jpg",
+          "multi_content/multi_content_reference/references/052/ref_2.jpg"
+        ],
+        "text_cn": "白天在红砖墙边，让一名小女孩背着Reference Image 1，并将Reference Image 2斜挎在胸前。她先看向前方，随后低头，专注地用双手摆弄Reference Image 2。采用固定中景。",
+        "text_en": "During the day beside a brick wall, have a young girl carry Reference Image 1 on her back and wear Reference Image 2 across her chest. She looks ahead, then lowers her gaze and attentively fiddles with Reference Image 2. Use a fixed medium shot.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "backpack",
+            "role_en": "carried on the little girl’s back"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "crossbody bag",
+            "role_en": "worn diagonally across the chest and handled by the girl"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/053",
+      "task_id": "multi_content_reference",
+      "sample_id": "053",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/053/ref_1.jpg",
+          "multi_content/multi_content_reference/references/053/ref_2.jpg"
+        ],
+        "text_cn": "在光线柔和的医院病房里，让一名受伤的小女孩躺在病床上，把Reference Image 2垫在她头下，并将Reference Image 1放在她身旁。画面右侧前景出现一名穿红色毛绒玩偶服的人，伸手与女孩互动；镜头从玩偶身后看向女孩。",
+        "text_en": "In a softly lit hospital room, have an injured girl lie in bed with Reference Image 2 beneath her head and Reference Image 1 beside her. A person in a red plush mascot costume appears in the right foreground and reaches toward her. Frame the shot from behind the mascot.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "children's drawing board",
+            "role_en": "placed beside the girl on the hospital bed"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "cat-shaped cushion",
+            "role_en": "placed under the girl's head"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/054",
+      "task_id": "multi_content_reference",
+      "sample_id": "054",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/054/ref_1.jpg",
+          "multi_content/multi_content_reference/references/054/ref_2.jpg",
+          "multi_content/multi_content_reference/references/054/ref_3.jpg"
+        ],
+        "text_cn": "在一间卧室里，把Reference Image 1放在梳妆台旁，把Reference Image 2叠放在房间左侧，并将Reference Image 3随意放在地垫边。一名男子侧卧在地垫上睡觉，随后醒来坐起，调整身下普通枕头的位置。采用略高机位的固定中远景。",
+        "text_en": "In a bedroom, place Reference Image 1 beside the dressing table, stack Reference Image 2 on the left, and leave Reference Image 3 beside the floor mat. A man sleeps on his side on the mat, then wakes, sits up, and adjusts the ordinary pillow beneath him. Use a fixed, slightly high-angle medium-wide shot.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "wooden stool with a cushion",
+            "role_en": "place beside the vanity"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "stacked cardboard boxes",
+            "role_en": "place on the left side of the room"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "knitted blanket",
+            "role_en": "distribute loosely beside the floor mat"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/055",
+      "task_id": "multi_content_reference",
+      "sample_id": "055",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/055/ref_1.jpg",
+          "multi_content/multi_content_reference/references/055/ref_2.jpg"
+        ],
+        "text_cn": "让一名戴眼镜的男子穿着Reference Image 1中的整套服装，站在Reference Image 2的场景前进行演讲。他侧身面向画面左侧持续讲解，偶尔转动头部和视线；采用固定中近景。",
+        "text_en": "Have a bespectacled man wear the complete outfit from Reference Image 1 and give a presentation in the scene from Reference Image 2. He faces left in profile, speaks continuously, and occasionally shifts his head and gaze in a fixed medium close-up.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "shirt-and-tie outfit",
+            "role_en": "serve as the clothing worn by the speaking man"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "projection-screen scene",
+            "role_en": "background for the speech"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/056",
+      "task_id": "multi_content_reference",
+      "sample_id": "056",
+      "category": "Multi-object",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/056/ref_1.jpg",
+          "multi_content/multi_content_reference/references/056/ref_2.jpg"
+        ],
+        "text_cn": "在夜晚的户外草坪派对上，将Reference Image 2铺在圆桌上，并把多件Reference Image 1环绕桌子摆放。几名女子站在桌边，一名女子把一束鲜花递给另一名女子，接花者随后再转交给旁边的人。背景舞台上有乐队和其他宾客。",
+        "text_en": "At a nighttime lawn party, cover a round table with Reference Image 2 and arrange multiple instances of Reference Image 1 around it. Several women stand nearby; one hands a bouquet to another, who passes it to the person beside her. A band and guests appear on the stage behind them.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "chair with a slipcover",
+            "role_en": "multiple items arranged around the round table"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "round-table tablecloth",
+            "role_en": "spread over the party’s round table"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/057",
+      "task_id": "multi_content_reference",
+      "sample_id": "057",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/057/ref_1.png",
+          "multi_content/multi_content_reference/references/057/ref_2.png",
+          "multi_content/multi_content_reference/references/057/ref_3.jpg"
+        ],
+        "text_cn": "在Reference Image 2的古色古香室内场景中，让Reference Image 3中的女子坐在木桌旁，桌上摆放Reference Image 1中的茶具。她面向镜头说话并做手势，随后用手托住下巴，最后抬手指向前方。",
+        "text_en": "In the antique interior from Reference Image 2, have the woman from Reference Image 3 sit at a wooden table with the tea set from Reference Image 1 on it. She talks to the camera and gestures, then rests her chin on her hand before pointing forward.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "tea set",
+            "role_en": "placed on the wooden table in front of the woman"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "antique-style indoor scene",
+            "role_en": "background environment of the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "woman in historical costume",
+            "role_en": "sitting at the table, speaking, and gesturing"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/058",
+      "task_id": "multi_content_reference",
+      "sample_id": "058",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/058/ref_1.jpg",
+          "multi_content/multi_content_reference/references/058/ref_2.png",
+          "multi_content/multi_content_reference/references/058/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 2的室内木地板场景中，让Reference Image 1中的女子穿着Reference Image 3中的马甲，与一名卷发年轻女子并排坐在地板上。Reference Image 1中的女子起初低头，随后抬头转向身旁的人说话并抬手比划。",
+        "text_en": "In the indoor wooden-floor setting from Reference Image 2, have the woman from Reference Image 1 wear the vest from Reference Image 3 and sit on the floor beside a younger curly-haired woman. She initially looks down, then turns toward the woman beside her, speaks, and gestures with one hand.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "older woman with short curly hair",
+            "role_en": "sitting on the floor, turning around, and speaking"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "indoor scene with a wooden floor",
+            "role_en": "background environment of the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "orange patterned vest",
+            "role_en": "wear on the person in Reference Image 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/059",
+      "task_id": "multi_content_reference",
+      "sample_id": "059",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/059/ref_1.png",
+          "multi_content/multi_content_reference/references/059/ref_2.png",
+          "multi_content/multi_content_reference/references/059/ref_3.jpg"
+        ],
+        "text_cn": "在Reference Image 1的绿色墙面室内场景中，让Reference Image 3中的女子穿着Reference Image 2中的蓝色外套，面对画面前景的一名男子。她先低头，随后抬头看向对方并神情严肃地说话。",
+        "text_en": "In the green-walled interior from Reference Image 1, have the woman from Reference Image 3 wear the blue jacket from Reference Image 2 and face a man in the foreground. She looks down at first, then raises her head, looks at him, and speaks with a serious expression.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "indoor setting with green walls and a desk lamp",
+            "role_en": "background environment of the video"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "blue textured jacket",
+            "role_en": "worn by the person in reference image 3"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "woman with short brown hair",
+            "role_en": "facing the other person and speaking seriously"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/060",
+      "task_id": "multi_content_reference",
+      "sample_id": "060",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/060/ref_1.jpg",
+          "multi_content/multi_content_reference/references/060/ref_2.png",
+          "multi_content/multi_content_reference/references/060/ref_3.png"
+        ],
+        "text_cn": "让Reference Image 1中的男子穿着Reference Image 2中的紫红色官服，坐在桌案后方，Reference Image 3中的屏风位于他的身后。他戴着黑色展角官帽，面向前方平静地说话。",
+        "text_en": "Have the man from Reference Image 1 wear the burgundy official robe from Reference Image 2 and sit behind a desk with the screen from Reference Image 3 behind him. Wearing a black winged official hat, he calmly speaks while facing forward.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "young man",
+            "role_en": "sit behind the desk and speak facing forward"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "purple-red official robe",
+            "role_en": "wear on the person in Reference Image 1"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "red-and-black-gold folding screen",
+            "role_en": "placed in the background behind the person"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/061",
+      "task_id": "multi_content_reference",
+      "sample_id": "061",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/061/ref_1.png",
+          "multi_content/multi_content_reference/references/061/ref_2.png",
+          "multi_content/multi_content_reference/references/061/ref_3.jpg",
+          "multi_content/multi_content_reference/references/061/ref_4.jpg"
+        ],
+        "text_cn": "在Reference Image 2的绿植客厅场景中，让Reference Image 3中的男子穿着Reference Image 1中的黄色印花衬衫，与Reference Image 4中的女子并排坐在沙发上。一名长发女子从前景走近并坐到他们对面，三人开始交谈。",
+        "text_en": "In the plant-filled living room from Reference Image 2, have the man from Reference Image 3 wear the yellow printed shirt from Reference Image 1 and sit on the sofa beside the woman from Reference Image 4. A long-haired woman approaches from the foreground, sits opposite them, and the three begin talking.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "yellow patterned shirt",
+            "role_en": "worn by the person in reference image 3"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "living room scene with greenery",
+            "role_en": "background environment of the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "short-haired man",
+            "role_en": "sit on the sofa and talk with two women"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "woman with her hair in a bun",
+            "role_en": "sitting side by side on a sofa with the person from reference image 3"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_content_reference/062",
+      "task_id": "multi_content_reference",
+      "sample_id": "062",
+      "category": "Character + Object + Scene",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_content_reference/references/062/ref_1.png",
+          "multi_content/multi_content_reference/references/062/ref_2.png",
+          "multi_content/multi_content_reference/references/062/ref_3.jpg"
+        ],
+        "text_cn": "在Reference Image 2的汽车后排场景中，让Reference Image 3中的男子穿着Reference Image 1中的绿色夹克，头戴黄色安全帽。他坐在后排，先抬手触碰帽檐，随后放下手并微笑着说话。",
+        "text_en": "In the car back-seat setting from Reference Image 2, have the man from Reference Image 3 wear the green jacket from Reference Image 1 and a yellow hard hat. He touches the brim of the hat, lowers his hand, and then speaks with a smile.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "green jacket",
+            "role_en": "worn by the person in reference image 3"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "back seat of a car with a starry headliner",
+            "role_en": "as the background setting of the video"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "short-haired man",
+            "role_en": "sit in the back row, touch the brim, and speak"
+          }
+        ]
+      }
+    }
+  ]
+}

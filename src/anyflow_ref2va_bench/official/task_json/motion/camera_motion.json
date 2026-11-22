@@ -1,0 +1,1208 @@
+{
+  "task_family": "Motion",
+  "subtask": "Camera-motion reference",
+  "path_base": "task_assets",
+  "sample_count": 48,
+  "samples": [
+    {
+      "case_id": "camera_reference/001",
+      "task_id": "camera_reference",
+      "sample_id": "001",
+      "category": "pan",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/001/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: An underwater nature documentary of a massive green sea turtle gliding leisurely through a tropical coral reef, dappled sunlight filtering through azure water, vibrant coral swaying in gentle currents, schools of clownfish and blue damselfish dancing around its shell while a reef shark lurks half-hidden in a distant crevice.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：水下自然纪录片风格，一只巨大的绿海龟在热带珊瑚礁间悠然游动，阳光穿过湛蓝海水洒下斑驳光斑，五彩珊瑚随暗流轻摆，成群的小丑鱼与蓝色雀鲷环绕其身，远处岩缝中一条礁鲨若隐若现。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/002",
+      "task_id": "camera_reference",
+      "sample_id": "002",
+      "category": "pan",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/002/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: At an ancient mountain temple at dawn, an elderly monk in saffron robes holds prayer beads and stands completely still on moss-covered stone steps; vermilion columns emerge softly through the morning mist, bronze bells beneath the eaves chime in a light breeze, and the first golden shafts of sunlight filter through towering cypresses onto damp bluestone.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：清晨时分的山间古寺，一位身披袈裟的年迈僧人手持念珠，静静站在青苔覆盖的石阶上并始终保持不动；红漆廊柱在晨雾中若隐若现，殿檐下悬挂的铜铃随微风轻响，第一缕金色阳光透过参天古柏洒在湿润的青石板上。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/003",
+      "task_id": "camera_reference",
+      "sample_id": "003",
+      "category": "pan",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/003/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a futuristic space station, a female astronaut in a white pressure suit pushes open an airlock and steps into a long corridor; her visor reflects glowing blue instrument panels, holographic displays along both walls stream orbital data, a pale blue planet turns slowly beyond the viewport, and cool metallic bulkheads gleam with a soft sheen.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：未来太空站内景，一位身着白色宇航服的女航天员推开气密舱门迈入长廊，头盔面罩映出蓝色仪表灯光，走廊两侧的全息屏幕滚动显示轨道数据，舷窗外深邃星空中一颗淡蓝色行星缓缓旋转，冷色调金属舱壁泛着柔和光泽。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/004",
+      "task_id": "camera_reference",
+      "sample_id": "004",
+      "category": "tilt",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/004/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: African savanna at golden dusk, a towering giraffe chews tender acacia leaves while the orange sun casts long shadows across dry grassland; beneath the tree an adult lion with a thick dark mane rests lazily in the shade, a distant herd of zebras drifts across the horizon, and warm amber light bathes the entire scene in gilded tones.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：非洲稀树草原的黄昏时分，一只高大的长颈鹿低头咀嚼金合欢树的嫩叶，橙红夕阳在草原上拉出长长影子，树荫下一头鬃毛浓密的成年雄狮慵懒地卧伏休憩，远处斑马群缓缓走过，暖色余晖为整幅画面镀上一层金色光泽。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/005",
+      "task_id": "camera_reference",
+      "sample_id": "005",
+      "category": "tilt",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/005/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a steampunk underground workshop, an ornately etched brass mechanical arm slowly lifts a red glowing crystal out of a roaring furnace; gears and pressure gauges surround the scene, steam hisses from copper pipe seams, and firelight throws flickering warm shadows across rust-streaked metal walls thick with soot and grease.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：蒸汽朋克风格的地下工坊内，一只精雕细刻的黄铜机械臂从熊熊燃烧的熔炉中缓缓举起一颗散发红色光辉的水晶，齿轮与压力表环绕四周，蒸汽从铜管接缝处嘶嘶喷出，火光在锈迹斑斑的金属壁面上投下摇曳的暖色阴影。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/006",
+      "task_id": "camera_reference",
+      "sample_id": "006",
+      "category": "tilt",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/006/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A close-up scene in a medieval blacksmith's workshop, a broad-shouldered bearded smith in a leather apron grips glowing iron with heavy tongs, forge flames painting his sweat-drenched face in fiery red; unfinished swords and horseshoes lie scattered beside the anvil, and rough-hewn wooden beams overhead are hung with hand-forged tools of every shape.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：中世纪铁匠工坊内的特写场景，一位身材魁梧、满脸胡须的铁匠系着皮革围裙，双手紧握火钳夹起一块烧至通红的铁块，炉火将他汗湿的面庞映得赤红，铁砧旁散落着未完工的剑刃与马蹄铁，昏暗的木梁上悬挂着各式手工工具。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/007",
+      "task_id": "camera_reference",
+      "sample_id": "007",
+      "category": "dolly-in/out",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/007/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A sweeping wide view of a red Martian wasteland where an alien megalithic ring stands at the far edge of crimson dunes; strange runes are faintly visible on weathered stone surfaces, ochre dust storms churn across the sky, two pale moons hang low above the horizon, and fine red sand particles drift through the thin atmosphere.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：火星红色荒原的宏大远景，一座外星文明遗留的巨石阵矗立在赤色沙丘尽头，古怪的符文在风化的石面上依稀可辨，天空布满橙红色尘暴翻涌，两轮惨白卫星低垂地平线，稀薄大气中飘散着细碎的红色沙尘颗粒。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/008",
+      "task_id": "camera_reference",
+      "sample_id": "008",
+      "category": "dolly-in/out",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/008/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Deep in the Amazon rainforest, a massive vine-draped buttress-root tree rises among dense ferns. Morning mist drifts slowly, golden shafts of sunlight pierce the high canopy, and distant flocks of birds sweep over the treetops. No people are present.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：亚马逊雨林深处，一棵缠满藤蔓的巨大板根树矗立在蕨类叶丛间，晨雾缓缓流动，斑驳阳光穿过高耸树冠洒下金色光柱，远处鸟群掠过林梢。画面中没有人物。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/009",
+      "task_id": "camera_reference",
+      "sample_id": "009",
+      "category": "dolly-in/out",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/009/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A white-haired old watchmaker works intently under warm lamplight, examining a pocket watch movement through a jeweler's loupe; his bench overflows with gears, springs and precision tools, while a wall behind him is hung with dozens of antique pendulum clocks swaying in unison, wooden drawers and brass fittings glowing softly amber.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：温暖灯光下的一位白发老钟表匠专注工作，他戴着单眼放大镜正细致检视手中怀表的机芯，工作台上堆满齿轮、发条与螺丝刀，身后墙上悬挂着数十座造型各异的古董挂钟，各色钟摆同步摆动，木质抽屉与铜制零件在暖黄色光线下泛着柔和光泽。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/010",
+      "task_id": "camera_reference",
+      "sample_id": "010",
+      "category": "truck",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/010/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A late-night 1980s cyberpunk street scene, with rain-slicked asphalt reflecting a riot of neon color, flickering Chinese and Japanese signs layered among floating holographic billboards, towering skyscrapers looming in violet-pink haze, and steam rising from grated street vents into the humid night air.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：1980年代赛博朋克风格的深夜街景，湿漉漉的柏油路面倒映着五彩霓虹灯光，闪烁的中日文招牌与悬浮全息广告牌堆叠错落，高耸入云的摩天大楼在紫粉色雾气中若隐若现，蒸汽从地下管道升腾。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/011",
+      "task_id": "camera_reference",
+      "sample_id": "011",
+      "category": "truck",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/011/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a vast red-brick roundhouse from the 1930s, a long row of black steam locomotives rests silently on the rails, steel beams and rusted switches scattered nearby, weathered tool carts leaning against the walls, thick coal smoke and warm shafts of light spilling from tall arched windows illuminate the cold metal hulls, evoking a heavy industrial-era atmosphere.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：昏暗的红砖机车库里，一排1930年代的黑色蒸汽火车头静静停放在铁轨上，钢梁支架与生锈的转辙器散落两侧，老旧工具推车靠墙搁置，厚重的煤烟与蒸汽在空气中弥漫，几束光线从高窗斜射而下，勾勒出金属车身的冷硬边缘，浓郁的工业时代气息扑面而来。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/012",
+      "task_id": "camera_reference",
+      "sample_id": "012",
+      "category": "truck",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/012/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Deep in the Sahara, a long camel caravan winds slowly across towering golden dunes, indigo-robed traders leading their beasts through the sand, faint camel bells breaking the desert silence, low sun casting long ridged shadows over the crests and painting the horizon in burnished amber haze, the whole scene steeped in the ancient poetry of the Silk Road.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：撒哈拉沙漠深处，一支长长的骆驼商队缓步穿越金色沙丘，商人们身披靛蓝头巾牵引着骆驼前行，驼铃在寂静中轻响，余晖将沙脊勾勒出深浅交错的曲线，远方地平线笼罩在暖橙色薄雾里，画面充满古老丝路的苍茫诗意。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/013",
+      "task_id": "camera_reference",
+      "sample_id": "013",
+      "category": "track",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/013/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A pure-white mustang gallops at full speed across a windswept prairie, mane and tail streaming, hooves throwing up faint dust as golden-hour light gilds the tall grass and scattered brush, distant blue hills veiled in soft haze under a warm sky, the whole scene carrying a raw documentary sense of wilderness, freedom and untamed spirit.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：一匹雪白的野马在辽阔草原上全力疾驰，鬃毛与尾巴在风中飞扬，蹄下扬起淡淡尘雾，四周牧草与低矮灌木在夕阳下泛着金铜色光泽，远处连绵蓝色群山被薄雾轻笼，画面透出纪录片般的原野狂野与自由气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/014",
+      "task_id": "camera_reference",
+      "sample_id": "014",
+      "category": "track",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/014/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A young female marathon runner sprints along a city racecourse with full determination, sweat trailing along her focused profile, short hair fluttering in the breeze, rows of orange barriers lining the road while volunteers and cheering spectators wave flags on either side, warm afternoon sunlight glinting off her flushed skin and running gear, radiating pure endurance and grit.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：一位年轻的马拉松女运动员在城市赛道上奋力冲刺，汗珠沿着她坚毅的侧脸滑落，短发在风中飘动，赛道两侧橙色栏杆整齐排列，志愿者和欢呼观众挥舞着旗帜，午后阳光洒在她泛红的皮肤与运动服上，散发出力量、耐力与专注的赛事气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/015",
+      "task_id": "camera_reference",
+      "sample_id": "015",
+      "category": "track",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/015/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A vast alpine ski area is covered in fresh snow, with winding trails descending from the ridge into the valley. Wind lifts fine powder into the air, cable-car cabins glide slowly along the line, and distant peaks gleam blue-white in the sunlight. No people are present.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：辽阔的高山雪场覆盖着新雪，蜿蜒雪道从山脊延伸至谷底，风卷起细密雪雾，缆车吊厢沿索道缓慢滑过，远处雪峰在阳光下泛着蓝白光泽。画面中没有人物。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/016",
+      "task_id": "camera_reference",
+      "sample_id": "016",
+      "category": "pedestal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/016/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a candlelit Tibetan temple hall, dozens of saffron-robed monks chant in unison with palms pressed together, a senior monk seated cross-legged in the front row, his robes rippling gently in the airflow, drifting incense smoke curling through warm flickering light while gilded Buddha statues glint faintly in the shadowy depths, a solemn spiritual atmosphere filling the entire space.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：烛光摇曳的藏传佛教大殿内，数十位身披藏红色法袍的僧侣双手合十齐声诵经，前排一位盘膝老僧安静打坐，法袍在气流中轻轻起伏，缕缕檀香烟雾在暖光中缓缓升腾，深处金色佛像在幽暗里若隐若现，庄严肃穆的宗教氛围充满整个殿堂。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/017",
+      "task_id": "camera_reference",
+      "sample_id": "017",
+      "category": "pedestal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/017/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A vast Martian plain stretches to the horizon under a pale rust-tinted sky, crimson volcanic rocks and low orange lichen carpeting the foreground while a lone rover crawls in the far distance kicking up faint dust, wisps of high cirrus and a hazy blue-tinged band along the skyline evoke a cold, mysterious atmosphere of planetary exploration.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：广袤的火星红色平原一望无际，鲜红火山岩与低矮橙色苔藓覆盖近处地面，远方一辆孤零零的探测车缓慢行驶，卷起细微尘雾，地平线上悬着淡蓝色薄雾与几缕高卷云，冷寂而神秘的行星探索氛围笼罩着整个荒原。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/018",
+      "task_id": "camera_reference",
+      "sample_id": "018",
+      "category": "pedestal",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/018/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: In a cluttered medieval alchemy workshop, a white-haired sorcerer bends over an oak desk mixing a vial of glowing emerald elixir, the surface strewn with a crystal ball, unfurled parchment scrolls, a brass candelabra and dried herbs, arcane runes carved into the stone walls throwing long dancing shadows in the flickering candlelight, a mysterious fantasy atmosphere permeating the chamber.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：中世纪炼金术工作室内，一位白发苍苍的老巫师坐在橡木书桌前，全神贯注地调配一瓶散发翠绿光芒的药剂，桌面上摆满水晶球、摊开的羊皮卷、铜制烛台与干枯药草，石墙上刻着的古怪符文在烛光中投出深长阴影，神秘诡谲的奇幻氛围笼罩整个房间。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/019",
+      "task_id": "camera_reference",
+      "sample_id": "019",
+      "category": "orbit",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/019/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: In a dim smoky jazz club, a Black saxophonist plays with eyes closed and heartfelt intensity, magenta neon signs glowing faintly through the haze, amber whiskey glinting in cocktail glasses on nearby tables while audience silhouettes lean in to listen, the whole space steeped in a moody late-night blues atmosphere and the rich texture of urban nightlife.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：昏暗烟雾缭绕的爵士酒吧里，一位黑人乐手闭眼陶醉地吹奏萨克斯风，紫红色霓虹灯招牌在背景中若隐若现，酒杯里的琥珀色威士忌反射着微弱光泽，观众剪影散坐四周静静聆听，整个空间弥漫着迷离深夜的蓝调气息与浓郁的城市夜生活风情。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/020",
+      "task_id": "camera_reference",
+      "sample_id": "020",
+      "category": "orbit",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/020/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A single fully bloomed pink lotus rises from a still ink-toned pond, delicate petals dewed with morning droplets while dragonflies skim just above the water and clear beads roll across broad jade lily pads, distant ink-blue mountain silhouettes veiled in mist beneath soft dawn light, evoking a serene Zen-like Eastern countryside atmosphere.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：一朵盛开的粉色荷花静静立于水墨般的池塘中央，花瓣沾着细密晨露，几只蜻蜓贴着水面轻掠，翠绿荷叶上滚动着晶莹水珠，远处黛色山影笼罩在薄雾里，晨光柔柔洒下，营造出宁静禅意的东方水乡氛围。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/021",
+      "task_id": "camera_reference",
+      "sample_id": "021",
+      "category": "orbit",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/021/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A solitary Bedouin warrior stands motionless amid the ruins of an ancient stone temple at golden hour, swirling desert sands drifting around him as the setting sun bathes the broken columns in amber; his crimson headscarf flutters in the breeze while eagles wheel over the rolling dunes, evoking a stark, epic solemnity.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：一位孤独的贝都因战士静立于金色时刻下的古庙废墟中央，风沙在他身旁缓缓打转；夕阳将破损的石柱染成琥珀色，深红色头巾随风轻扬，远处沙丘绵延起伏，几只苍鹰在灼热的天空里盘旋，营造出苍凉庄严的史诗氛围。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/022",
+      "task_id": "camera_reference",
+      "sample_id": "022",
+      "category": "whip-pan",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/022/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A steam-filled Japanese ramen shop where a seasoned chef in a blue headband intently stirs bubbling tonkotsu broth in the kitchen, oil droplets and vapor catching the warm overhead lights; in the adjoining dining room a suited salaryman leans in to noisily slurp thick noodles from a ceramic bowl, his satisfied face glowing beside a small cup of amber sake.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：蒸汽缭绕的日式拉面店内，后厨里一位系着蓝色头巾的年长厨师正专注地搅动铁锅中沸腾的乳白豚骨浓汤，油星与热气在暖黄灯光下升腾；相邻店堂里一位西装男子低头大口吸食盛在陶碗中的浓郁拉面，满足的神情映着桌上一小杯清酒的琥珀光泽。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/023",
+      "task_id": "camera_reference",
+      "sample_id": "023",
+      "category": "whip-pan",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/023/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: In the pitch-black abyss of the deep sea, a compact submersible hovers near the ocean floor as the side profile of the female pilot inside is lit by the cold green glow of the instrument panel while she studies the depth gauge; beyond the porthole an enormous jellyfish drifts past pulsing with blue-violet bioluminescence, its tendrils undulating gently in boundless dark-blue silence.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：深邃漆黑的深海中，一艘微型潜水器悬浮在千米海底附近，狭窄的舱内一位女潜航员的侧脸被仪表盘幽绿冷光映亮，她凝神注视着深度计的读数；舷窗外一只巨大的水母缓缓漂游，通体闪烁蓝紫色的生物荧光，触须随水流轻柔摆动，四周是无边的深蓝寂静。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/024",
+      "task_id": "camera_reference",
+      "sample_id": "024",
+      "category": "whip-pan",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/024/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a bustling underground salsa club after dark, dancers in vivid ruffled dresses spin wildly with their sharply dressed partners as sweat glistens under neon signs; on a low stage nearby, a conga player in a cream linen suit pounds his drums with rapt focus while brass players wail on trumpets, streaks of red and blue light pulsing across the exposed brick walls in a feverish, ecstatic atmosphere.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：夜色下热闹的地下萨尔萨舞厅内，一群穿着艳丽荷叶边长裙的女舞者与西装革履的男舞伴正激烈旋转跳动，汗水在霓虹灯下闪烁；不远处的舞台上，穿米色亚麻套装的康加鼓手全神贯注地敲击手鼓，铜管乐手鼓着腮帮子吹奏小号，红蓝流光在斑驳的砖墙上跳动，气氛狂热。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/025",
+      "task_id": "camera_reference",
+      "sample_id": "025",
+      "category": "static",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/025/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: At the break of dawn a single crystalline dewdrop clings to the tip of a scarlet maple leaf, the first rays of sunlight refracting inside it into tiny rainbow highlights; the leaf's crimson veins stand in razor-sharp detail as a minuscule beetle slowly traverses its surface, soft dark-green forest bokeh spreading behind through drifting threads of morning mist.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：破晓时分，一滴晶莹的露珠悬挂在猩红枫叶的尖端，第一缕阳光穿透露珠内部，折射出细小的彩虹光斑；叶脉的深红纹理清晰可见，一只微型甲虫缓缓爬过叶面，背景是柔和虚化的深绿林间，空气中飘荡着淡薄的晨雾。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/026",
+      "task_id": "camera_reference",
+      "sample_id": "026",
+      "category": "static",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/026/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: On a steep Himalayan slope a massive avalanche thunders down from the distant summit, torrents of white snow tumbling with chunks of ice and shattered rock cascading toward the valley below; the enormous cloud of snow spray glows cold blue-white under the alpine sun, gradually billowing outward until it engulfs the ancient conifer forest and glacier-scoured cliffs beneath a cobalt sky.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：喜马拉雅雪山陡峭的斜坡上，一场巨大的雪崩正从远处山巅奔腾而下，白色的雪浪翻卷着冰块与碎石汹涌涌向山谷方向；庞大的雪雾云团在阳光照射下泛起蓝白冷光，翻腾的雪尘逐渐弥漫开来，遮蔽了低处的原始针叶林与冰蚀岩壁，天空是极致澄澈的钴蓝色。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/027",
+      "task_id": "camera_reference",
+      "sample_id": "027",
+      "category": "static",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/027/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: On a sun-drenched Provençal village square, a flock of white pigeons suddenly takes flight beside the fountain, circles past flower-filled balconies, and sweeps toward the stone church tower. A tabby cat leaps onto a stone bench while colorful awnings sway gently in the breeze.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：阳光炽烈的普罗旺斯乡村广场上，一群白鸽从喷泉旁突然振翅飞起，绕过开满鲜花的阳台，掠向石头教堂的钟楼；一只花斑猫跃上石凳，彩色遮阳棚在风中轻轻摆动。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/028",
+      "task_id": "camera_reference",
+      "sample_id": "028",
+      "category": "dolly-zoom",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/028/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: In an incense-hazed traditional Chinese study, an elderly calligrapher with flowing silver hair sits in a slate-grey silk robe, his right hand poising a wolf-hair brush above a spread of rice paper; brow gently furrowed and eyes tranquil, he stares at the blank sheet as ink glistens in the stone inkstone, sandalwood shelves of thread-bound classics rising behind him and dawn light filtering through carved lattice windows in a hushed, mysterious mood.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：檀香缭绕的传统中式书房内，一位银发飘飘的老年书法家正面对画面而坐，身着深灰色丝绸长袍，右手握着毛笔悬停于铺开的宣纸上方；他微皱眉头、目光沉静地凝视纸面，砚台中的墨汁泛着幽光，身后檀木书架上摆满线装古籍，晨光透过雕花木窗投下斑驳温暖的光影，气氛沉着而神秘。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/029",
+      "task_id": "camera_reference",
+      "sample_id": "029",
+      "category": "dolly-zoom",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/029/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: On the ornate stage of a 19th-century Victorian theatre a magician in a black tailcoat with a curled moustache faces the audience with both arms raised triumphantly, while his assistant in a silver sequined gown floats horizontally in midair before him, arms softly outstretched; a carved brass gramophone slowly revolves on a nearby table, layered burgundy velvet curtains framing the scene as gaslight chandeliers cast a flickering amber glow of suspense and wonder.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：十九世纪维多利亚风格的老式剧院舞台上，一位身穿黑色燕尾服、蓄着卷曲小胡的魔术师正面朝向观众高举双臂，一位身穿银色亮片长裙的女助手悬浮于他面前的半空中，双臂柔和展开；舞台左侧一台雕花铜管留声机缓缓转动，层层叠叠的紫红色天鹅绒幕布垂落，煤气吊灯投下昏黄摇曳的暖光，弥漫着悬疑与惊奇的氛围。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/030",
+      "task_id": "camera_reference",
+      "sample_id": "030",
+      "category": "dolly-zoom",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/030/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: In the dim spice warehouse of a Renaissance-era Venetian merchant, a middle-aged trader in a wine-red velvet doublet faces the viewer clutching a freshly opened parchment letter in his right hand, eyes wide and brow deeply furrowed as he stares straight ahead in dismay; behind him rise sacks of fragrant peppercorns and bolts of iridescent Oriental silk, oil lamps flickering amber across damp wooden beams, saturating the moment with foreboding.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：文艺复兴时期威尼斯昏暗的香料仓库内，一位身穿酒红色天鹅绒紧身上衣的中年商人正面对观众，右手紧握着一封刚拆开的羊皮纸信件，双眼圆睁、眉头深锁地凝视前方；他身后堆放着散发香气的胡椒麻袋与色彩斑斓的东方丝绸，昏黄油灯在潮湿的木梁间摇曳，气氛紧张压抑。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/031",
+      "task_id": "camera_reference",
+      "sample_id": "031",
+      "category": "sequence",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/031/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: At dusk on the African savanna, a leopard stands silently atop a crimson boulder, its golden coat glowing in the slanted sunset, a wildebeest herd migrating below and kicking up dust while the silhouette of Kilimanjaro looms softly against a purple-red sky, vast and majestic.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：非洲大草原黄昏时分，一只花豹静静立于赤红色巨岩之上，金黄色的皮毛在夕阳斜照下泛着光泽，脚下角马群缓缓迁徙扬起尘土，远处乞力马扎罗雪山的剪影在紫红色晚霞天空中若隐若现，画面壮阔苍茫。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/032",
+      "task_id": "camera_reference",
+      "sample_id": "032",
+      "category": "sequence",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/032/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a sterile high-voltage laboratory, a silver robotic arm rises with its tip gathering a sapphire plasma halo, surrounding precision instruments flashing red warnings as blue arcs dance across polished steel, throwing fine sparks and radiating a cold, mysterious futuristic aura.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：无菌实验室的高压环境中，一台银色机械臂缓缓抬起，末端凝聚出湛蓝的等离子光晕，四周精密仪器闪烁着警示红光，蓝色电弧在金属表面跳跃迸发出细碎火花，散发出冷冽而神秘的未来科技氛围。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/033",
+      "task_id": "camera_reference",
+      "sample_id": "033",
+      "category": "sequence",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/033/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: At the edge of an urban rooftop at dusk, a small drone races low over concrete painted with a massive star-chart mural, whipping loose sheets of paper into the air. Purple-red neon leaks between skyscrapers, filling the night with restless cyberpunk energy. No people are present.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：黄昏时分的城市天台边缘，一架小型无人机贴近绘有巨大星图涂鸦的混凝土地面快速掠过，卷起散落的纸片；紫红色霓虹从摩天楼缝隙中泄出，赛博朋克式的躁动能量在夜色中弥漫。画面中没有人物。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/034",
+      "task_id": "camera_reference",
+      "sample_id": "034",
+      "category": "sequence",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/034/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: In the deep blue ocean, a female diver in an orange wetsuit stands steadily on the back of a slowly gliding whale shark with her arms folded across her chest. A silver school of fish circles around her as shafts of sunlight pierce the surface and illuminate drifting particles, tranquil and dreamlike.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：深蓝色海洋深处，一名身穿橙色潜水服的女潜水员平稳地站在缓缓游动的鲸鲨背上，双臂交叉抱在胸前，周围环绕着银色鱼群，阳光穿透海面形成一道道上帝之光，照亮水中轻轻扬起的浮游粒子，宁静而梦幻。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/035",
+      "task_id": "camera_reference",
+      "sample_id": "035",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/035/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: In the misty pale glow of a dawn fishing harbor, a white-haired old fisherman sits alone at the bow of a wooden boat, quietly threading the needle to mend a yellowed net, sea breeze ruffling his gray beard and coarse linen shirt while distant masts mirror on glassy water, tender and still.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：清晨的渔港泛着薄雾微光，一位白发苍苍的老渔夫独自坐在木船船头，专注地穿针引线修补泛黄的渔网，海风轻拂他花白的胡须与粗麻布衣，远处停泊渔船的桅杆倒映在如镜的海面上，宁静而温柔。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/036",
+      "task_id": "camera_reference",
+      "sample_id": "036",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/036/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: In the vast depths of the cosmos, an orange-red gas giant ringed by dazzling ice-crystal halos hangs silently amid slowly churning purple nebulae, drifting asteroid fragments catching the distant starlight in tiny scintillations, the deep space radiating a mysterious and majestic epic grandeur.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：浩瀚宇宙深处，一颗环绕着璀璨冰晶光环的橙红色气态巨行星静静悬浮，周围紫色星云缓缓翻涌，漂浮的陨石碎块在遥远恒星的光芒下折射出细碎微光，深邃太空散发出神秘壮丽的史诗感。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/037",
+      "task_id": "camera_reference",
+      "sample_id": "037",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/037/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a late-night Tokyo ramen shop under dim warm lights, a chef in a white headband tosses his wok at the stove, steam and savory aromas curling through amber glow as soy bottles and blue-and-white ceramic bowls line the counter, weary office workers waiting quietly at wooden tables for their consoling bowl.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：深夜东京拉面店内暖灯朦胧，一位系着白色头巾的师傅正在炉灶前颠锅爆炒，蒸汽与炒香在昏黄灯光下腾腾升起，吧台上整齐排列着酱油瓶与青花陶碗，几名疲惫的上班族在木桌旁静静等待着这一碗慰藉。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/038",
+      "task_id": "camera_reference",
+      "sample_id": "038",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/038/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Deep within a niche of an ancient Egyptian temple, one priest in a white linen robe softly intones sacred verses. Flickering torchlight casts warm shadows across his gilded face and collar, while the surrounding sandstone columns bear dense hieroglyphic reliefs, solemn and mysterious.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：古埃及神庙深处的壁龛之中，一名身披白色亚麻长袍的祭司低声诵念着古老经文，摇曳的火把光在他描金的面孔与项圈上投下温暖光影，四周沙岩石柱雕刻着密密麻麻的象形文字浮雕，庄严而神秘。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/039",
+      "task_id": "camera_reference",
+      "sample_id": "039",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/039/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a hushed natural history museum hall bathed in warm ochre light, glass display cases hold neatly arranged trilobite fossils and small dinosaur skeleton specimens. A white-haired paleontologist stands in the background with both arms resting naturally at their sides and remains completely still, while brass labels gleam softly.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：自然史博物馆展厅内静谧幽深，赭黄色暖光笼罩着整个空间，玻璃展柜中陈列着排列整齐的三叶虫化石与小型恐龙骨架标本，一位白发苍苍的古生物学家站在后方，双臂自然垂下并始终保持静止，黄铜标牌在温润灯光下微微反光。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/040",
+      "task_id": "camera_reference",
+      "sample_id": "040",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/040/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A bustling old-town Moroccan market street, wooden racks piled with conical mounds of turmeric, saffron and cinnamon, as a camel caravan threads slowly through crowds and vendors, midday sun filtering through burlap awnings to cast dappled shadows across the dusty air thick with the aroma of spices.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：繁忙的摩洛哥老城集市街道上，木架上堆满姜黄、藏红花、肉桂等彩色香料的圆锥小山，一队骆驼商队缓步穿过熙攘的人群与摊贩，正午阳光透过头顶粗麻布篷洒下斑驳光影，空气中弥漫着尘土与浓郁香料的气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/041",
+      "task_id": "camera_reference",
+      "sample_id": "041",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/041/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Deep inside an abandoned subway tunnel, a post-apocalyptic survivor in a tattered windbreaker walks cautiously while raising a glowing green chemlight, its faint radiance illuminating rusted walls, fallen cables and scattered luggage, cold mist drifting through darkness in a heavy, isolated atmosphere.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：废弃地铁隧道深处，一位末世幸存者身穿破旧防风衣，高举一根发光的绿色荧光棒缓步前行，微光映照锈蚀的墙面、脱落的电缆和散落的行李，薄雾在寒冷空气中缓慢飘动，远方漆黑一片，弥漫着孤寂与压抑的氛围。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/042",
+      "task_id": "camera_reference",
+      "sample_id": "042",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/042/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A rainforest expedition camp deep in the jungle, olive-green tents nestled among moss-covered roots as khaki-clad explorers inspect ropes, compasses and topographic maps, morning light filtering through the soaring canopy, hanging vines and humid air alive with birdsong and the distant sound of a stream.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：热带雨林深处的探险营地，橄榄色的帐篷散落在苔藓覆盖的树根之间，几名穿着卡其色装束的探险队员低头检查绳索、指南针与地形图，参天树冠透下细碎的晨光，藤蔓垂落，空气潮湿闷热，充斥着鸟鸣与远处溪流的声响。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/043",
+      "task_id": "camera_reference",
+      "sample_id": "043",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/043/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Two snow-white wild horses wade side by side through a shallow morning stream, splashes glittering in the golden rays of sunrise as their damp manes ripple in the breeze, distant mist-shrouded pine ridges barely visible in the dawn light, blending stillness with untamed spirit.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：清晨的浅溪之上，两匹雪白的野马并肩涉水前行，水花在初升朝阳的金色光辉中晶莹飞溅，湿润的鬃毛随微风轻摆，远方薄雾缭绕的松林山峦在晨曦中若隐若现，充满宁静与野性交织的氛围。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/044",
+      "task_id": "camera_reference",
+      "sample_id": "044",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/044/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A vast Icelandic volcanic lava plain of jet-black basalt stretches to the horizon, wisps of white steam curling up from fissures, patches of sulfur-yellow moss dotting the rugged surface, and snow-capped volcanic cones standing silent beneath a leaden grey sky in primordial desolation.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：冰岛广袤的黑色火山熔岩平原一望无际，白色蒸汽从地表裂缝中袅袅升腾，硫磺色苔藓斑块点缀着粗糙的玄武岩，远处雪顶火山锥在铅灰色天空下静默矗立，呈现原始荒凉的地热景观。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/045",
+      "task_id": "camera_reference",
+      "sample_id": "045",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/045/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: A slender dugout canoe glides along a winding Amazon tributary deep in the rainforest, an indigenous paddler in a straw hat guiding it forward, dense emerald jungle crowding both banks while the dark water mirrors towering canopies and low clouds, humid air ringing with cicadas and macaws.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：亚马逊雨林深处一条蜿蜒的支流上，一叶细长的独木舟静静滑行，一位戴草帽的原住民持桨划水，两岸墨绿密林密不透风，水面倒映着高耸的树冠与低垂的阴云，湿热空气中回荡着蝉鸣与鹦鹉的啼叫。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/046",
+      "task_id": "camera_reference",
+      "sample_id": "046",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/046/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a Ming-dynasty apothecary lit by warm candlelight, a white-haired elderly herbalist in a dark blue robe grinds medicine in a stone mortar, wooden drawer cabinets holding hundreds of dried herbs rising behind him, brass scales and porcelain jars arrayed on the counter amid fragrances of roots and sandalwood.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：明代药铺内昏黄烛光下，一位白发老郎中身穿深蓝长衫低头专注地在青石药臼中研磨药材，身后陈列着数百味草药的木格药柜整齐排列，铜秤、瓷罐、竹筛错落有致，空气中弥漫着淡淡药香与檀木气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/047",
+      "task_id": "camera_reference",
+      "sample_id": "047",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/047/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: Inside a Victorian watchmaker's oak-panelled workshop, a dark workbench displays neatly arranged rows of brass gears, mainsprings, magnifying loupes and precision engraving tools, warm gaslight glowing on the polished metal surfaces while a row of antique wall clocks ticks rhythmically in the wood-scented air.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：维多利亚时代钟表匠的橡木工坊内，深色工作台上整齐排列着一排黄铜齿轮、发条、放大镜与精密雕刻工具，煤气灯柔和的暖光映照抛光金属零件的细腻光泽，墙上一排古董挂钟规律地滴答作响。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "camera_reference/048",
+      "task_id": "camera_reference",
+      "sample_id": "048",
+      "category": "general",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/camera_reference/references/048/ref_1.mp4"
+        ],
+        "text_en": "Use the reference video only as a camera-motion reference. Strictly reproduce the camera movement type, direction, range, speed, rhythm, and zoom changes; do not copy subtitles, channel logos, or watermarks from the reference video. Generate a video depicting the following: On a Mongolian steppe at twilight, a shaman wrapped in a sheepskin robe sits cross-legged beating a hand drum beside a roaring bonfire, distant snow-capped mountains standing beneath a violet-crimson sky as sparks rise and the first stars appear.",
+        "text_cn": "请仅将参考视频作为运镜参考，严格复现相机的运动方式、方向、幅度、速度、节奏及变焦变化；不得照搬参考视频中的字幕、台标或水印。请生成一段呈现以下内容的视频：暮色降临的蒙古草原上，一位身披羊皮长袍的萨满盘腿坐在熊熊燃烧的篝火旁敲击手鼓，远方连绵的雪山在紫红霞光下静静矗立，火星升腾，星辰初现。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "camera_motion_video",
+            "subject_en": "camera movement reference video",
+            "role_en": "as the camera-motion reference for the video—the camera movement must strictly follow the reference video (item 1)"
+          }
+        ]
+      }
+    }
+  ]
+}

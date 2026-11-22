@@ -1,0 +1,2030 @@
+{
+  "task_family": "Multi-content",
+  "subtask": "Grounded factor composition",
+  "path_base": "task_assets",
+  "sample_count": 50,
+  "samples": [
+    {
+      "case_id": "multi_reference_composition/001",
+      "task_id": "multi_reference_composition",
+      "sample_id": "001",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/001/ref_1.png",
+          "multi_content/multi_reference_composition/references/001/ref_2.png",
+          "multi_content/multi_reference_composition/references/001/ref_3.png",
+          "multi_content/multi_reference_composition/references/001/ref_4.png"
+        ],
+        "text_cn": "使用Reference Image 1中唯一穿黑色连衣裙的女子作为主体。Reference Image 1中定位的主体先抱着Reference Image 2、Reference Image 3走到桌边，把Reference Image 2放到桌上并把Reference Image 3放进花瓶；随后拿起Reference Image 4，向桌上的杯子倾倒。",
+        "text_en": "Use the only woman wearing a black dress in Reference Image 1 as the subject. Have her carry the stack of books from Reference Image 2 and the white bouquet from Reference Image 3 to a table, set them down, then pick up the decanter from Reference Image 4 and pour wine into a glass on the table.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at a natural office party",
+            "role_en": "locate the only woman wearing a black dress in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "stack of books",
+            "role_en": "object directly carried by the subject"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "white flower bouquet",
+            "role_en": "object directly carried by the subject"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "glass decanter",
+            "role_en": "object directly picked up by the subject to pour wine"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/002",
+      "task_id": "multi_reference_composition",
+      "sample_id": "002",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/002/ref_1.png",
+          "multi_content/multi_reference_composition/references/002/ref_2.png",
+          "multi_content/multi_reference_composition/references/002/ref_3.png",
+          "multi_content/multi_reference_composition/references/002/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中唯一戴白色安全帽的男子作为主体；从Reference Image 2中定位手提袋，并将手提袋的花纹用于主体的工作马甲；Reference Image 1中定位的主体拿着Reference Image 3向前走几步，停下后撑开Reference Image 3。",
+        "text_en": "In the scene from Reference Image 4, use the only man wearing a white hard hat in Reference Image 1 as the subject. Locate the colorful floral tote in Reference Image 2 and apply the floral pattern from the bag to the subject's work vest. Have him walk between the two white chairs carrying the yellow umbrella from Reference Image 3, stop, and open it.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the only man wearing a white hard hat among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the reading space",
+            "role_en": "locate the handbag in it"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "yellow umbrella",
+            "role_en": "object directly held and opened by the subject"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "indoor setting with two white chairs",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/003",
+      "task_id": "multi_reference_composition",
+      "sample_id": "003",
+      "category": "Multi-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/003/ref_1.png",
+          "multi_content/multi_reference_composition/references/003/ref_2.png",
+          "multi_content/multi_reference_composition/references/003/ref_3.png",
+          "multi_content/multi_reference_composition/references/003/ref_4.png",
+          "multi_content/multi_reference_composition/references/003/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中唯一穿黑色连衣裙的女子，以及Reference Image 2中穿西装的中年男子和戴黑色宽檐帽的女子；从Reference Image 3中定位书和花束。Reference Image 1中定位的主体抱着Reference Image 3中定位的书，Reference Image 2中定位的两个主体中，一人拿着Reference Image 3中定位的花束，另一人背着Reference Image 4，三个主体并排向前走。",
+        "text_en": "In the scene from Reference Image 5, use the only woman wearing a black dress in Reference Image 1, together with the middle-aged man in a suit and the woman wearing a black wide-brimmed hat in Reference Image 2; locate the books and the bouquet in Reference Image 3. The subject located in Reference Image 1 holds the books located in Reference Image 3; of the two subjects located in Reference Image 2, one holds the bouquet located in Reference Image 3 and the other carries Reference Image 4 on their back. The three subjects walk forward side by side.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at the office party",
+            "role_en": "locate the only woman wearing a black dress in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the middle-aged man in a suit and the woman wearing a black wide-brimmed hat"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate the stack of books and white flower bouquet in it"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/004",
+      "task_id": "multi_reference_composition",
+      "sample_id": "004",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/004/ref_1.png",
+          "multi_content/multi_reference_composition/references/004/ref_2.png",
+          "multi_content/multi_reference_composition/references/004/ref_3.png",
+          "multi_content/multi_reference_composition/references/004/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中的唯一穿黑色连衣裙的女子作为出场主体；Reference Image 3对应另一出场主体。Reference Image 1中定位的主体翻开Reference Image 2查看内容，随后合上Reference Image 2；随后Reference Image 3对应的主体从Reference Image 1中定位的主体手中接过Reference Image 2，翻开Reference Image 2查看。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 4, use the only woman wearing a black dress in Reference Image 1 as the subject; Reference Image 3 corresponds to another subject. The subject located in Reference Image 1 opens Reference Image 2 to look at its contents, then closes it; afterward the subject corresponding to Reference Image 3 takes Reference Image 2 from the subject located in Reference Image 1, opens it, and looks at it. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at the office party",
+            "role_en": "locate the only woman wearing a black dress in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/005",
+      "task_id": "multi_reference_composition",
+      "sample_id": "005",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/005/ref_1.png",
+          "multi_content/multi_reference_composition/references/005/ref_2.png"
+        ],
+        "text_cn": "使用Reference Image 1中的唯一戴白色安全帽的男子作为出场主体。Reference Image 1中定位的主体走到Reference Image 2旁，双手将Reference Image 2铺平。保持各参考主体的可辨识特征一致。",
+        "text_en": "Use the only man wearing a white hard hat in Reference Image 1 as the subject. The subject located in Reference Image 1 walks over to Reference Image 2 and spreads it out flat with both hands. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the only man wearing a white hard hat among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/006",
+      "task_id": "multi_reference_composition",
+      "sample_id": "006",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/006/ref_1.png",
+          "multi_content/multi_reference_composition/references/006/ref_2.png",
+          "multi_content/multi_reference_composition/references/006/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中的唯一透明蓝色水滴造型吉祥物作为出场主体。Reference Image 1中定位的主体双手举起Reference Image 2，拿着Reference Image 2缓慢转身。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 3, use the only translucent blue water-drop-shaped mascot in Reference Image 1 as the subject. The subject located in Reference Image 1 raises Reference Image 2 with both hands and slowly turns around while holding it. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four mascots at the outdoor festival",
+            "role_en": "locate the only transparent blue water-drop mascot among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/007",
+      "task_id": "multi_reference_composition",
+      "sample_id": "007",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/007/ref_1.png",
+          "multi_content/multi_reference_composition/references/007/ref_2.png",
+          "multi_content/multi_reference_composition/references/007/ref_3.png",
+          "multi_content/multi_reference_composition/references/007/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中的唯一绿色头发并戴大红蝴蝶结的女孩作为出场主体；Reference Image 3对应另一出场主体。Reference Image 1中定位的主体双手展开Reference Image 2，依次展示Reference Image 2的正面和背面；随后Reference Image 3对应的主体从Reference Image 1中定位的主体手中接过Reference Image 2，再向镜头展示。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 4, use the only girl with green hair wearing a big red bow in Reference Image 1 as the subject; Reference Image 3 corresponds to another subject. The subject located in Reference Image 1 unfolds Reference Image 2 with both hands, showing its front and back in turn; afterward the subject corresponding to Reference Image 3 takes Reference Image 2 from the subject located in Reference Image 1 and shows it to the camera. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four anime girls in an art classroom",
+            "role_en": "locate the girl with green hair and a large red bow"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/008",
+      "task_id": "multi_reference_composition",
+      "sample_id": "008",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/008/ref_1.png",
+          "multi_content/multi_reference_composition/references/008/ref_2.png",
+          "multi_content/multi_reference_composition/references/008/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中的唯一穿藏蓝长外套的长发胡须男子作为出场主体。Reference Image 1中定位的主体双手展开Reference Image 2，拿着Reference Image 2向前走几步。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 3, use the only long-haired, bearded man wearing a navy-blue long coat in Reference Image 1 as the subject. The subject located in Reference Image 1 unfolds Reference Image 2 with both hands and takes a few steps forward while holding it. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four men in a tavern study",
+            "role_en": "locate the only long-haired bearded man wearing a navy overcoat in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/009",
+      "task_id": "multi_reference_composition",
+      "sample_id": "009",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/009/ref_1.png",
+          "multi_content/multi_reference_composition/references/009/ref_2.png"
+        ],
+        "text_cn": "使用Reference Image 1中唯一穿红色古装的女子作为出场主体。Reference Image 1中定位的主体端起Reference Image 2喝一口，再缓慢放下Reference Image 2。保持各参考主体的可辨识特征一致。",
+        "text_en": "Use the only woman in a red ancient costume in Reference Image 1 as the subject. The subject located in Reference Image 1 lifts Reference Image 2 to take a sip, then slowly sets it down. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only woman wearing a red traditional costume"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/010",
+      "task_id": "multi_reference_composition",
+      "sample_id": "010",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/010/ref_1.png",
+          "multi_content/multi_reference_composition/references/010/ref_2.png",
+          "multi_content/multi_reference_composition/references/010/ref_3.png",
+          "multi_content/multi_reference_composition/references/010/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中唯一戴白色头巾的角色作为主体；Reference Image 3对应另一出场主体。Reference Image 1中定位的主体将Reference Image 2佩戴到Reference Image 3对应主体的脖子上，Reference Image 3对应的主体低头查看Reference Image 2。",
+        "text_en": "In the scene from Reference Image 4, use the only character wearing a white headscarf in Reference Image 1 as the subject; Reference Image 3 corresponds to another subject. The subject located in Reference Image 1 puts Reference Image 2 onto the neck of the subject corresponding to Reference Image 3, and that subject lowers their head to look at Reference Image 2.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing a white headscarf"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/011",
+      "task_id": "multi_reference_composition",
+      "sample_id": "011",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/011/ref_1.png",
+          "multi_content/multi_reference_composition/references/011/ref_2.png",
+          "multi_content/multi_reference_composition/references/011/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中唯一穿红色外套的角色作为主体。Reference Image 1中定位的主体吃Reference Image 2。",
+        "text_en": "In the scene from Reference Image 3, use the only character wearing a red coat in Reference Image 1 as the subject. The subject located in Reference Image 1 eats Reference Image 2.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing a red coat among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/012",
+      "task_id": "multi_reference_composition",
+      "sample_id": "012",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/012/ref_1.png",
+          "multi_content/multi_reference_composition/references/012/ref_2.png",
+          "multi_content/multi_reference_composition/references/012/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中唯一穿黑色印花短袖衬衫的男子作为出场主体。Reference Image 1中定位的主体抱起Reference Image 2，转身后向镜头展示Reference Image 2。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 3, use the only man wearing a black patterned short-sleeved shirt in Reference Image 1 as the subject. The subject located in Reference Image 1 picks up Reference Image 2, turns around, and shows it to the camera. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only man wearing a black patterned short-sleeve shirt among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/013",
+      "task_id": "multi_reference_composition",
+      "sample_id": "013",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/013/ref_1.png",
+          "multi_content/multi_reference_composition/references/013/ref_2.png",
+          "multi_content/multi_reference_composition/references/013/ref_3.png"
+        ],
+        "text_cn": "使用Reference Image 1中唯一穿棕黄色西装外套的男子作为出场主体；Reference Image 3对应另一出场主体。Reference Image 1中定位的主体拿起Reference Image 2，拿着Reference Image 2向前走几步；随后Reference Image 3对应的主体从Reference Image 1中定位的主体手中接过Reference Image 2，再向镜头展示。保持各参考主体的可辨识特征一致。",
+        "text_en": "Use the only man wearing a tan-brown suit jacket in Reference Image 1 as the subject; Reference Image 3 corresponds to another subject. The subject located in Reference Image 1 picks up Reference Image 2 and takes a few steps forward while holding it; afterward the subject corresponding to Reference Image 3 takes Reference Image 2 from the subject located in Reference Image 1 and shows it to the camera. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only man wearing a brown-yellow suit jacket among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/014",
+      "task_id": "multi_reference_composition",
+      "sample_id": "014",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/014/ref_1.png",
+          "multi_content/multi_reference_composition/references/014/ref_2.png",
+          "multi_content/multi_reference_composition/references/014/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中的唯一戴红色头巾的角色作为出场主体。Reference Image 1中定位的主体拿起Reference Image 2轻轻晃动，随后放下Reference Image 2。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 3, use the only character wearing a red headscarf in Reference Image 1 as the subject. The subject located in Reference Image 1 picks up Reference Image 2 and shakes it gently, then sets it down. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing a red headscarf"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/015",
+      "task_id": "multi_reference_composition",
+      "sample_id": "015",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/015/ref_1.png",
+          "multi_content/multi_reference_composition/references/015/ref_2.png",
+          "multi_content/multi_reference_composition/references/015/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中唯一金发的角色作为主体。Reference Image 1中定位的主体背着Reference Image 2向前走。",
+        "text_en": "In the scene from Reference Image 3, use the only blonde character in Reference Image 1 as the subject. The subject located in Reference Image 1 walks forward carrying Reference Image 2 on their back.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only blond-haired character in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/016",
+      "task_id": "multi_reference_composition",
+      "sample_id": "016",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/016/ref_1.png",
+          "multi_content/multi_reference_composition/references/016/ref_2.png",
+          "multi_content/multi_reference_composition/references/016/ref_3.png",
+          "multi_content/multi_reference_composition/references/016/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1正中间的角色作为主体；Reference Image 3对应另一出场主体。Reference Image 1中定位的主体把Reference Image 2递给Reference Image 3对应的主体，Reference Image 3对应的主体接过Reference Image 2喝一口。",
+        "text_en": "In the scene from Reference Image 4, use the character in the very center of Reference Image 1 as the subject; Reference Image 3 corresponds to another subject. The subject located in Reference Image 1 hands Reference Image 2 to the subject corresponding to Reference Image 3, who takes it and drinks a sip.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the central character in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/017",
+      "task_id": "multi_reference_composition",
+      "sample_id": "017",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/017/ref_1.png",
+          "multi_content/multi_reference_composition/references/017/ref_2.png"
+        ],
+        "text_cn": "使用Reference Image 1中唯一穿紫色细条纹西装的角色作为出场主体。Reference Image 1中定位的主体翻开Reference Image 2查看内容，随后合上Reference Image 2。保持各参考主体的可辨识特征一致。",
+        "text_en": "Use the only character wearing a purple pinstripe suit in Reference Image 1 as the subject. The subject located in Reference Image 1 opens Reference Image 2 to look at its contents, then closes it. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing a purple pinstripe suit in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/018",
+      "task_id": "multi_reference_composition",
+      "sample_id": "018",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/018/ref_1.png",
+          "multi_content/multi_reference_composition/references/018/ref_2.png",
+          "multi_content/multi_reference_composition/references/018/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中唯一戴眼镜的角色作为主体。Reference Image 1中定位的主体坐到Reference Image 2上。",
+        "text_en": "In the scene from Reference Image 3, use the only character wearing glasses in Reference Image 1 as the subject. The subject located in Reference Image 1 sits down on Reference Image 2.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing glasses in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/019",
+      "task_id": "multi_reference_composition",
+      "sample_id": "019",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/019/ref_1.png",
+          "multi_content/multi_reference_composition/references/019/ref_2.png",
+          "multi_content/multi_reference_composition/references/019/ref_3.png",
+          "multi_content/multi_reference_composition/references/019/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中唯一手持蓝色文件夹的角色作为主体；Reference Image 3对应另一出场主体。Reference Image 3对应的主体将Reference Image 2戴到Reference Image 1中定位的主体头上。",
+        "text_en": "In the scene from Reference Image 4, use the only character holding a blue folder in Reference Image 1 as the subject; Reference Image 3 corresponds to another subject. The subject corresponding to Reference Image 3 puts Reference Image 2 onto the head of the subject located in Reference Image 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character holding a blue folder among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/020",
+      "task_id": "multi_reference_composition",
+      "sample_id": "020",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/020/ref_1.png",
+          "multi_content/multi_reference_composition/references/020/ref_2.png",
+          "multi_content/multi_reference_composition/references/020/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中的唯一穿金色长袍的角色作为出场主体。Reference Image 1中定位的主体双手展开Reference Image 2，依次展示Reference Image 2的正面和背面。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 3, use the only character wearing a golden robe in Reference Image 1 as the subject. The subject located in Reference Image 1 unfolds Reference Image 2 with both hands, showing its front and back in turn. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing a gold robe"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/021",
+      "task_id": "multi_reference_composition",
+      "sample_id": "021",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/021/ref_1.png",
+          "multi_content/multi_reference_composition/references/021/ref_2.png"
+        ],
+        "text_cn": "使用Reference Image 1中唯一坐着的角色作为主体。Reference Image 1中定位的主体将Reference Image 2戴到头上。",
+        "text_en": "Use the only seated character in Reference Image 1 as the subject. The subject located in Reference Image 1 puts Reference Image 2 on their head.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only seated character in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/022",
+      "task_id": "multi_reference_composition",
+      "sample_id": "022",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/022/ref_1.png",
+          "multi_content/multi_reference_composition/references/022/ref_2.png",
+          "multi_content/multi_reference_composition/references/022/ref_3.png",
+          "multi_content/multi_reference_composition/references/022/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中的唯一留短发的角色作为出场主体；Reference Image 3对应另一出场主体。Reference Image 1中定位的主体端起Reference Image 2喝一口，再缓慢放下Reference Image 2；随后Reference Image 3对应的主体从Reference Image 1中定位的主体手中接过Reference Image 2，再向镜头展示。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 4, use the only character with short hair in Reference Image 1 as the subject; Reference Image 3 corresponds to another subject. The subject located in Reference Image 1 lifts Reference Image 2 to take a sip, then slowly sets it down; afterward the subject corresponding to Reference Image 3 takes Reference Image 2 from the subject located in Reference Image 1 and shows it to the camera. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character with short hair"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/023",
+      "task_id": "multi_reference_composition",
+      "sample_id": "023",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/023/ref_1.png",
+          "multi_content/multi_reference_composition/references/023/ref_2.png",
+          "multi_content/multi_reference_composition/references/023/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中唯一手持黄色书本的角色作为主体。Reference Image 1中定位的主体坐下，端起Reference Image 2喝一口，随后放下Reference Image 2。",
+        "text_en": "In the scene from Reference Image 3, use the only character holding a yellow book in Reference Image 1 as the subject. The subject located in Reference Image 1 sits down, lifts Reference Image 2 to take a sip, then sets it down.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character holding a yellow book in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/024",
+      "task_id": "multi_reference_composition",
+      "sample_id": "024",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/024/ref_1.png",
+          "multi_content/multi_reference_composition/references/024/ref_2.png",
+          "multi_content/multi_reference_composition/references/024/ref_3.png",
+          "multi_content/multi_reference_composition/references/024/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，从Reference Image 1中定位手提袋；Reference Image 2对应出场主体。Reference Image 2对应的主体背着Reference Image 1中定位的手提袋坐下，随后端起Reference Image 3。",
+        "text_en": "In the scene from Reference Image 4, locate the tote bag in Reference Image 1; Reference Image 2 corresponds to the subject. The subject corresponding to Reference Image 2 sits down carrying the tote bag located in Reference Image 1 on their shoulder, then lifts Reference Image 3.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate the colorful floral handbag in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/025",
+      "task_id": "multi_reference_composition",
+      "sample_id": "025",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/025/ref_1.png",
+          "multi_content/multi_reference_composition/references/025/ref_2.png",
+          "multi_content/multi_reference_composition/references/025/ref_3.png",
+          "multi_content/multi_reference_composition/references/025/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，从Reference Image 1中定位书和花束；Reference Image 2对应出场主体。Reference Image 2对应的主体背着Reference Image 3，抱着Reference Image 1中定位的书和花束走到画面中央。",
+        "text_en": "In the scene from Reference Image 4, locate the books and the bouquet in Reference Image 1; Reference Image 2 corresponds to the subject. The subject corresponding to Reference Image 2 walks to the center of the frame carrying Reference Image 3 on their back and holding the books and bouquet located in Reference Image 1.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate the stack of books and white flower bouquet in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/026",
+      "task_id": "multi_reference_composition",
+      "sample_id": "026",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/026/ref_1.png",
+          "multi_content/multi_reference_composition/references/026/ref_2.png"
+        ],
+        "text_cn": "从Reference Image 1中定位蓝色植物花纹床品；Reference Image 2对应另一出场主体。Reference Image 2对应的主体走到Reference Image 1中定位的床品旁，双手将Reference Image 1中定位的床品铺平。保持各参考主体的可辨识特征一致。",
+        "text_en": "Locate the blue botanical-patterned bedding in Reference Image 1; Reference Image 2 corresponds to the subject. The subject corresponding to Reference Image 2 walks over to the bedding located in Reference Image 1 and spreads it out flat with both hands. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the blue botanical-patterned bedding among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/027",
+      "task_id": "multi_reference_composition",
+      "sample_id": "027",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/027/ref_1.png",
+          "multi_content/multi_reference_composition/references/027/ref_2.png",
+          "multi_content/multi_reference_composition/references/027/ref_3.png",
+          "multi_content/multi_reference_composition/references/027/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，从Reference Image 1中定位椅子上的上衣；Reference Image 2对应出场主体。Reference Image 2对应的主体穿着Reference Image 1中定位的上衣，抱着Reference Image 3向前走。",
+        "text_en": "In the scene from Reference Image 4, locate the top on the chair in Reference Image 1; Reference Image 2 corresponds to the subject. The subject corresponding to Reference Image 2 is wearing the top located in Reference Image 1 and walks forward holding Reference Image 3.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the top on the chair"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/028",
+      "task_id": "multi_reference_composition",
+      "sample_id": "028",
+      "category": "Single-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/028/ref_1.png",
+          "multi_content/multi_reference_composition/references/028/ref_2.png",
+          "multi_content/multi_reference_composition/references/028/ref_3.png",
+          "multi_content/multi_reference_composition/references/028/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，从Reference Image 1中定位椅子上的上衣；Reference Image 2对应出场主体。Reference Image 2对应的主体穿着Reference Image 1中定位的上衣，并戴着Reference Image 3。",
+        "text_en": "In the scene from Reference Image 4, locate the top on the chair in Reference Image 1; Reference Image 2 corresponds to the subject. The subject corresponding to Reference Image 2 is wearing the top located in Reference Image 1 and Reference Image 3 on their head.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the top on the chair"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/029",
+      "task_id": "multi_reference_composition",
+      "sample_id": "029",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/029/ref_1.png",
+          "multi_content/multi_reference_composition/references/029/ref_2.png",
+          "multi_content/multi_reference_composition/references/029/ref_3.png"
+        ],
+        "text_cn": "使用Reference Image 1中间的角色作为主体；从Reference Image 2中定位床。Reference Image 1中定位的主体将Reference Image 3放到Reference Image 2中定位的床上。",
+        "text_en": "Use the character in the middle of Reference Image 1 as the subject; locate the bed in Reference Image 2. The subject located in Reference Image 1 places Reference Image 3 onto the bed located in Reference Image 2.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at the office party",
+            "role_en": "locate the character in the middle among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the bed among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/030",
+      "task_id": "multi_reference_composition",
+      "sample_id": "030",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/030/ref_1.png",
+          "multi_content/multi_reference_composition/references/030/ref_2.png",
+          "multi_content/multi_reference_composition/references/030/ref_3.png",
+          "multi_content/multi_reference_composition/references/030/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中的唯一透明蓝色水滴造型吉祥物作为出场主体；使用Reference Image 2中的唯一穿红色外套的角色作为出场主体。Reference Image 1中定位的主体双手举起Reference Image 3，拿着Reference Image 3缓慢转身；随后Reference Image 2中定位的主体从Reference Image 1中定位的主体手中接过Reference Image 3，拿着Reference Image 3缓慢转身。保持各参考主体的可辨识特征一致。",
+        "text_en": "In the scene from Reference Image 4, use the only translucent blue water-drop-shaped mascot in Reference Image 1 as a subject; use the only character wearing a red coat in Reference Image 2 as a subject. The subject located in Reference Image 1 raises Reference Image 3 with both hands and slowly turns around while holding it; afterward the subject located in Reference Image 2 takes Reference Image 3 from the subject located in Reference Image 1 and slowly turns around while holding it. Keep the identifiable features of each reference subject consistent.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four mascots at the outdoor festival",
+            "role_en": "locate the only transparent blue water-drop mascot among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing a red coat among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/031",
+      "task_id": "multi_reference_composition",
+      "sample_id": "031",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/031/ref_1.png",
+          "multi_content/multi_reference_composition/references/031/ref_2.png",
+          "multi_content/multi_reference_composition/references/031/ref_3.png",
+          "multi_content/multi_reference_composition/references/031/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中间的女子作为主体；从Reference Image 2中定位椅子上的上衣。Reference Image 1中定位的主体穿着Reference Image 2中定位的上衣，佩戴Reference Image 3并坐下。",
+        "text_en": "In the scene from Reference Image 4, use the woman in the middle of Reference Image 1 as the subject; locate the top on the chair in Reference Image 2. The subject located in Reference Image 1 is wearing the top located in Reference Image 2 and Reference Image 3, and sits down.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at the office party",
+            "role_en": "locate the woman in the middle"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the lace top on the back of the chair among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/032",
+      "task_id": "multi_reference_composition",
+      "sample_id": "032",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/032/ref_1.png",
+          "multi_content/multi_reference_composition/references/032/ref_2.png",
+          "multi_content/multi_reference_composition/references/032/ref_3.png",
+          "multi_content/multi_reference_composition/references/032/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中戴白色安全帽的男子作为主体；从Reference Image 2中定位白盘中的食物。Reference Image 1中定位的主体穿着Reference Image 3，端起Reference Image 2中定位的食物吃一口。",
+        "text_en": "In the scene from Reference Image 4, use the man wearing a white hard hat in Reference Image 1 as the subject; locate the food on the white plate in Reference Image 2. The subject located in Reference Image 1 is wearing Reference Image 3, lifts the food located in Reference Image 2, and takes a bite.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the man wearing a white hard hat"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the dining-room study",
+            "role_en": "locate the baked food on the white plate among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/033",
+      "task_id": "multi_reference_composition",
+      "sample_id": "033",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/033/ref_1.png",
+          "multi_content/multi_reference_composition/references/033/ref_2.png",
+          "multi_content/multi_reference_composition/references/033/ref_3.png"
+        ],
+        "text_cn": "在Reference Image 3对应的场景中，使用Reference Image 1中穿藏蓝长外套的长发胡须男子作为主体；从Reference Image 2中定位醒酒器和高脚酒杯。Reference Image 1中定位的主体拿起Reference Image 2中定位的醒酒器，向Reference Image 2中定位的高脚酒杯倒酒，随后端起高脚酒杯喝一口。",
+        "text_en": "In the scene from Reference Image 3, use the long-haired, bearded man wearing a navy-blue long coat in Reference Image 1 as the subject; locate the decanter and the wine glass in Reference Image 2. The subject located in Reference Image 1 picks up the decanter located in Reference Image 2, pours wine into the wine glass located in Reference Image 2, then lifts the glass and takes a sip.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four men in a tavern study",
+            "role_en": "locate the only long-haired bearded man wearing a navy overcoat in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the dining-room study",
+            "role_en": "locate the glass decanter and stemmed wine glass"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/034",
+      "task_id": "multi_reference_composition",
+      "sample_id": "034",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/034/ref_1.png",
+          "multi_content/multi_reference_composition/references/034/ref_2.png",
+          "multi_content/multi_reference_composition/references/034/ref_3.png",
+          "multi_content/multi_reference_composition/references/034/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中绿色头发并戴大红蝴蝶结的女孩作为主体；从Reference Image 2中定位桌边的花束。Reference Image 1中定位的主体穿着Reference Image 3，拿着Reference Image 2中定位的花束向前走。",
+        "text_en": "In the scene from Reference Image 4, use the girl with green hair wearing a big red bow in Reference Image 1 as the subject; locate the bouquet by the table in Reference Image 2. The subject located in Reference Image 1 is wearing Reference Image 3 and walks forward holding the bouquet located in Reference Image 2.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four anime girls in an art classroom",
+            "role_en": "locate the girl with green hair and a large red bow"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects at a garden party",
+            "role_en": "locate the white flower bouquet beside the table in it"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/035",
+      "task_id": "multi_reference_composition",
+      "sample_id": "035",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/035/ref_1.png",
+          "multi_content/multi_reference_composition/references/035/ref_2.png",
+          "multi_content/multi_reference_composition/references/035/ref_3.png",
+          "multi_content/multi_reference_composition/references/035/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中透明蓝色水滴造型吉祥物作为主体；从Reference Image 2中定位一摞书；Reference Image 3对应另一出场主体。Reference Image 1中定位的主体抱着Reference Image 2中定位的书向前走，随后把书交给Reference Image 3对应的主体。",
+        "text_en": "In the scene from Reference Image 4, use the translucent blue water-drop-shaped mascot in Reference Image 1 as the subject; locate the stack of books in Reference Image 2; Reference Image 3 corresponds to another subject. The subject located in Reference Image 1 walks forward holding the books located in Reference Image 2, then hands the books to the subject corresponding to Reference Image 3.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four mascots at the outdoor festival",
+            "role_en": "locate the only transparent blue water-drop mascot among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate a stack of books among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/036",
+      "task_id": "multi_reference_composition",
+      "sample_id": "036",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/036/ref_1.png",
+          "multi_content/multi_reference_composition/references/036/ref_2.png",
+          "multi_content/multi_reference_composition/references/036/ref_3.png",
+          "multi_content/multi_reference_composition/references/036/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4所示的场景中，使用Reference Image 1中唯一穿红色外套的角色作为主体。从Reference Image 2中定位椅子上的上衣。让主体穿上这件上衣，将Reference Image 3中的物品戴在头上，并缓慢转身。",
+        "text_en": "In the scene shown in Reference Image 4, use the only character wearing a red coat in Reference Image 1 as the subject. Locate the top on the chair in Reference Image 2. Dress the subject in that top, place the item from Reference Image 3 on the subject's head, and have the subject slowly turn around.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing a red coat among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the lace top on the back of the chair among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/037",
+      "task_id": "multi_reference_composition",
+      "sample_id": "037",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/037/ref_1.png",
+          "multi_content/multi_reference_composition/references/037/ref_2.png",
+          "multi_content/multi_reference_composition/references/037/ref_3.png",
+          "multi_content/multi_reference_composition/references/037/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中间的女子作为主体；从Reference Image 2中定位头纱。Reference Image 1中定位的主体穿着Reference Image 3，戴着Reference Image 2中定位的头纱，随后原地转身。",
+        "text_en": "In the scene from Reference Image 4, use the woman in the middle of Reference Image 1 as the subject; locate the veil in Reference Image 2. The subject located in Reference Image 1 is wearing Reference Image 3 and the veil located in Reference Image 2, then turns around in place.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at the office party",
+            "role_en": "locate the woman in the middle"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the white lace veil on the wardrobe in it"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/038",
+      "task_id": "multi_reference_composition",
+      "sample_id": "038",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/038/ref_1.png",
+          "multi_content/multi_reference_composition/references/038/ref_2.png",
+          "multi_content/multi_reference_composition/references/038/ref_3.png",
+          "multi_content/multi_reference_composition/references/038/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中戴黑色宽檐帽的女子作为主体；从Reference Image 2中定位手提袋。Reference Image 1中定位的主体戴着Reference Image 3，背着Reference Image 2中定位的手提袋向前走。",
+        "text_en": "In the scene from Reference Image 4, use the woman wearing a black wide-brimmed hat in Reference Image 1 as the subject; locate the tote bag in Reference Image 2. The subject located in Reference Image 1 is wearing Reference Image 3 and walks forward carrying the tote bag located in Reference Image 2 on her shoulder.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the woman wearing a black wide-brimmed hat among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate the colorful floral handbag in it"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/039",
+      "task_id": "multi_reference_composition",
+      "sample_id": "039",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/039/ref_1.png",
+          "multi_content/multi_reference_composition/references/039/ref_2.png",
+          "multi_content/multi_reference_composition/references/039/ref_3.png",
+          "multi_content/multi_reference_composition/references/039/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中穿藏蓝长外套的长发胡须男子作为主体；从Reference Image 2中定位醒酒器和高脚酒杯。Reference Image 1中定位的主体穿着Reference Image 3，端起Reference Image 2中定位的高脚酒杯轻轻晃动，随后放下高脚酒杯并扶正醒酒器。",
+        "text_en": "In the scene from Reference Image 4, use the long-haired, bearded man wearing a navy-blue long coat in Reference Image 1 as the subject; locate the decanter and the wine glass in Reference Image 2. The subject located in Reference Image 1 is wearing Reference Image 3, lifts the wine glass located in Reference Image 2 and swirls it gently, then sets the glass down and straightens the decanter.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four men in a tavern study",
+            "role_en": "locate the only long-haired bearded man wearing a navy overcoat in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the dining-room study",
+            "role_en": "locate the glass decanter and stemmed wine glass"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/040",
+      "task_id": "multi_reference_composition",
+      "sample_id": "040",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/040/ref_1.png",
+          "multi_content/multi_reference_composition/references/040/ref_2.png",
+          "multi_content/multi_reference_composition/references/040/ref_3.png",
+          "multi_content/multi_reference_composition/references/040/ref_4.png",
+          "multi_content/multi_reference_composition/references/040/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中绿色头发并戴大红蝴蝶结的女孩作为主体；从Reference Image 2中定位抱枕。Reference Image 1中定位的主体抱着Reference Image 2中定位的抱枕坐到Reference Image 3上，随后端起Reference Image 4。",
+        "text_en": "In the scene from Reference Image 5, use the girl with green hair wearing a big red bow in Reference Image 1 as the subject; locate the throw pillow in Reference Image 2. The subject located in Reference Image 1 sits down on Reference Image 3 while holding the throw pillow located in Reference Image 2, then lifts Reference Image 4.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four anime girls in an art classroom",
+            "role_en": "locate the girl with green hair and a large red bow"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the cream floral cushion"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/041",
+      "task_id": "multi_reference_composition",
+      "sample_id": "041",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/041/ref_1.png",
+          "multi_content/multi_reference_composition/references/041/ref_2.png",
+          "multi_content/multi_reference_composition/references/041/ref_3.png",
+          "multi_content/multi_reference_composition/references/041/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中唯一金发的角色作为主体；从Reference Image 2中定位手提袋。Reference Image 1中定位的主体穿着Reference Image 3，背着Reference Image 2中定位的手提袋，先看向左侧再转向右侧。",
+        "text_en": "In the scene from Reference Image 4, use the only blonde character in Reference Image 1 as the subject; locate the tote bag in Reference Image 2. The subject located in Reference Image 1 is wearing Reference Image 3, carries the tote bag located in Reference Image 2 on their shoulder, looks to the left first and then turns to the right.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only blond-haired character in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate the colorful floral handbag in it"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/042",
+      "task_id": "multi_reference_composition",
+      "sample_id": "042",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/042/ref_1.png",
+          "multi_content/multi_reference_composition/references/042/ref_2.png",
+          "multi_content/multi_reference_composition/references/042/ref_3.png",
+          "multi_content/multi_reference_composition/references/042/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中间的女子作为主体；从Reference Image 2中定位头纱。Reference Image 1中定位的主体戴着Reference Image 2中定位的头纱并佩戴Reference Image 3，向前走。",
+        "text_en": "In the scene from Reference Image 4, use the woman in the middle of Reference Image 1 as the subject; locate the veil in Reference Image 2. The subject located in Reference Image 1 is wearing the veil located in Reference Image 2 and Reference Image 3, and walks forward.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at the office party",
+            "role_en": "locate the woman in the middle"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the white lace veil on the wardrobe in it"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/043",
+      "task_id": "multi_reference_composition",
+      "sample_id": "043",
+      "category": "Double-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/043/ref_1.png",
+          "multi_content/multi_reference_composition/references/043/ref_2.png",
+          "multi_content/multi_reference_composition/references/043/ref_3.png",
+          "multi_content/multi_reference_composition/references/043/ref_4.png"
+        ],
+        "text_cn": "在Reference Image 4对应的场景中，使用Reference Image 1中穿西装的中年男子作为主体；从Reference Image 2中定位一摞书。Reference Image 1中定位的主体背着Reference Image 3，抱着Reference Image 2中定位的书走到画面中央。",
+        "text_en": "In the scene from Reference Image 4, use the middle-aged man in a suit in Reference Image 1 as the subject; locate the stack of books in Reference Image 2. The subject located in Reference Image 1 walks to the center of the frame carrying Reference Image 3 on their back and holding the books located in Reference Image 2.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the middle-aged man in a suit in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate a stack of books among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/044",
+      "task_id": "multi_reference_composition",
+      "sample_id": "044",
+      "category": "Multi-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/044/ref_1.png",
+          "multi_content/multi_reference_composition/references/044/ref_2.png",
+          "multi_content/multi_reference_composition/references/044/ref_3.png",
+          "multi_content/multi_reference_composition/references/044/ref_4.png",
+          "multi_content/multi_reference_composition/references/044/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中间的女子作为主体；从Reference Image 2中定位椅子上的上衣；从Reference Image 3中定位花束。Reference Image 1中定位的主体穿着Reference Image 2中定位的上衣并佩戴Reference Image 4，拿着Reference Image 3中定位的花束坐下。",
+        "text_en": "In the scene from Reference Image 5, use the woman in the middle of Reference Image 1 as the subject; locate the top on the chair in Reference Image 2; locate the bouquet in Reference Image 3. The subject located in Reference Image 1 is wearing the top located in Reference Image 2 and Reference Image 4, and sits down holding the bouquet located in Reference Image 3.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at the office party",
+            "role_en": "locate the woman in the middle"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the lace top on the back of the chair among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "various objects at a garden party",
+            "role_en": "locate the white flower bouquet beside the table in it"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/045",
+      "task_id": "multi_reference_composition",
+      "sample_id": "045",
+      "category": "Multi-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/045/ref_1.png",
+          "multi_content/multi_reference_composition/references/045/ref_2.png",
+          "multi_content/multi_reference_composition/references/045/ref_3.png",
+          "multi_content/multi_reference_composition/references/045/ref_4.png",
+          "multi_content/multi_reference_composition/references/045/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中穿西装的中年男子作为主体；从Reference Image 2中定位一摞书；从Reference Image 3中定位白盘中的食物。Reference Image 1中定位的主体穿着Reference Image 4并坐下，先翻开Reference Image 2中定位的书阅读，随后端起Reference Image 3中定位的食物吃一口。",
+        "text_en": "In the scene from Reference Image 5, use the middle-aged man in a suit in Reference Image 1 as the subject; locate the stack of books in Reference Image 2; locate the food on the white plate in Reference Image 3. The subject located in Reference Image 1 is wearing Reference Image 4 and sits down, first opening the books located in Reference Image 2 to read, then lifting the food located in Reference Image 3 to take a bite.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the middle-aged man in a suit in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate a stack of books among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "various objects in the dining-room study",
+            "role_en": "locate the baked food on the white plate among them"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/046",
+      "task_id": "multi_reference_composition",
+      "sample_id": "046",
+      "category": "Multi-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/046/ref_1.png",
+          "multi_content/multi_reference_composition/references/046/ref_2.png",
+          "multi_content/multi_reference_composition/references/046/ref_3.png",
+          "multi_content/multi_reference_composition/references/046/ref_4.png",
+          "multi_content/multi_reference_composition/references/046/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中透明蓝色水滴造型吉祥物作为主体；从Reference Image 2中定位花环；从Reference Image 3中定位白盘中的食物；Reference Image 4对应另一出场主体。Reference Image 1中定位的主体举着Reference Image 2中定位的花环向前走，Reference Image 4对应的主体端着Reference Image 3中定位的食物跟在旁边。",
+        "text_en": "In the scene from Reference Image 5, use the translucent blue water-drop-shaped mascot in Reference Image 1 as the subject; locate the flower garland in Reference Image 2; locate the food on the white plate in Reference Image 3; Reference Image 4 corresponds to another subject. The subject located in Reference Image 1 walks forward holding up the flower garland located in Reference Image 2, while the subject corresponding to Reference Image 4 follows alongside carrying the food located in Reference Image 3.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four mascots at the outdoor festival",
+            "role_en": "locate the only transparent blue water-drop mascot among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects at a garden party",
+            "role_en": "locate the white flower wreath on the wooden frame"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "various objects in the dining-room study",
+            "role_en": "locate the baked food on the white plate among them"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "directly serve as a character appearing in the scene"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/047",
+      "task_id": "multi_reference_composition",
+      "sample_id": "047",
+      "category": "Multi-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/047/ref_1.png",
+          "multi_content/multi_reference_composition/references/047/ref_2.png",
+          "multi_content/multi_reference_composition/references/047/ref_3.png",
+          "multi_content/multi_reference_composition/references/047/ref_4.png",
+          "multi_content/multi_reference_composition/references/047/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中绿色头发并戴大红蝴蝶结的女孩作为主体；从Reference Image 2中定位抱枕；从Reference Image 3中定位花环。Reference Image 1中定位的主体抱着Reference Image 2中定位的抱枕坐到Reference Image 4上，随后举起Reference Image 3中定位的花环向镜头展示。",
+        "text_en": "In the scene from Reference Image 5, use the girl with green hair wearing a big red bow in Reference Image 1 as the subject; locate the throw pillow in Reference Image 2; locate the flower garland in Reference Image 3. The subject located in Reference Image 1 sits down on Reference Image 4 while holding the throw pillow located in Reference Image 2, then raises the flower garland located in Reference Image 3 to show it to the camera.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four anime girls in an art classroom",
+            "role_en": "locate the girl with green hair and a large red bow"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the cream floral cushion"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "various objects at a garden party",
+            "role_en": "locate the white flower wreath on the wooden frame"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "used directly as a reference",
+            "role_en": "object directly used"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/048",
+      "task_id": "multi_reference_composition",
+      "sample_id": "048",
+      "category": "Multi-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/048/ref_1.png",
+          "multi_content/multi_reference_composition/references/048/ref_2.png",
+          "multi_content/multi_reference_composition/references/048/ref_3.png",
+          "multi_content/multi_reference_composition/references/048/ref_4.png",
+          "multi_content/multi_reference_composition/references/048/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中穿藏蓝长外套的长发胡须男子和Reference Image 2中戴黑色宽檐帽的女子作为主体；从Reference Image 3中定位醒酒器和高脚酒杯；从Reference Image 4中定位书和花束。Reference Image 2中定位的主体把书和花束放在身旁，Reference Image 1中定位的主体端起高脚酒杯递给她，她接过高脚酒杯后点头。",
+        "text_en": "In the scene from Reference Image 5, use the long-haired, bearded man wearing a navy-blue long coat in Reference Image 1 and the woman wearing a black wide-brimmed hat in Reference Image 2 as the subjects; locate the decanter and the wine glass in Reference Image 3; locate the books and the bouquet in Reference Image 4. The subject located in Reference Image 2 sets the books and bouquet down beside her; the subject located in Reference Image 1 lifts the wine glass and hands it to her, and she nods after taking it.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "four men in a tavern study",
+            "role_en": "locate the only long-haired bearded man wearing a navy overcoat in it"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the woman wearing a black wide-brimmed hat among them"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "various objects in the dining-room study",
+            "role_en": "locate the glass decanter and stemmed wine glass"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "various objects in the reading lounge",
+            "role_en": "locate the stack of books and white flower bouquet in it"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/049",
+      "task_id": "multi_reference_composition",
+      "sample_id": "049",
+      "category": "Multi-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/049/ref_1.png",
+          "multi_content/multi_reference_composition/references/049/ref_2.png",
+          "multi_content/multi_reference_composition/references/049/ref_3.png",
+          "multi_content/multi_reference_composition/references/049/ref_4.png",
+          "multi_content/multi_reference_composition/references/049/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中间的女子和Reference Image 2中穿西装的中年男子作为主体；从Reference Image 3中定位头纱；从Reference Image 4中定位花束。Reference Image 1中定位的主体戴着Reference Image 3中定位的头纱，Reference Image 2中定位的主体把Reference Image 4中定位的花束递给她。",
+        "text_en": "In the scene from Reference Image 5, use the woman in the middle of Reference Image 1 and the middle-aged man in a suit in Reference Image 2 as the subjects; locate the veil in Reference Image 3; locate the bouquet in Reference Image 4. The subject located in Reference Image 1 wears the veil located in Reference Image 3, and the subject located in Reference Image 2 hands her the bouquet located in Reference Image 4.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "three women at the office party",
+            "role_en": "locate the woman in the middle"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the middle-aged man in a suit in it"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "various objects in a bedroom",
+            "role_en": "locate the white lace veil on the wardrobe in it"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "various objects at a garden party",
+            "role_en": "locate the white flower bouquet beside the table in it"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "multi_reference_composition/050",
+      "task_id": "multi_reference_composition",
+      "sample_id": "050",
+      "category": "Multi-grounding Composition",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "multi_content/multi_reference_composition/references/050/ref_1.png",
+          "multi_content/multi_reference_composition/references/050/ref_2.png",
+          "multi_content/multi_reference_composition/references/050/ref_3.png",
+          "multi_content/multi_reference_composition/references/050/ref_4.png",
+          "multi_content/multi_reference_composition/references/050/ref_5.png"
+        ],
+        "text_cn": "在Reference Image 5对应的场景中，使用Reference Image 1中唯一穿红色外套的角色和Reference Image 2中戴白色安全帽的男子作为主体；从Reference Image 3中定位桌上的饮品；从Reference Image 4中定位白盘中的食物。Reference Image 1中定位的主体端起Reference Image 3中定位的饮品，Reference Image 2中定位的主体端着Reference Image 4中定位的食物站在旁边。",
+        "text_en": "In the scene from Reference Image 5, use the only character wearing a red coat in Reference Image 1 and the man wearing a white hard hat in Reference Image 2 as the subjects; locate the drink on the table in Reference Image 3; locate the food on the white plate in Reference Image 4. The subject located in Reference Image 1 lifts the drink located in Reference Image 3, while the subject located in Reference Image 2 stands beside carrying the food located in Reference Image 4.",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "subject_en": "multiple characters in a natural group setting",
+            "role_en": "locate the only character wearing a red coat among them"
+          },
+          {
+            "ref_index": 2,
+            "subject_en": "three people in a modern hall",
+            "role_en": "locate the man wearing a white hard hat"
+          },
+          {
+            "ref_index": 3,
+            "subject_en": "various objects at a garden party",
+            "role_en": "locate the drink on the table among them"
+          },
+          {
+            "ref_index": 4,
+            "subject_en": "various objects in the dining-room study",
+            "role_en": "locate the baked food on the white plate among them"
+          },
+          {
+            "ref_index": 5,
+            "subject_en": "used directly as a reference",
+            "role_en": "serve directly as the video background"
+          }
+        ]
+      }
+    }
+  ]
+}

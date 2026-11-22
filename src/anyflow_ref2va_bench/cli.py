@@ -8,11 +8,12 @@ from .records import export_far_prompts, read_jsonl, write_jsonl
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Standalone dual-VQ Ref2VA benchmark; full 813 cases by default.')
+    parser = argparse.ArgumentParser(description='Ref2VA scoring with versioned RF/IR protocols and auxiliary T-DINO.')
     commands = parser.add_subparsers(dest='command', required=True)
     p = commands.add_parser('setup', help='Initialize an explicit runtime; install scorer requirements in a separate environment.')
     p.add_argument('--cache-dir', required=True)
     p = commands.add_parser('doctor')
+    p.add_argument('--protocol')
     p.add_argument('--runtime')
     p.add_argument('--cache-dir', default='experiments/pretrained_models')
     p.add_argument('--metrics', default='all')
@@ -23,6 +24,7 @@ def main():
     p.add_argument('--far-prompts', help='Also export the existing FAR Ref2VADataset format.')
     for name in ('evaluate', 'prepare'):
         p = commands.add_parser(name)
+        p.add_argument('--protocol', help='Scoring protocol; e.g. anyflow2-rubric-v1. Defaults to runtime or legacy protocol.')
         p.add_argument('--runtime')
         p.add_argument('--cache-dir', default='experiments/pretrained_models')
         p.add_argument('--records', help='Optional exported records; otherwise use runtime dataset metadata.')
@@ -39,7 +41,7 @@ def main():
     if args.command == 'setup':
         result = {'runtime': str(setup(args.cache_dir))}
     elif args.command == 'doctor':
-        result = doctor(load_runtime(args.runtime, cache_dir=args.cache_dir), metrics=args.metrics)
+        result = doctor(load_runtime(args.runtime, cache_dir=args.cache_dir, protocol=args.protocol), metrics=args.metrics)
     elif args.command == 'samples':
         bench = Ref2VABench(runtime=args.runtime, cache_dir=args.cache_dir)
         records = bench.generation_samples()
@@ -50,7 +52,7 @@ def main():
     elif args.command == 'collect':
         result = Ref2VABench.collect(args.run)
     else:
-        bench = Ref2VABench(runtime=args.runtime, cache_dir=args.cache_dir, devices=getattr(args, 'devices', 'cuda:0'))
+        bench = Ref2VABench(runtime=args.runtime, cache_dir=args.cache_dir, devices=getattr(args, 'devices', 'cuda:0'), protocol=args.protocol)
         options = dict(records=read_jsonl(args.records) if args.records else bench.generation_samples(), model=args.model,
                        mode=args.mode)
         if args.command == 'prepare':

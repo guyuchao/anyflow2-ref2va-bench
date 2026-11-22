@@ -1,0 +1,2188 @@
+{
+  "task_family": "Cross-aspect",
+  "subtask": "Content + Motion",
+  "path_base": "task_assets",
+  "sample_count": 53,
+  "samples": [
+    {
+      "case_id": "mr2v_content_motion/001",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "001",
+      "category": "同构·行走位移",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/001/ref_1.png",
+          "cross_aspect/content_motion/references/001/ref_2.png",
+          "cross_aspect/content_motion/references/001/ref_3.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/001/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for the subject. Reference Image 1, Reference Image 2, and Reference Image 3 show different views of the same subject. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2, Reference Image 3 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A partially collapsed stone corridor stretches into the distance, with broken arches scattered along both sides and slanting sunlight cutting through dust onto the rubble-strewn floor.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3作为主体外观参考；Reference Image 1、Reference Image 2、Reference Image 3展示同一主体的不同视角。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：一条半坍塌的石质遗迹长廊向远处延伸，断裂拱柱散落两侧，斜射阳光穿过浮尘照亮碎石地面。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in Image 3: serve as the third appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/002",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "002",
+      "category": "跨形态·上肢操作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/002/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/002/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Sunlight fills a modern home kitchen with pale wooden cabinets along the walls and a white central island topped with ceramic dishes and a fruit basket.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：阳光照进现代家庭厨房，浅色木质橱柜沿墙排列，中央设有白色操作台，台面摆着陶瓷餐具和一只果篮。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "round and chubby giant panda cub",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/003",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "003",
+      "category": "同构·日常生活",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/003/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/003/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Layered red-brown rock walls rise along a Martian rift, fine sand covers the valley floor, and distant dust drifts beneath a violet sky.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：火星裂谷两侧裸露出层叠的红褐色岩壁，细沙覆盖谷底，远处尘雾在紫色天空下缓慢飘移。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "skateboarding boy in a purple hoodie and green baseball cap",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/004",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "004",
+      "category": "同构·日常生活",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/004/ref_1.png",
+          "cross_aspect/content_motion/references/004/ref_2.png",
+          "cross_aspect/content_motion/references/004/ref_3.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/004/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for the subject. Reference Image 1, Reference Image 2, and Reference Image 3 show different views of the same subject. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2, Reference Image 3 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A grotto hall is lined with weathered murals, a flat stone platform occupies the center, and floor lanterns arranged along the walls illuminate the rough rock surfaces.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3作为主体外观参考；Reference Image 1、Reference Image 2、Reference Image 3展示同一主体的不同视角。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：石窟大厅的墙面布满斑驳壁画，中央留有一块平整石台，数盏落地灯笼沿墙排开并照亮粗糙岩壁。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in Image 3: serve as the third appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/005",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "005",
+      "category": "同构·劳动工作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/005/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/005/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A starship cabin contains a curved observation window and silver-gray consoles, with a nebula spanning deep space outside and blue-white indicators reflected on the metal floor.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：星舰船舱内设有弧形观景窗和银灰色控制台，窗外星云横贯深空，蓝白指示灯映在金属地板上。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "professional woman in a navy skirt suit and thin-framed glasses",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/006",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "006",
+      "category": "同构·劳动工作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/006/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/006/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Transparent crystal clusters of varying heights fill a natural cavern, shallow water covers the floor, and blue, violet, and orange reflections scatter across the rock walls.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：天然洞穴中生长着高低错落的透明晶簇，浅水覆盖地面，晶体折射出的蓝、紫和橙色光斑落在岩壁上。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young man No. 23 in a black-and-white basketball jersey with dreadlocks",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/007",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "007",
+      "category": "同构·劳动工作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/007/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/007/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A rough-stone underground chamber contains a long wooden table, stacks of old books and pottery along the walls, and rows of candles illuminating the vaulted ceiling.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：粗石砌成的地下房间里摆着一张长木桌，墙边堆有旧书和陶罐，成排蜡烛照亮拱形天花板。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "old man with silver hair and a goatee, wearing a dark-brown Chinese tunic suit",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/008",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "008",
+      "category": "跨形态·宠物动作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/008/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/008/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A black basalt plain is divided by glowing orange-red lava channels, gray smoke rises from a distant crater, and heat haze distorts the horizon.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：黑色玄武岩平原被数条橙红熔岩沟分割，远处火山口冒出灰烟，热浪使地平线轻微扭曲。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "black Friesian horse with a diamond-shaped white mark on its forehead",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/009",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "009",
+      "category": "同构·宠物动作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/009/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/009/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Tall green bamboo crowds a moss-covered stone path, broken sunlight filters through the leaves, and shallow channels and round stone lanterns line the route.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：高大的翠竹沿一条铺满青苔的石径密集生长，竹叶间漏下细碎阳光，路旁分布着浅水沟和圆形石灯。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "orange-and-white corgi wearing a red collar with a bone tag",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/010",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "010",
+      "category": "同构·宠物动作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/010/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/010/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A deep-blue sea reaches the horizon, steep islands rise in the distance, and shafts of sunlight break through low clouds to form silver patches on the water.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：深蓝海面延伸至地平线，几座陡峭小岛散布远处，低云之间透下成束阳光，海面映出银色亮斑。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "blue-and-yellow macaw",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/011",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "011",
+      "category": "跨风格·精细手指",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/011/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/011/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: An arched ice cave is enclosed by translucent blue walls, icicles of different lengths hang from the ceiling, and snow near the entrance reflects cold daylight.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：拱形冰洞由半透明蓝色冰壁围成，顶部垂下长短不一的冰锥，洞口积雪反射出冷白天光。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "princess with long wavy golden hair and a sapphire crown",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/012",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "012",
+      "category": "同构·精细手指",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/012/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/012/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Stone coffins and square pillars line an underground crypt, worn reliefs cover the walls, and bronze candle stands cast shifting shadows across the floor.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：地下墓室内排列着几具石棺和方形立柱，墙上刻有磨损的浮雕，铜制烛台在地面投下摇曳阴影。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "gray-haired grandmother in a jujube-red cardigan with a pearl brooch",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/013",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "013",
+      "category": "跨风格·微表情",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/013/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/013/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A black-box theater is enclosed by dark gray curtains and a bare wooden floor, a single overhead beam lights the center, and rows of empty chairs stand at the back.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：一间黑盒剧场由深灰幕布和裸露木地板围成，单束顶光照亮中央区域，后方整齐摆放数排空椅。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "anime swordsman with short dark-red hair and a cross-shaped scar at the outer corner of his left eye",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/014",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "014",
+      "category": "跨风格·舞蹈",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/014/ref_1.png",
+          "cross_aspect/content_motion/references/014/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/014/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for the subject. Reference Image 1 and Reference Image 2 show different views of the same subject. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A bright living room has a pale rug, a fabric sofa and round coffee table on opposite sides, and sunlight from a floor-to-ceiling window forming clear blocks on the wooden floor.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2作为主体外观参考；Reference Image 1、Reference Image 2展示同一主体的不同视角。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：明亮客厅铺着浅色地毯，布艺沙发与圆形茶几分列两侧，落地窗外的阳光在木地板上形成清晰光块。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "3D cartoon grandmother in a goose-yellow floral dress and purple cardigan",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "3D cartoon grandmother in a goose-yellow floral dress and purple cardigan",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/015",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "015",
+      "category": "同构·舞蹈",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/015/ref_1.png",
+          "cross_aspect/content_motion/references/015/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/015/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for the subject. Reference Image 1 and Reference Image 2 show different views of the same subject. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A low wooden platform stands at the center of an open grassy slope, colored fabric flags connect nearby posts, and distant ridges and scattered tents sit in afternoon sunlight.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2作为主体外观参考；Reference Image 1、Reference Image 2展示同一主体的不同视角。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：开阔草坡中央搭有低矮木平台，彩色布旗连接周围木桩，远处山脊和零散帐篷沐浴在午后阳光中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "woman with side braids, wearing a white blue-floral qipao and holding a red oil-paper umbrella",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "woman with side braids, wearing a white blue-floral qipao and holding a red oil-paper umbrella",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/016",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "016",
+      "category": "同构·舞蹈",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/016/ref_1.png",
+          "cross_aspect/content_motion/references/016/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/016/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for the subject. Reference Image 1 and Reference Image 2 show different views of the same subject. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A narrow grotto gallery has faded murals on both sides, red wooden rails enclosing the central passage, and warm lights in wall niches evenly illuminating the floor.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2作为主体外观参考；Reference Image 1、Reference Image 2展示同一主体的不同视角。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：狭长石窟画廊两侧绘有褪色壁画，红色木栏围住中央通道，壁龛中的暖色灯光均匀照亮地面。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/017",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "017",
+      "category": "跨风格·舞蹈",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/017/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/017/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A children's activity room has a beige padded floor, low shelves filled with blocks and picture books, and a small tent with round colored cushions along the wall.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：儿童活动室铺着米色软垫地面，矮柜里摆满积木和绘本，墙边设有小帐篷与圆形彩色坐垫。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "chibi girl with pink hair, cat ears, and a strawberry-colored Lolita dress",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/018",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "018",
+      "category": "跨形态·体育竞技",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/018/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/018/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A circular black-stone platform floats in space, luminous rings trace its edge, and a blue nebula with fields of debris creates depth in the distance.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：圆形黑石平台悬浮在星空中，数道发光环带环绕平台边缘，远处蓝色星云和碎石群形成清晰纵深。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "sci-fi mecha with olive-green armor and yellow-black warning stripes",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/019",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "019",
+      "category": "跨风格·水上运动",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/019/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/019/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: On the open sea, the subject from Reference Image 1 stands with both feet on a surfboard and races along the steep face of a wave. A towering wave rises and breaks behind the subject, and the curling white water finally engulfs both the subject and the surfboard.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：开阔海面上，Reference Image 1中的主体双脚站在冲浪板上，沿陡峭浪壁高速滑行；巨浪在身后隆起并破碎，翻卷的浪花最终将主体和冲浪板吞没。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "ink-wash young martial hero in a moon-white long robe with a red hair ribbon",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/020",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "020",
+      "category": "同构·体育竞技",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/020/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/020/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A thin layer of water covers a salt lake at night, perfectly reflecting the stars, while black rocks dot the shore and low mountains form dark silhouettes in the distance.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：夜晚的盐湖覆盖着薄薄浅水，湖面完整倒映星空，黑色岩石散布岸边，远处低矮山脉只留下深色轮廓。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "old fisherman wearing a bamboo conical hat, holding a long pipe in his mouth, with a fishing net over his shoulder",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/021",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "021",
+      "category": "跨风格·体育竞技",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/021/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/021/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A medieval castle courtyard is enclosed by high stone walls and arched galleries, long banners hang from the masonry, and four braziers illuminate the central flagstones.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：中世纪城堡内院由高耸石墙和拱形回廊围合，长条旗帜垂在墙面，四座火盆照亮中央青石地面。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "knight in cobalt-blue heavy armor with gold trim and a red-plumed helmet",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/022",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "022",
+      "category": "同构·杂技特技",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/022/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/022/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A black-stone temple plaza rises in broad tiers around a circular central platform, with bronze braziers and tall pillars arranged symmetrically on both sides.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：黑石铺成的神殿广场呈多层台阶结构，中央立着一座圆形高台，两侧青铜火盆与高大石柱排列对称。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "boxer with an eagle tattoo on his back and a scar on his left brow",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/023",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "023",
+      "category": "跨风格·微表情",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/023/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/023/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A studio has a matte-black floor, three dark backdrop panels enclosing the central space, and two rectangular soft lights casting clear rim light from above.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：摄影棚内铺着哑光黑色地面，三面深色背景板围住中央空地，两盏矩形柔光灯从斜上方投下清晰轮廓光。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "anime girl with mint-green twin tails in a sailor uniform",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/024",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "024",
+      "category": "同构·微表情",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/024/ref_1.png",
+          "cross_aspect/content_motion/references/024/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/024/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for the subject. Reference Image 1 and Reference Image 2 show different views of the same subject. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A white studio uses a seamless curved backdrop, daylight enters through a tall side window, and green plants with a pale wooden bench stand along the wall.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2作为主体外观参考；Reference Image 1、Reference Image 2展示同一主体的不同视角。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：白色摄影棚采用无缝弧形背景墙，一侧高窗引入自然光，墙边摆着绿色盆栽和一张浅木长凳。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female dancer in a royal-blue phoenix-embroidered qipao, with a coiled bun and silver hairpin",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/025",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "025",
+      "category": "同构·杂技特技",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/025/ref_1.png",
+          "cross_aspect/content_motion/references/025/ref_2.png",
+          "cross_aspect/content_motion/references/025/ref_3.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/025/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for the subject. Reference Image 1, Reference Image 2, and Reference Image 3 show different views of the same subject. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2, Reference Image 3 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A deep-blue underwater hall is enclosed by shell-covered stone columns, a circular mosaic fills the center, and aquatic plants and fine bubbles drift beneath the arches.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3作为主体外观参考；Reference Image 1、Reference Image 2、Reference Image 3展示同一主体的不同视角。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：幽蓝水下殿堂由布满贝壳的石柱围成，中央铺着圆形马赛克地面，水草和细小气泡在拱顶下缓慢漂动。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Hanfu girl in a pale cyan high-waisted ruqun with a white magnolia hairpin",
+            "role_en": "subject in Image 3: serve as the third appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/026",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "026",
+      "category": "跨风格·上肢操作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/026/ref_1.png",
+          "cross_aspect/content_motion/references/026/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/026/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A backstage dressing room has a wall-length bulb mirror, a long counter covered with makeup brushes and glass bottles, and rows of colorful costumes hanging opposite.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：后台化妆间内，一整面灯泡镜沿墙延伸，长桌摆着化妆刷和玻璃瓶，另一侧挂着数排不同颜色的演出服。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female mage in a deep-purple star-patterned robe holding a blue crystal staff",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "Peking Opera martial male role with red-and-black face paint, four back flags, and a red-tasseled spear",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/027",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "027",
+      "category": "跨风格·儿童玩耍",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/027/ref_1.png",
+          "cross_aspect/content_motion/references/027/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/027/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subject from Reference Image 1 corresponds to the performer initially in front in Reference Video 1, and the subject from Reference Image 2 corresponds to the other performer. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A narrow stone path runs through tall trees in a twilight forest, dense ferns grow along its edges, and fireflies glow among roots and low mist.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1中先位于前方的表演者，Reference Image 2中的主体对应另一位表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：暮色森林里，一条窄石路穿过高大树干，路旁蕨类植物密集生长，萤火虫在薄雾和树根之间闪烁。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "anime swordsman with short dark-red hair and a cross-shaped scar at the outer corner of his left eye",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "3D cartoon girl with brown explosive curls and work overalls",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/028",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "028",
+      "category": "同构·宠物动作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/028/ref_1.png",
+          "cross_aspect/content_motion/references/028/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/028/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. Based on their positions at the start of Reference Video 1, the subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Golden grassland stretches toward low hills, flat-topped acacia trees punctuate the horizon, and sunset beneath thin orange clouds lights the dry blades.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。按Reference Video 1开头画面的位置，Reference Image 1中的主体对应左侧表演者，Reference Image 2中的主体对应右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：金色草原延伸至远处低丘，几棵平顶金合欢树分布在地平线上，夕阳从橙色薄云下照亮干燥草叶。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "orange-and-white corgi wearing a red collar with a bone tag",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "orange tabby cat with four white-socked paws and a blue ribbon",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/029",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "029",
+      "category": "同构·精细手指",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/029/ref_1.png",
+          "cross_aspect/content_motion/references/029/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/029/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the right and left of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A classic train compartment contains deep-red velvet seats, walnut paneling around a narrow aisle, and brass luggage racks lit by warm oil lamps.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面右侧表演者，Reference Image 2中的主体对应画面左侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：古典火车包厢内铺着深红绒布座椅，胡桃木护墙板围住狭长过道，黄铜行李架和煤油灯映出暖光。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "professional woman in a navy skirt suit and thin-framed glasses",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "young man No. 23 in a black-and-white basketball jersey with dreadlocks",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/030",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "030",
+      "category": "跨风格·格斗对抗",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/030/ref_1.png",
+          "cross_aspect/content_motion/references/030/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/030/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Pale sand covers the center of a Roman arena, tiers of arches surround it, and rows of torches and red banners line the stone walls beneath the stands.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：古罗马斗兽场中央铺满浅色沙地，多层拱门环绕四周，看台下方的石壁插着成排火把和红色旗帜。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "boxer with an eagle tattoo on his back and a scar on his left brow",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "knight in cobalt-blue heavy armor with gold trim and a red-plumed helmet",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/031",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "031",
+      "category": "跨风格·杂技特技",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/031/ref_1.png",
+          "cross_aspect/content_motion/references/031/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/031/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the upper and lower performers in the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A tall temple hall is supported by massive stone columns, ropes and metal rings hang above a central platform, and a skylight casts narrow beams from overhead.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面上方表演者，Reference Image 2中的主体对应画面下方表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：高挑神殿大厅由粗大石柱支撑，中央石台上方垂着数条绳索与金属吊环，顶部天窗投下狭长光束。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "female mage in a deep-purple star-patterned robe holding a blue crystal staff",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "anime girl with mint-green twin tails in a sailor uniform",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/032",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "032",
+      "category": "同构·行走位移",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/032/ref_1.png",
+          "cross_aspect/content_motion/references/032/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/032/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Rows of palm trees line a broad promenade, white low walls and wooden benches extend along the path, and glass buildings stand beneath a blue sky in the distance.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：宽阔林荫步道两侧种着成排棕榈树，白色矮墙和木质长椅沿路延伸，远处可见玻璃建筑与蓝天。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "old man with silver hair and a goatee, wearing a dark-brown Chinese tunic suit",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "hiker in an orange shell jacket carrying a backpack",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/033",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "033",
+      "category": "同构·日常生活",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/033/ref_1.png",
+          "cross_aspect/content_motion/references/033/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/033/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: An open kitchen centers on pale cabinets and a white island, with pendant lights illuminating cutting boards, dishes, and a basket of fresh vegetables.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：开放式厨房以浅色橱柜和白色料理台为中心，吊灯照亮台面上的砧板、碗碟和一篮新鲜蔬菜。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "gray-haired grandmother in a jujube-red cardigan with a pearl brooch",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "stout male chef in a white chef's uniform and black hat",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/034",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "034",
+      "category": "同构·日常生活",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/034/ref_1.png",
+          "cross_aspect/content_motion/references/034/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/034/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A dark wooden table stands at the center of a warmly lit dining room, set with plates, glasses, and condiment dishes beneath low pendant lamps against pale walls.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：暖光餐厅中央摆着一张深色木质餐桌，桌面整齐放置餐盘、玻璃杯和调味碟，背景是浅色墙面与低垂吊灯。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "woman with side braids, wearing a white blue-floral qipao and holding a red oil-paper umbrella",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/035",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "035",
+      "category": "跨风格·微表情",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/035/ref_1.png",
+          "cross_aspect/content_motion/references/035/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/035/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A wooden bench sits beside a paved path in a city park, backed by trimmed shrubs and silver-gray lamps as afternoon sunlight filters through the canopy.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：城市公园的石板路旁设有一张木质长椅，后方是修剪整齐的灌木和银灰色路灯，午后阳光穿过树冠。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "3D cartoon grandmother in a goose-yellow floral dress and purple cardigan",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "gray-haired grandmother in a jujube-red cardigan with a pearl brooch",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/036",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "036",
+      "category": "跨形态·上肢操作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/036/ref_1.png",
+          "cross_aspect/content_motion/references/036/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/036/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A modern studio interview area has an open space before a gray-blue backdrop, two standing microphones at the center, and soft lights evenly illuminating both sides.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：现代演播室采访区内，灰蓝色背景墙前留有宽阔空地，两支立式麦克风置于中央，两侧柔光灯均匀照亮现场。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "Peking Opera martial male role with red-and-black face paint, four back flags, and a red-tasseled spear",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "cartoon duck detective in a beige trench coat and deerstalker hat with a monocle",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/037",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "037",
+      "category": "跨风格·上肢操作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/037/ref_1.png",
+          "cross_aspect/content_motion/references/037/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/037/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the right and left of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A talk-show studio contains a curved wooden desk and two dark chairs, with warm light strips embedded in a blue backdrop and a charcoal carpet covering the floor.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面右侧表演者，Reference Image 2中的主体对应画面左侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：脱口秀演播室内设有弧形木桌和两把深色座椅，后方蓝色背景墙嵌着暖色灯带，地面铺有深灰地毯。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "ink-wash young martial hero in a moon-white long robe with a red hair ribbon",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "princess with long wavy golden hair and a sapphire crown",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/038",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "038",
+      "category": "同构·行走位移",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/038/ref_1.png",
+          "cross_aspect/content_motion/references/038/ref_2.png",
+          "cross_aspect/content_motion/references/038/ref_3.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/038/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for their corresponding subjects. The subjects from Reference Image 1, Reference Image 2, and Reference Image 3 correspond respectively to the performers on the left, center, and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2, Reference Image 3 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A pale stone path crosses a sky-island garden, white flowers cover arched trellises, and blue moonlight illuminates low shrubs and a distant sea of clouds.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3分别作为对应主体的外观参考。Reference Image 1、Reference Image 2、Reference Image 3中的主体分别对应Reference Video 1画面左侧、中央和右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：云端岛屿的花园小径由浅色石板铺成，拱形花架缠满白花，蓝色月光照亮两侧低矮灌木和远处云海。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "young man No. 23 in a black-and-white basketball jersey with dreadlocks",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_3",
+            "subject_en": "old fisherman wearing a bamboo conical hat, holding a long pipe in his mouth, with a fishing net over his shoulder",
+            "role_en": "subject in image 3: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/039",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "039",
+      "category": "跨风格·儿童玩耍",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/039/ref_1.png",
+          "cross_aspect/content_motion/references/039/ref_2.png",
+          "cross_aspect/content_motion/references/039/ref_3.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/039/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for their corresponding subjects. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2, Reference Image 3 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: Smooth pebbles and sparse reeds cover a lakeshore shallows, stars reflect in the water, and a wooden pier reaches into a lake softened by thin mist.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3分别作为对应主体的外观参考。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：湖岸浅滩覆盖着平滑卵石和稀疏芦苇，星光倒映在浅水中，远处木栈桥伸向被薄雾遮住的湖面。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "3D cartoon girl with brown explosive curls and work overalls",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "chibi girl with pink hair, cat ears, and a strawberry-colored Lolita dress",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_3",
+            "subject_en": "little girl with yellow raincoat, pigtails, and a teddy bear",
+            "role_en": "subject in image 3: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/040",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "040",
+      "category": "跨形态·儿童玩耍",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/040/ref_1.png",
+          "cross_aspect/content_motion/references/040/ref_2.png",
+          "cross_aspect/content_motion/references/040/ref_3.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/040/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for their corresponding subjects. The subjects from Reference Image 1, Reference Image 2, and Reference Image 3 correspond respectively to the performers at the center, left, and right of the Reference Video 1 frame. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2, Reference Image 3 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: An Indian temple garden is enclosed by red-sandstone arches and carved pillars, with a lotus pond at the center and marigolds and bronze lamps lining the stone paths.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3分别作为对应主体的外观参考。Reference Image 1、Reference Image 2、Reference Image 3中的主体分别对应Reference Video 1画面中央、左侧和右侧表演者。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：印度神庙花园由红砂岩拱门和雕花立柱围合，中央莲池铺满绿叶，石径两侧摆着金盏花和铜制灯盏。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "stout male chef in a white chef's uniform and black hat",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "round and chubby giant panda cub",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_3",
+            "subject_en": "gray lop-eared rabbit with a white left ear tip",
+            "role_en": "subject in image 3: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/041",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "041",
+      "category": "同构·舞蹈",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/041/ref_1.png",
+          "cross_aspect/content_motion/references/041/ref_2.png",
+          "cross_aspect/content_motion/references/041/ref_3.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/041/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for the subject. Reference Image 1, Reference Image 2, and Reference Image 3 show different views of the same subject. The subject from Reference Image 1 corresponds to the performer on the left of the Reference Video 1 frame. Only this subject appears in the generated video; the other performers do not appear. Use Reference Video 1 only as a motion reference. Strictly reproduce the exact motion of the performer assigned to each specified subject, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2, Reference Image 3 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A rainy urban rooftop has a wet concrete floor, glass rails reflecting blue-violet neon, and ventilation ducts layered against distant high-rises.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3作为主体外观参考；Reference Image 1、Reference Image 2、Reference Image 3展示同一主体的不同视角。Reference Image 1中的主体对应Reference Video 1画面左侧表演者；生成视频中只出现该主体，其他表演者不出现。请仅将Reference Video 1作为动作参考，严格复现每个指定主体所对应表演者的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：雨夜的都市天台铺着湿润水泥地面，玻璃护栏映出蓝紫霓虹，通风管道和远处高楼构成清晰背景层次。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in Image 3: serve as the third appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "The reference video contains multiple performers doing different actions; the instruction specifies which performer(s) supply the motion to transfer, while the others are excluded."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/042",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "042",
+      "category": "跨风格·上肢操作",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/042/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/042/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. The subject from Reference Image 1 corresponds to the performer on the left of the Reference Video 1 frame. Only this subject appears in the generated video; the other performer does not appear. Use Reference Video 1 only as a motion reference. Strictly reproduce the exact motion of the performer assigned to each specified subject, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A candy-colored kitchen has mint-green cabinets and pink tiled walls, colorful dishes on a central island, and round pendant lamps casting soft warm light.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。Reference Image 1中的主体对应Reference Video 1画面左侧表演者；生成视频中只出现该主体，另一名表演者不出现。请仅将Reference Video 1作为动作参考，严格复现每个指定主体所对应表演者的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：糖果色厨房采用薄荷绿橱柜和粉色瓷砖墙，中央料理台摆着彩色碗碟，圆形吊灯投下柔和暖光。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "chibi girl with pink hair, cat ears, and a strawberry-colored Lolita dress",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "The reference video contains multiple performers doing different actions; the instruction specifies which performer(s) supply the motion to transfer, while the others are excluded."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/043",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "043",
+      "category": "跨形态·格斗",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/043/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/043/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. The subject from Reference Image 1 corresponds to the performer at the center of the Reference Video 1 frame. Only this subject appears in the generated video; the other performers do not appear. Use Reference Video 1 only as a motion reference. Strictly reproduce the exact motion of the performer assigned to each specified subject, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A wasteland dojo occupies an abandoned warehouse, with training lines marked on a silver-gray metal floor and exposed pipes and beams lit by cold overhead lamps.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。Reference Image 1中的主体对应Reference Video 1画面中央表演者；生成视频中只出现该主体，其他表演者不出现。请仅将Reference Video 1作为动作参考，严格复现每个指定主体所对应表演者的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：废土道场建在废弃仓库内，银灰金属地板划有训练线，四周裸露管道和钢梁被冷白顶灯照亮。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "sci-fi mecha with olive-green armor and yellow-black warning stripes",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "The reference video contains multiple performers doing different actions; the instruction specifies which performer(s) supply the motion to transfer, while the others are excluded."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/044",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "044",
+      "category": "跨形态·儿童玩耍",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/044/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/044/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. The subject from Reference Image 1 corresponds to the performer on the right of the Reference Video 1 frame. Only this subject appears in the generated video; the other performers do not appear. Use Reference Video 1 only as a motion reference. Strictly reproduce the exact motion of the performer assigned to each specified subject, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A fairy-tale playground stands at the edge of a rainbow forest, with wooden swings, a mushroom-roof pavilion, and colorful climbing frames spread across soft grass.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。Reference Image 1中的主体对应Reference Video 1画面右侧表演者；生成视频中只出现该主体，其他表演者不出现。请仅将Reference Video 1作为动作参考，严格复现每个指定主体所对应表演者的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：彩虹森林边缘设有一座童话游乐场，木质秋千、蘑菇顶凉亭和彩色攀爬架分布在柔软草地上。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "round and chubby giant panda cub",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "The reference video contains multiple performers doing different actions; the instruction specifies which performer(s) supply the motion to transfer, while the others are excluded."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/045",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "045",
+      "category": "跨风格·群像单点·pick-2",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/045/ref_1.png",
+          "cross_aspect/content_motion/references/045/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/045/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Only these two subjects appear in the generated video; the center performer does not appear. Use Reference Video 1 only as a motion reference. Strictly reproduce the exact motion of the performer assigned to each specified subject, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A rainy rooftop garden is enclosed by glass rails, long planters cross the wet floor, neon reflects in puddles, and distant towers remain clearly visible.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者；生成视频中只出现这两名主体，中央表演者不出现。请仅将Reference Video 1作为动作参考，严格复现每个指定主体所对应表演者的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：雨夜的都市屋顶花园由玻璃护栏围住，湿润地面散布长条花池，霓虹灯映在水洼中，远处高楼轮廓清晰可见。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "anime girl with mint-green twin tails in a sailor uniform",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "The reference video contains multiple performers doing different actions; the instruction specifies which performer(s) supply the motion to transfer, while the others are excluded."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/046",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "046",
+      "category": "同构·群像单点·pick-2",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/046/ref_1.png",
+          "cross_aspect/content_motion/references/046/ref_2.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/046/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 and Reference Image 2 only as appearance references for their corresponding subjects. The subjects from Reference Image 1 and Reference Image 2 correspond respectively to the performers on the left and right of the Reference Video 1 frame. Only these two subjects appear in the generated video; the center performer does not appear. Use Reference Video 1 only as a motion reference. Strictly reproduce the exact motion of the performer assigned to each specified subject, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: A craft workshop converted from an abandoned warehouse retains exposed brick and steel beams, with easels, wooden benches, and tool racks arranged in zones under cool skylight.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2分别作为对应主体的外观参考。Reference Image 1中的主体对应Reference Video 1画面左侧表演者，Reference Image 2中的主体对应画面右侧表演者；生成视频中只出现这两名主体，中央表演者不出现。请仅将Reference Video 1作为动作参考，严格复现每个指定主体所对应表演者的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1、Reference Image 2或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：废弃仓库改造的手工工坊保留裸露砖墙和钢梁，画架、木质工作台与工具架分区排列，冷白天窗光落在水泥地面。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "stout male chef in a white chef's uniform and black hat",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_2",
+            "subject_en": "boxer with an eagle tattoo on his back and a scar on his left brow",
+            "role_en": "subject in image 2: appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "The reference video contains multiple performers doing different actions; the instruction specifies which performer(s) supply the motion to transfer, while the others are excluded."
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/047",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "047",
+      "category": "同构·身体一致语义不一致",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/047/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/047/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a body-motion reference. Strictly reproduce the subject's action order, body poses, physical mechanics, limb trajectories, range, speed, and rhythm. Do not reduce exact reproduction to a merely similar action or an action in the same category, and do not improvise the body motion. The action semantics, props, and scene must follow the content below. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: On a mountain trail at dusk, the subject pauses midway through a run, bends deeply forward, and catches their breath.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为身体动作参考，严格复现主体的动作顺序、身体姿态、发力方式、肢体轨迹、动作幅度、速度与节奏；不得将严格复现降级为仅生成相似或同类别的动作，也不得自行改编身体动作。动作语义、道具和场景以下述内容为准。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：傍晚的山间小径上，主体在跑步锻炼途中停下来，深深俯身喘气回气。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "stout male chef in a white chef's uniform and black hat",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "provides only body movements/postures (force application and limb paths); rewrite semantics, props, and objects from the text"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/048",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "048",
+      "category": "同构·身体一致语义不一致",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/048/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/048/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a body-motion reference. Strictly reproduce the subject's action order, body poses, physical mechanics, limb trajectories, range, speed, and rhythm. Do not reduce exact reproduction to a merely similar action or an action in the same category, and do not improvise the body motion. The action semantics, props, and scene must follow the content below. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: On a sunny volleyball court, the subject faces the camera and securely catches a white volleyball tossed toward them by a teammate.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为身体动作参考，严格复现主体的动作顺序、身体姿态、发力方式、肢体轨迹、动作幅度、速度与节奏；不得将严格复现降级为仅生成相似或同类别的动作，也不得自行改编身体动作。动作语义、道具和场景以下述内容为准。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：阳光明媚的排球场上，主体面向镜头，稳稳接住队友迎面抛来的白色排球。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young man No. 23 in a black-and-white basketball jersey with dreadlocks",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "provides only body movements/postures (force application and limb paths); rewrite semantics, props, and objects from the text"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/049",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "049",
+      "category": "同构·身体一致语义不一致",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/049/ref_1.png",
+          "cross_aspect/content_motion/references/049/ref_2.png",
+          "cross_aspect/content_motion/references/049/ref_3.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/049/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1, Reference Image 2, and Reference Image 3 only as appearance references for the subject. Reference Image 1, Reference Image 2, and Reference Image 3 show different views of the same subject. Use Reference Video 1 only as a body-motion reference. Strictly reproduce the subject's action order, body poses, physical mechanics, limb trajectories, range, speed, and rhythm. Do not reduce exact reproduction to a merely similar action or an action in the same category, and do not improvise the body motion. The action semantics, props, and scene must follow the content below. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1, Reference Image 2, Reference Image 3 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: On a grassy patch beside a country-park path, the subject crouches in front of a small dog, looks down at both hands, ties a red leash to the dog's collar, crosses both hands to form a knot, and pulls it tight.",
+        "text_cn": "请仅将Reference Image 1、Reference Image 2、Reference Image 3作为主体外观参考；Reference Image 1、Reference Image 2、Reference Image 3展示同一主体的不同视角。请仅将Reference Video 1作为身体动作参考，严格复现主体的动作顺序、身体姿态、发力方式、肢体轨迹、动作幅度、速度与节奏；不得将严格复现降级为仅生成相似或同类别的动作，也不得自行改编身体动作。动作语义、道具和场景以下述内容为准。生成结果中不得出现Reference Image 1、Reference Image 2、Reference Image 3或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：郊野公园小径旁的草地上，主体蹲在一只小狗面前，低头看向双手，将一条红色牵引绳系到小狗的项圈上，双手交叉打结并拉紧绳结。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in image 1: first appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 2,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in Image 2: serve as the second appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": 3,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman with long straight black hair and a red long coat",
+            "role_en": "subject in Image 3: serve as the third appearance-view reference for the same character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "provides only body movements/postures (force application and limb paths); rewrite semantics, props, and objects from the text"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/050",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "050",
+      "category": "同构·身体一致语义不一致",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/050/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/050/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a body-motion reference. Strictly reproduce the subject's action order, body poses, physical mechanics, limb trajectories, range, speed, and rhythm. Do not reduce exact reproduction to a merely similar action or an action in the same category, and do not improvise the body motion. The action semantics, props, and scene must follow the content below. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: In a late-autumn orchard, the subject stands beneath an apple tree laden with red fruit and reaches up to pick an apple from a high branch.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为身体动作参考，严格复现主体的动作顺序、身体姿态、发力方式、肢体轨迹、动作幅度、速度与节奏；不得将严格复现降级为仅生成相似或同类别的动作，也不得自行改编身体动作。动作语义、道具和场景以下述内容为准。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：深秋苹果园中，主体站在一棵挂满红苹果的果树下，伸手摘取高处枝头的一只红苹果。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "professional woman in a navy skirt suit and thin-framed glasses",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "provides only body movements/postures (force application and limb paths); rewrite semantics, props, and objects from the text"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/051",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "051",
+      "category": "同构·身体一致语义不一致",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/051/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/051/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a body-motion reference. Strictly reproduce the subject's action order, body poses, physical mechanics, limb trajectories, range, speed, and rhythm. Do not reduce exact reproduction to a merely similar action or an action in the same category, and do not improvise the body motion. The action semantics, props, and scene must follow the content below. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: In a festive wedding banquet hall, the subject winds up from a sideways stance and throws a handful of colorful confetti high into the air in celebration.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为身体动作参考，严格复现主体的动作顺序、身体姿态、发力方式、肢体轨迹、动作幅度、速度与节奏；不得将严格复现降级为仅生成相似或同类别的动作，也不得自行改编身体动作。动作语义、道具和场景以下述内容为准。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：喜庆的婚礼宴会大厅里，主体侧身蓄力，将一把彩色纸屑向空中大幅抛出庆祝。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "young woman in a burgundy short jacket with a high ponytail",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "provides only body movements/postures (force application and limb paths); rewrite semantics, props, and objects from the text"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/052",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "052",
+      "category": "同构·身体一致语义不一致",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/052/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/052/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a body-motion reference. Strictly reproduce the subject's action order, body poses, physical mechanics, limb trajectories, range, speed, and rhythm. Do not reduce exact reproduction to a merely similar action or an action in the same category, and do not improvise the body motion. The action semantics, props, and scene must follow the content below. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: In a hospital waiting-area corridor, the subject suddenly feels sharp cardiac pain and shows a pained expression.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为身体动作参考，严格复现主体的动作顺序、身体姿态、发力方式、肢体轨迹、动作幅度、速度与节奏；不得将严格复现降级为仅生成相似或同类别的动作，也不得自行改编身体动作。动作语义、道具和场景以下述内容为准。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：医院候诊区走廊里，主体突然感到心脏剧痛，面露痛苦。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "hiker in an orange shell jacket carrying a backpack",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "provides only body movements/postures (force application and limb paths); rewrite semantics, props, and objects from the text"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "mr2v_content_motion/053",
+      "task_id": "mr2v_content_motion",
+      "sample_id": "053",
+      "category": "跨形态·舞蹈",
+      "modalities": [
+        "image",
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "cross_aspect/content_motion/references/053/ref_1.png"
+        ],
+        "video": [
+          "cross_aspect/content_motion/references/053/motion_ref_1.mp4"
+        ],
+        "text_en": "Use Reference Image 1 only as the subject's appearance reference, and keep the subject's appearance strictly consistent with it. Use Reference Video 1 only as a motion reference. Strictly reproduce each corresponding subject's exact motion, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce subtitles, channel logos, or watermarks from either Reference Image 1 or Reference Video 1. Following the reference requirements above, generate a video depicting the following: An indoor wooden stage stands before a row of tall windows, an ivory curtain hangs behind it, green plants frame both sides, and sunlight forms clean bands across the floor.",
+        "text_cn": "请仅将Reference Image 1作为主体外观参考，并严格保持主体外观与Reference Image 1一致。请仅将Reference Video 1作为动作参考，严格复现对应主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现Reference Image 1或Reference Video 1里的字幕、台标或水印。请在遵循上述参考要求的基础上，生成一段呈现以下内容的视频：室内木质舞台铺在一排高窗前，米白幕布垂在后方，两侧摆着绿色盆栽，阳光在地板上形成整齐光带。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "id_image",
+            "entity_id": "entity_1",
+            "subject_en": "gray cockatiel",
+            "role_en": "Subject in image 1: as the appearance reference for this character in the video"
+          },
+          {
+            "ref_index": "video",
+            "type": "motion_video",
+            "subject_en": "original performer in the reference video",
+            "role_en": "as the motion reference for the video—the subject's actions must strictly reproduce the reference video"
+          }
+        ]
+      }
+    }
+  ]
+}

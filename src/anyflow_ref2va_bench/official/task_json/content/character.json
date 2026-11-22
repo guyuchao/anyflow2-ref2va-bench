@@ -1,0 +1,926 @@
+{
+  "task_family": "Content",
+  "subtask": "Character reference",
+  "path_base": "task_assets",
+  "sample_count": 54,
+  "samples": [
+    {
+      "case_id": "character/001",
+      "task_id": "character",
+      "sample_id": "001",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/001/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable features consistent with the reference. On a rainy night, the character stands at the edge of a dark blue mechanical structure, holding a blue scroll and looking down at a white-haired secondary character seen from behind in the foreground. Still facing the foreground character, the main character then leaps backward away from the structure and rapidly recedes into the storm, gradually becoming smaller. Use a low-angle shot that pulls back with the action.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识特征与参考图一致。夜晚暴雨中，角色站在深蓝色机械结构边缘，手持蓝色卷轴，俯视前景中背对镜头的白发次要角色。主体仍面向前景角色，随后向后跃离结构，在风雨中迅速远离，身形逐渐缩小。采用低机位仰拍，镜头随动作逐渐拉远。"
+      }
+    },
+    {
+      "case_id": "character/002",
+      "task_id": "character",
+      "sample_id": "002",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/002/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable features consistent with the reference. The character sits behind a desk in a softly lit office. Begin with a low, close view across the desktop: a brown kraft paper bag fills the foreground, initially out of focus, with a desk nameplate visible behind it. Shift focus toward the bag as the character reaches forward and takes it. The camera then pulls back to reveal the character and the office desk more clearly. The character examines the bag and uses both hands to tear open the seal along its top edge. A keyboard, telephone, and other office items are visible on the desk.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识特征与参考图一致。角色坐在光线柔和的办公室办公桌后。镜头从贴近桌面的低角度近景开始：一只棕色牛皮纸袋占据前景，起初处于失焦状态，后方可见桌面名牌。焦点逐渐转向纸袋，角色伸手将其拿到面前；随后镜头拉远，更清晰地呈现角色和办公桌环境。角色端详纸袋，并用双手撕开袋口顶部的封条。桌面可见键盘、电话等办公用品。"
+      }
+    },
+    {
+      "case_id": "character/003",
+      "task_id": "character",
+      "sample_id": "003",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/003/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable features consistent with the reference. Use a static facial close-up with a bright blue sky, white clouds, and softly blurred green mountains in the background. The character faces forward and speaks with subtle lip and eye movements. Near the end, the character closes both eyes, opens them again, and slowly turns the head to one side, finishing in a three-quarter side view while looking off-camera.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识特征与参考图一致。采用固定的面部近景，背景为明亮的蓝天白云和轻微虚化的绿色山峦。角色起初正对镜头说话，嘴唇和视线有细微变化。接近结尾时，角色闭上双眼，重新睁眼后缓慢向一侧转头，最终以侧前方角度望向画外。"
+      }
+    },
+    {
+      "case_id": "character/004",
+      "task_id": "character",
+      "sample_id": "004",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/004/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable features consistent with the reference. In a dim temple interior, place massive stone sculptures depicting suffering figures in the background and rows of lit candles along the foreground. In a static medium-long shot, the character walks steadily from left to right across a raised platform, then stops, turns from profile to face the camera, and extends the right arm toward the side in a presenting gesture.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识特征与参考图一致。场景位于昏暗的神殿内部，背景是表现受难人物的巨型石雕，前景排列着点燃的蜡烛。采用固定中远景，角色沿高台从画面左侧稳步走向右侧，随后停下，由侧身转为面向镜头，并抬起右臂朝一侧做出展示手势。"
+      }
+    },
+    {
+      "case_id": "character/005",
+      "task_id": "character",
+      "sample_id": "005",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/005/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Change the character's outfit to a black deep-V slip dress with a white fluffy shawl draped around the arms, long sparkling tassel earrings, and a layered rhinestone necklace. In a bright white interior, use a static close-up as the character looks toward a blurred figure in dark clothing at the right edge of the frame and speaks with a serious, questioning expression.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。将角色的装扮更换为黑色深V吊带裙，双臂披着白色毛绒披肩，并佩戴闪亮的长款流苏耳环和多层水钻项链。在明亮的白色室内环境中采用固定近景，角色看向画面右侧边缘一个身穿深色服装的模糊人影，以严肃、带有质问意味的神情持续说话。"
+      }
+    },
+    {
+      "case_id": "character/006",
+      "task_id": "character",
+      "sample_id": "006",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/006/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Restyle the character in a beige-and-brown wavy-patterned knit sweater over a white collared shirt, with the hair pinned back and decorated with metallic hair clips. At a lively night food stall, the character stands on the right beside a man seated on the left in a gray plaid jacket. They converse while looking at each other; the character smiles, pats the man's left shoulder, then turns and walks out of frame to the right. Use a static medium shot with red canopies and warm stall lights in the background.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。将角色换上带米棕色波浪图案的针织衫，内搭白色翻领衬衫，头发向后盘起并佩戴金属发夹。热闹的夜间大排档中，角色站在画面右侧，身旁是一名坐在左侧、穿灰色格纹外套的男子。两人相互注视着交谈；角色微笑着拍了拍男子的左肩，随后转身向右走出画面。采用固定中景，背景可见红色棚顶和温暖的摊位灯光。"
+      }
+    },
+    {
+      "case_id": "character/007",
+      "task_id": "character",
+      "sample_id": "007",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/007/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Replace the character's outfit with polished silver plate armor featuring an embossed star on the chest. In bright sunlight on a wooden ship deck, the character walks firmly from left to right past a line of helmeted soldiers in silver scale armor. Gently follow the character's movement, then hold on the soldiers after the character exits the frame on the right.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。将角色的装扮更换为经过抛光的银色金属板甲，胸前带有星形浮雕。明亮阳光下，角色在木质船只甲板上神情坚定地从左向右行走，身后是一排身穿银色鳞甲、头戴盔甲的士兵。镜头轻微跟随角色移动，待角色从画面右侧离开后，停留在列队士兵身上。"
+      }
+    },
+    {
+      "case_id": "character/008",
+      "task_id": "character",
+      "sample_id": "008",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/008/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Remove the dirt from the character's face so that it appears clean. In a close-up, the character turns the head slightly and speaks with the mouth slightly open, showing surprise and confusion in the eyes. Use a blurred dark-green background with drifting smoke and slowly push the camera in.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致，但去除脸上的污渍，使其面部干净。角色微微转头，嘴巴微张正在说话，眼神中流露出惊讶与困惑。背景为模糊的深绿色，并带有烟雾效果。采用近景特写，镜头缓慢推进。"
+      }
+    },
+    {
+      "case_id": "character/009",
+      "task_id": "character",
+      "sample_id": "009",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/009/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Give the character an ornate silver half-mask and surround the character with translucent white ribbons floating in the air. Use a fixed medium close-up with softly blurred trees and rocks in the background. The character looks serious and moves the lips subtly as if speaking.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。为人物戴上一副华丽的银色半脸面具。背景为模糊的树木与岩石，角色周围环绕半透明白色飘带。中近景固定镜头，角色神情严肃，嘴唇微动，像是在说话。"
+      }
+    },
+    {
+      "case_id": "character/010",
+      "task_id": "character",
+      "sample_id": "010",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/010/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the woman from the reference image, keeping her identity and recognizable facial features consistent with the reference. Give her oversized black sunglasses. Against a softly blurred beige wall with vertical stripes, she looks downward with a serious expression, then raises her gaze and speaks with subtle lip movements.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。她戴着一副巨大的黑色墨镜，表情严肃，眼神向下后抬起，嘴唇微动正在说话。背景为模糊的米色竖条纹墙面。"
+      }
+    },
+    {
+      "case_id": "character/011",
+      "task_id": "character",
+      "sample_id": "011",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/011/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. The character holds a white jade flute with both hands and turns the head slightly while speaking, causing the dangling hair ornament to sway gently. Use a fixed medium close-up with a softly blurred interior and a burning candle in the background.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。角色双手持握一把白色玉笛，微微转头说话，头上的步摇随之轻轻晃动。采用固定中近景，背景为轻微虚化的室内，可见一支燃烧的蜡烛。"
+      }
+    },
+    {
+      "case_id": "character/012",
+      "task_id": "character",
+      "sample_id": "012",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/012/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. The character holds a large brown bowl with both hands and grips a pair of chopsticks in the right hand, ready to eat. Use a fixed medium close-up and decorate the scene with sparkling starlight effects.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。角色双手捧着一个棕色大碗，右手握着一双筷子，正准备进食。采用固定中近景，画面中点缀闪烁的星光特效。"
+      }
+    },
+    {
+      "case_id": "character/013",
+      "task_id": "character",
+      "sample_id": "013",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/013/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Against a warm yellow background with radiating light, the character gives a bright, confident smile, narrows the eyes slightly, and opens the mouth to speak. Use a fixed close-up.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。角色在带有放射状光芒的暖黄色背景前露出灿烂而自信的微笑，双眼微眯并开口说话。采用固定近景。"
+      }
+    },
+    {
+      "case_id": "character/014",
+      "task_id": "character",
+      "sample_id": "014",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/014/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. In a dim interior, the character holds a book decorated with small yellow figures on its cover, looks down to read it intently, and then puts the book away. Use a fixed medium shot with dramatic overhead light and shadow.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。昏暗的室内，角色手持一本封面带有黄色小人图案的书，低头专注阅读，随后将书收起。采用固定中景，以顶部光线形成明显的明暗层次。"
+      }
+    },
+    {
+      "case_id": "character/015",
+      "task_id": "character",
+      "sample_id": "015",
+      "category": "Single-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/015/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. In a fixed close-up, the character initially looks down in deep thought, then raises the head and glances to the side with slightly furrowed brows, appearing uneasy and concerned. Use a softly blurred indoor background.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。固定近景中，角色起初低头沉思，随后抬头看向一侧，眉头微蹙，显得局促而忧虑。背景为轻微虚化的室内环境。"
+      }
+    },
+    {
+      "case_id": "character/016",
+      "task_id": "character",
+      "sample_id": "016",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/016/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Dress the character in a white suit. In a fixed medium close-up, the character speaks with a focused expression to a blurred person in the left foreground, against large windows filled with bright bokeh.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。为角色设计白色西装造型。采用固定中近景，角色神态专注地与左侧前景中虚化的人物交谈，背景为带有明亮光斑的大面积窗户。"
+      }
+    },
+    {
+      "case_id": "character/017",
+      "task_id": "character",
+      "sample_id": "017",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/017/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Give the character a healthy clearly visible bronzed tan complexion. The character begins with the eyes open and a smile, then closes both eyes and gently places an index finger against the lips before opening the eyes and speaking with a smile. Use a fixed close-up against a bright blue sky with white clouds.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。将角色呈现为明显的古铜色肤色。角色先睁眼微笑，随后闭上双眼，将食指轻轻抵在嘴唇上，接着重新睁眼并微笑着说话。采用固定近景，背景为明亮的蓝天白云。"
+      }
+    },
+    {
+      "case_id": "character/018",
+      "task_id": "character",
+      "sample_id": "018",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/018/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Give the character a thick full beard. The character enters from the right and moves toward the center while speaking, with the expression developing from a confident smile into a broad, exaggerated laugh. Place a large energy vortex with glowing red edges in the background.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。为角色增加浓密的络腮胡。角色从画面右侧进入并走向中央，边说话边从自信微笑逐渐转为夸张的大笑。背景为边缘泛着红色光芒的巨大能量漩涡。"
+      }
+    },
+    {
+      "case_id": "character/019",
+      "task_id": "character",
+      "sample_id": "019",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/019/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable features consistent with the reference. Set all gems and luminous components on the character to bright blue. In a futuristic spacecraft cabin, the character slowly opens the eyes, then raises both arms to display the mechanical claws. Use a fixed upper-body shot.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识特征与参考图一致。将角色身上的宝石和全部发光部件设为亮蓝色。在未来感太空舱内，角色缓缓睁开双眼，随后抬起双臂展示机械爪。采用固定的上半身近景。"
+      }
+    },
+    {
+      "case_id": "character/020",
+      "task_id": "character",
+      "sample_id": "020",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/020/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Add a black dragon-shaped tattoo to the character's right cheek. Begin with the character facing away from the camera, then have the character turn forward and raise the right hand with fingers spread in a spell-casting gesture. Use a medium shot that rotates slightly with the turn, against a dusk sky with flying birds and drifting green leaves.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。在角色右侧脸颊添加黑色龙形纹身。角色起初背对镜头站立，随后转身面向前方，并抬起右手张开手指，做出施法手势。采用中景，镜头随转身动作轻微旋转，背景为有飞鸟和飘落绿叶的黄昏天空。"
+      }
+    },
+    {
+      "case_id": "character/021",
+      "task_id": "character",
+      "sample_id": "021",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/021/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Remove any hat or headwear from the reference appearance, and give the character short black hair. In a fixed medium close-up, the character begins with the eyes closed, then opens them and speaks as the expression shifts toward seriousness and disdain. Use a softly blurred interior with another person faintly visible in the background.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。去掉参考形象中的帽子，并为角色设计黑色短发造型。采用固定中近景，角色起初闭着双眼，随后睁眼说话，神态逐渐转为严肃与不屑。背景为轻微虚化的室内，后方隐约可见另一人物。"
+      }
+    },
+    {
+      "case_id": "character/022",
+      "task_id": "character",
+      "sample_id": "022",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/022/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Add a prominent blade scar to the character's left cheek. In a fixed medium close-up against a softly blurred background, the character speaks with a contemptuous, smug smile.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。在角色左侧脸颊添加一道明显的刀疤。采用固定中近景和轻微虚化的背景，角色带着轻蔑而得意的笑容说话。"
+      }
+    },
+    {
+      "case_id": "character/023",
+      "task_id": "character",
+      "sample_id": "023",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/023/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Add several battle-worn scratches to the character's cheeks. The character breathes lightly and speaks while looking forward with determination as a breeze moves the hair. Use a slow push-in toward the side of the face against a bright blue sky with white clouds.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。在角色脸颊添加数道战损擦伤。角色微微喘息并开口说话，眼神坚毅地注视前方，微风吹动头发。背景为明亮的蓝天白云，镜头缓慢推进并聚焦于角色侧脸。"
+      }
+    },
+    {
+      "case_id": "character/024",
+      "task_id": "character",
+      "sample_id": "024",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/024/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Dress the character in a vest covered with a large blue-and-white porcelain pattern. Add red Buddhist prayer beads and an emerald ring to the left hand, which holds a teacup. In a fixed medium close-up, the character first looks upward to one side in surprise, then turns toward the left and finally speaks with a serious expression.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。为角色设计大面积青花瓷纹样的马甲，并在左手佩戴红色佛珠和绿宝石戒指，手中端着茶杯。采用固定中近景，角色先惊讶地望向侧上方，随后转头看向左侧，最后神情严肃地开口说话。"
+      }
+    },
+    {
+      "case_id": "character/025",
+      "task_id": "character",
+      "sample_id": "025",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/025/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Give the character striking long silver-white hair. In a fixed medium close-up, the character turns the head slightly and speaks with a serious expression against a dim, softly blurred interior background.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。为角色设计醒目的银白色长发造型。采用固定中近景，角色微微转头，以严肃神情开口说话，背景为昏暗且轻微虚化的室内环境。"
+      }
+    },
+    {
+      "case_id": "character/026",
+      "task_id": "character",
+      "sample_id": "026",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/026/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Use a medium close-up with the back of a red-haired secondary character in the right foreground. The main character initially looks slightly surprised with her mouth partly open, then closes her eyes and smiles happily as a blush appears on her cheeks.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。角色处于半身特写镜头下，画面右侧前景有一个红发角色的背影。主角原本微微张嘴，眼神略带惊讶，随后闭上眼睛，露出开心的笑容，脸颊泛起红晕。"
+      }
+    },
+    {
+      "case_id": "character/027",
+      "task_id": "character",
+      "sample_id": "027",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/027/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. In a medium close-up, the character faces the camera and speaks expressively, alternating between a frown and open-mouthed laughter with subtle head movements. At the left edge of the frame, part of another person's body and a folding fan are faintly visible.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。镜头呈现角色的半身特写，角色正面对着镜头说话，表情丰富，时而皱眉，时而张嘴大笑，头部有轻微的晃动。画面左侧边缘隐约可见另一人的部分身体和一把折扇。"
+      }
+    },
+    {
+      "case_id": "character/028",
+      "task_id": "character",
+      "sample_id": "028",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/028/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. The character stands before a red pillar, tilts the head slightly upward, then turns left and walks out of the frame, leaving the red pillar centered in the shot.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。角色站在一根红色柱子前，微微仰头，随后向左侧转身并走出画面，留下红色的柱子在画面中央。"
+      }
+    },
+    {
+      "case_id": "character/029",
+      "task_id": "character",
+      "sample_id": "029",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/029/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. The character sits at the counter of a vintage Japanese restaurant and slowly turns the head to look around. A chef in a white uniform stands behind the counter, while other customers dine and converse in the background.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。在一家复古日料餐厅的吧台前，该角色坐在座位上微微转头环视。吧台后站着一位穿白色制服的厨师，周围有其他顾客正在用餐交谈。"
+      }
+    },
+    {
+      "case_id": "character/030",
+      "task_id": "character",
+      "sample_id": "030",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/030/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. In an apartment kitchen with a refrigerator, balloons, and a foosball table, a blonde woman holding a water bottle speaks to the main male character. He initially holds a blue folder with both hands, then sets it down, places both hands on his hips, and looks at her in confusion.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。在公寓厨房场景中，一名金发女子拿着水瓶正在说话。男主角最初双手拿着蓝色文件夹，随后将其放下并双手叉腰，表情疑惑地看着该女子。"
+      }
+    },
+    {
+      "case_id": "character/031",
+      "task_id": "character",
+      "sample_id": "031",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/031/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. In a traditional interior, the main character sits behind a long table, leans forward, wipes an object with a white cloth, and speaks. Another man sits beside him.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。古色古香的室内场景，主角坐在长桌后，身体前倾，手中拿着一块白布擦拭物品，并开口说话，旁边还坐着另一位男子。"
+      }
+    },
+    {
+      "case_id": "character/032",
+      "task_id": "character",
+      "sample_id": "032",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/032/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Seated at a desk indoors, the character first raises a monocular telescope to observe something, then lowers it, clasps both hands on the desk, releases them, and finally raises one hand to scratch his beard.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。角色坐在室内书桌前，先举起单筒望远镜观察，随后放下望远镜，双手交握放在桌上，接着松开双手，最后抬起一只手挠了挠胡子。"
+      }
+    },
+    {
+      "case_id": "character/033",
+      "task_id": "character",
+      "sample_id": "033",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/033/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. The girl walks across a stone bridge with her arms folded. A giant fish suddenly leaps from the pond behind her and splashes water into the air, while she continues walking toward the right.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。女孩抱着手臂在石桥上行走，背景的水池中突然跃出一条巨大的鱼并溅起水花，女孩继续向右走。"
+      }
+    },
+    {
+      "case_id": "character/034",
+      "task_id": "character",
+      "sample_id": "034",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/034/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. A woman enters a traditional room from the right, stops, turns around, and faces a man in white who is standing on the right side of the room.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。女子从右侧走入古朴的房间，停下脚步并转身，与右侧站立的白衣男子相对而视。"
+      }
+    },
+    {
+      "case_id": "character/035",
+      "task_id": "character",
+      "sample_id": "035",
+      "category": "Multi-view",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/035/reference_image_01.png"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. The character runs from left to right through a dense forest, with her long hair streaming behind her. Follow her movement as the camera gradually shifts from a side view to a rear three-quarter view. Trees, rocks, and plants fill the background.",
+        "text_cn": "使用参考图中的角色生成一段视频，保持人物身份与面部特征和参考图一致。角色在茂密的森林中从左向右奔跑，镜头跟随角色移动，视角从侧面逐渐转向侧后方，角色的长发在奔跑中向后飘动。背景有树木、岩石和植物。"
+      }
+    },
+    {
+      "case_id": "character/036",
+      "task_id": "character",
+      "sample_id": "036",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/036/reference_image_01.png"
+        ],
+        "text_en": "Use the leftmost character from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. Dress the protagonist in a traditional outfit featuring a white top and a pink and purple skirt, tied with a blue sash, along with an elaborate gold headpiece with tassels and a necklace with a gold pendant. At the beginning of the video, the protagonist is kneeling on a patterned carpet indoors, looking down. Then, the protagonist raises the head with a solemn expression and reaches out with both hands to receive a yellow wrapped object handed by someone off-screen from the top right. Behind the protagonist, another person wearing a pink outfit can be seen kneeling on the floor. The camera captures the protagonist mainly in a medium close-up shot, with slight following movements as the protagonist moves.",
+        "text_cn": "使用参考图中最左侧的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。将角色换上一套白色与粉紫色相间的传统服饰，腰间系着蓝色腰带，头戴华丽的金色流苏发饰，脖子上戴着带有金色吊坠的项链。视频开始时，主角跪在铺着花纹地毯的室内地上，低着头。接着，主角抬起头，神情庄重，伸出双手去接画面右上方另一个人递过来的一个黄色包裹。在主角身后，可见另一位穿着粉色衣服的人也跪在地上。镜头主要以中近景拍摄主角，随着主角的动作有轻微的跟随。"
+      }
+    },
+    {
+      "case_id": "character/037",
+      "task_id": "character",
+      "sample_id": "037",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/037/reference_image_01.png"
+        ],
+        "text_en": "Use the only character wearing a white headwrap from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. Change the character's outfit to a light-colored V-neck wrap dress with subtle floral patterns and short puffed sleeves. In a dimly lit room, the protagonist stands in the center of the frame with both arms crossed over the chest. In the background, an out-of-focus man stands near a wooden cabinet with a lamp on it. The protagonist initially looks to the left side of the frame with a serious expression, then turns the head back to the front and begins to speak. The camera is a static medium shot.",
+        "text_cn": "使用参考图中唯一戴白色头巾的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。将角色换上带有碎花图案的浅色泡泡短袖V领裹身裙。在一个昏暗的房间里，主角站在画面中央，双臂交叉在胸前。背景中有一个模糊的男人站在一个木制柜子旁，柜子上放着一盏台灯。主角起初向画面左侧看去，表情严肃，随后将头转回正前方并开口说话。镜头为中景，保持静止。"
+      }
+    },
+    {
+      "case_id": "character/038",
+      "task_id": "character",
+      "sample_id": "038",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/038/reference_image_01.png"
+        ],
+        "text_en": "Use the only character wearing a red jacket from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. Change the character's outfit to a colorful horizontally striped short-sleeved Polo shirt with a red collar, style the hair into two braided buns, and add a colorful watch on the left wrist. This is a close-up shot in an indoor setting. On the right side of the frame, a secondary character wearing a light yellow shirt and a brown vest rests the left hand on the protagonist's left shoulder, looking at the protagonist with a smile. The protagonist keeps the head down with a shy smile, then raises the left hand to rub the left eye. The background is a blurred room with a window.",
+        "text_cn": "使用参考图中唯一穿红色外套的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。将角色换上带有红色领子的彩色横条纹短袖Polo衫，发型改为盘起来的双辫，左手腕戴着一块彩色手表。这是一个室内场景的近景镜头。画面右侧有一位穿着浅黄色衬衫和棕色马甲的次要角色，将左手搭在主角的左肩上，微笑着注视主角。主角低着头露出羞涩的微笑，随后抬起左手揉了揉左眼。背景是模糊的带有窗户的房间。"
+      }
+    },
+    {
+      "case_id": "character/039",
+      "task_id": "character",
+      "sample_id": "039",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/039/reference_image_01.png"
+        ],
+        "text_en": "Use the second character from the right from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. Change the character's outfit to a black ethnic-style robe adorned with numerous round silver ornaments, colorful embroidered lace along the collar and front placket, and a colorful woven belt around the waist. The character's hairstyle is changed to long black hair, wearing a silver beaded forehead ornament with thin braids on the sides, and the eyes are red. The background of the video is a blurred forest at night. The protagonist stands in the center of the frame with a solemn and slightly sorrowful expression, lips slightly parted as if speaking. The camera maintains a medium shot, and the frame is relatively static, mainly capturing the protagonist's subtle facial expressions.",
+        "text_cn": "使用参考图中右起第二个角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。将角色换上一件黑色的民族风长袍，长袍上点缀着大量银色圆形装饰，领口和门襟有彩色刺绣花边，腰间系着彩色编织腰带。角色的发型变为黑色长发，额头佩戴银色珠串额饰，两侧有细辫子，眼睛呈现红色。视频背景是夜晚模糊的树林。主角站在画面中央，表情凝重且略带忧伤，嘴唇微启，似乎在诉说。镜头保持中景，画面相对静止，主要捕捉主角细腻的面部神态。"
+      }
+    },
+    {
+      "case_id": "character/040",
+      "task_id": "character",
+      "sample_id": "040",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/040/reference_image_01.png"
+        ],
+        "text_en": "Use the second character from the left from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. Change the character's outfit to a dark pinstripe suit, a black shirt, a blue and yellow striped tie, and have the character wear gold-rimmed glasses, a tie clip, a cross brooch, and a plaid pocket square. The video background is a bright, modern indoor space with large glass windows. On the right side of the frame, there is a secondary character wearing a black sequined slip dress, whose arm is linked through the protagonist's left arm. The protagonist initially looks slightly down and to the left, then turns the head further to the left, looking off-camera. The camera remains static, presenting a medium close-up of the protagonist.",
+        "text_cn": "使用参考图中左起第二个角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。将角色换上深色细条纹西装套装、黑色衬衫、蓝黄条纹领带，并佩戴金丝眼镜、领带夹、十字架胸针和格纹口袋巾。视频背景是一个明亮的现代室内空间，有大面积的玻璃窗。画面右侧有一位身穿黑色亮片吊带裙的次要角色，该次要角色的手臂挽着主角的左臂。主角起初微微低头向左侧看，随后将头进一步转向左侧，目光看向画外。镜头保持静止，呈现主角的半身近景。"
+      }
+    },
+    {
+      "case_id": "character/041",
+      "task_id": "character",
+      "sample_id": "041",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/041/reference_image_01.png"
+        ],
+        "text_en": "Use the only character wearing a red headwrap from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. The video starts with a close-up side shot of the protagonist shown with a toothpick in the mouth and appears to be speaking, before raising a massive golden weapon. The camera then cuts to a rear view as the protagonist swings the weapon, with red light visual effects appearing around the protagonist. Finally, a low-angle shot captures the protagonist from behind, holding a giant golden rifle single-handedly and pointing it to the right, wearing red trousers. The background is a spacious stone plaza with other figures in the distance.",
+        "text_cn": "使用参考图中唯一戴红色头巾的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。视频开始时，镜头从侧面近景拍摄主角，嘴里叼着牙签，似乎在说话，随后举起一把巨大的金色武器。接着，镜头切换到主角背后，主角挥动武器，周围出现红色的光影特效。最后，镜头从低角度仰拍主角的背影，主角单手端着一把巨大的金色长枪指向右侧，下半身穿着红色长裤。背景是一个宽阔的石板广场，远处有其他人物。"
+      }
+    },
+    {
+      "case_id": "character/042",
+      "task_id": "character",
+      "sample_id": "042",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/042/reference_image_01.png"
+        ],
+        "text_en": "Use the only blond-haired character from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. In an indoor doorway, there are tiles with a pineapple pattern on the left wall and a clock above the door. The protagonist stands in the open doorway, facing the camera, with a man in a dark suit standing in front, back to the camera. The protagonist looks at the man in front, mouth slightly open while speaking, with slight head movements. The camera remains static in a medium shot.",
+        "text_cn": "使用参考图中唯一金发的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。在一个室内门口，左侧墙上有菠萝图案瓷砖，门上方有时钟。主角站在敞开的门口，正对着镜头，面前站着一个背对镜头的深色西装男子。主角看着面前的男子，嘴巴微张正在说话，头部有轻微的晃动。镜头保持静止，中景拍摄。"
+      }
+    },
+    {
+      "case_id": "character/043",
+      "task_id": "character",
+      "sample_id": "043",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/043/reference_image_01.png"
+        ],
+        "text_en": "Use the character in the center from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. In a dimly lit scene with giant stone statues and a row of lit candles in the background, the protagonist walks from left to right. Then, the protagonist stops, turns to face the camera, and extends the left hand in a presenting gesture. Finally, the protagonist fully turns around and stands facing the camera.",
+        "text_cn": "使用参考图中正中间的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。在一个昏暗的、背景有巨大石雕人像和一排点燃蜡烛的场景中，主角从左向右走。随后，主角停下脚步，转身面向镜头，并伸出左手做展示动作。最后，主角完全转过身，面向镜头站立。"
+      }
+    },
+    {
+      "case_id": "character/044",
+      "task_id": "character",
+      "sample_id": "044",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/044/reference_image_01.png"
+        ],
+        "text_en": "Use the only character wearing glasses from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. In a dimly lit dining room, the protagonist sits at a dining table in a high-backed chair, the back of which is pierced with various swords, knives, and arrows. A tall, thin secondary character places a plate of meat on the table in front of the protagonist. The protagonist looks at the plate, then reaches back with the right hand and pulls a large knife from the back of the chair. Next, the protagonist holds the large knife in the left hand and a fork in the right hand, preparing to cut the meat on the plate. Fixed camera, medium shot.",
+        "text_cn": "使用参考图中唯一戴眼镜的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。在一个昏暗的餐厅里，主角坐在餐桌前的一张高背椅上，椅子背上插满了各种刀剑和箭。一个高瘦的次要角色端着一盘肉放在主角面前的桌子上。主角看着盘子，然后右手向后伸，从椅子背上拔出一把大刀。接着，主角左手握着大刀，右手拿着叉子，准备切盘子里的肉。固定镜头，中景。"
+      }
+    },
+    {
+      "case_id": "character/045",
+      "task_id": "character",
+      "sample_id": "045",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/045/reference_image_01.png"
+        ],
+        "text_en": "Use the rightmost character from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. The protagonist stands indoors in front of a window, holding a clipboard and a pen. The character is talking to someone whose back is to the camera, with a serious expression, nodding slightly while speaking, and then looking down. The background is a window with blinds, through which buildings and trees can be seen. The video is a medium shot.",
+        "text_cn": "使用参考图中最右侧的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。主角站在室内的窗前，手里拿着一个写字板和一支笔。主角正与一个背对镜头的人交谈，表情严肃，说话时微微点头，随后视线向下看。背景是带有百叶窗的窗户，透过窗户可以看到外面的建筑和树木。镜头为中景。"
+      }
+    },
+    {
+      "case_id": "character/046",
+      "task_id": "character",
+      "sample_id": "046",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/046/reference_image_01.png"
+        ],
+        "text_en": "Use the only character holding a blue folder from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. The protagonist is in a hospital room, sitting next to a hospital bed. The character is talking to someone partially visible in the bottom right corner of the frame, with a concerned and reassuring expression. The side rails of the bed, beige curtains, and a white water pitcher are visible in the background. The shot is a medium close-up with a slight over-the-shoulder perspective, and the camera remains static.",
+        "text_cn": "使用参考图中唯一手持蓝色文件夹的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。主角身处医院病房内，坐在病床旁。主角面向画面右下角部分出镜的人交谈，表情关切且带有安慰的意味。背景中可见病床的护栏、米色窗帘和白色水壶。镜头为中近景，采用略带过肩的视角，画面保持静止。"
+      }
+    },
+    {
+      "case_id": "character/047",
+      "task_id": "character",
+      "sample_id": "047",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/047/reference_image_01.png"
+        ],
+        "text_en": "Use the only character wearing a gold robe from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. The protagonist stands behind a table covered with a yellow patterned cloth, on which several thread-bound books are stacked. The background is a dark wooden screen decorated with gold lotus patterns. The protagonist has a serious expression and is speaking, with the head slightly turning and nodding to the rhythm of the speech. The camera is in a medium shot and remains static.",
+        "text_cn": "使用参考图中唯一穿金色长袍的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。主角站在一张铺着黄色花纹桌布的桌子后方，桌上叠放着几本线装书。背景是一扇深色木制屏风，上面装饰着金色的莲花图案。主角面容严肃，正在开口说话，头部伴随说话的节奏微微转动和点动。镜头为中景，机位固定。"
+      }
+    },
+    {
+      "case_id": "character/048",
+      "task_id": "character",
+      "sample_id": "048",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/048/reference_image_01.png"
+        ],
+        "text_en": "Use the only seated character from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. The protagonist stands behind a wooden bench in a courtroom, with a serious expression, looking straight ahead and remaining still. In the out-of-focus foreground, people walk past from right to left across the frame. The camera remains static.",
+        "text_cn": "使用参考图中唯一坐着的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。主角站在法庭的木制审判台后方，表情严肃，目光直视前方且保持静止。在画面前景处，有失焦的人物依次从右向左走过画面。镜头保持固定。"
+      }
+    },
+    {
+      "case_id": "character/049",
+      "task_id": "character",
+      "sample_id": "049",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/049/reference_image_01.png"
+        ],
+        "text_en": "Use the only character with short hair from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. The protagonist stands in the center of a spacious and bright room, with hands folded in front. The walls of the room are light yellow with white wainscoting on the lower half, and several gold-framed paintings hang on the walls. Behind the protagonist is a large window letting in bright light. The protagonist has a slightly surprised and blank expression, staring straight ahead. The camera slowly pushes in on the protagonist.",
+        "text_cn": "使用参考图中唯一留短发的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。主角站在一个宽敞明亮的房间中央，双手交叠放在身前。房间墙壁呈浅黄色，下半部分有白色护墙板，墙上挂着几幅镶金边的画作，主角身后有一扇大窗户透进明亮的光线。主角表情略显惊讶和呆滞，注视着前方。镜头缓慢向主角推进。"
+      }
+    },
+    {
+      "case_id": "character/050",
+      "task_id": "character",
+      "sample_id": "050",
+      "category": "attribute-grounding",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/050/reference_image_01.png"
+        ],
+        "text_en": "Use the only character holding a yellow book from the reference image as the protagonist, keeping the protagonist's identity, facial features, and recognizable characteristics consistent. The protagonist is sitting at a counter in a restaurant, looking somewhat reluctant. Behind the counter stands a chef wearing a black uniform and a black chef's hat. The chef talks to the protagonist while using a wooden spoon to scoop some food from a black bowl on the counter. Then, the chef brings the wooden spoon to the protagonist's mouth for the protagonist to taste, placing the chef's other hand under the spoon to catch any drips. The protagonist turns the head to look at the offered spoon. There are also two bowls of rice and some side dishes on the counter. The camera remains in a static medium shot.",
+        "text_cn": "使用参考图中唯一手持黄色书本的角色作为主角，并保持主角的身份、面部特征与可辨识特征一致。主角正坐在一家餐厅的吧台前，表情显得有些不情愿。吧台后站着一位身穿黑色厨师服、戴着黑色厨师帽的厨师。厨师一边对主角说话，一边用木勺从吧台上的黑碗里舀起一勺食物。接着，厨师将木勺递到主角嘴边让主角品尝，厨师用另一只手垫在勺子下方防止滴漏，主角转头看着递过来的勺子。吧台上还放着两碗米饭和一些小菜。镜头保持固定的中景。"
+      }
+    },
+    {
+      "case_id": "character/051",
+      "task_id": "character",
+      "sample_id": "051",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/051/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Customize the character with a gray traditional Chinese skullcap decorated with a jade ornament, a dark robe, and a vest embroidered with gold patterns. In a softly blurred interior with wooden bookshelves, books, and a cylindrical holder containing scrolls, the character speaks with expressive mouth and eyebrow movements, frowns slightly, and makes small head motions. Use a fixed close-up.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。将角色的装扮更换为带玉石装饰的灰色中式小帽、深色长袍和带金色花纹的马甲。背景为轻微虚化的室内，可见木制书架、书籍和装有画卷的圆筒。角色持续说话，嘴部和眉眼表情丰富，时而微微皱眉，并伴有小幅度的头部动作。采用固定近景。"
+      }
+    },
+    {
+      "case_id": "character/052",
+      "task_id": "character",
+      "sample_id": "052",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/052/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Customize the character with a purple sequined top with voluminous red sleeves, an elaborate wide black headdress decorated with silver ornaments, and a red beaded necklace. Indoors, the character lowers the gaze toward one side, then raises the eyes slightly while maintaining a worried, contemplative expression. Keep shelves and porcelain jars softly blurred in the background. Use a fixed medium close-up.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。将角色的装扮更换为带红色蓬袖的紫色亮片上衣、饰有银色配件的宽大黑色华丽头饰和红珠项链。室内场景中，角色先低头望向一侧，随后略微抬眼，始终保持忧虑而沉思的神情。背景中的架子和瓷罐轻微虚化。采用固定中近景。"
+      }
+    },
+    {
+      "case_id": "character/053",
+      "task_id": "character",
+      "sample_id": "053",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/053/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Customize the character with an ornate gold crown set with red and blue gemstones, red-and-blue beaded drop earrings, a colorful beaded necklace with silver ornaments, and a red traditional costume with intricate gold embroidery and sheer black sleeves. Seat the character in the center against a white wall decorated with a pink lotus motif. The character initially looks down toward one side, then raises the gaze to face forward and begins speaking with a serious expression. Keep the camera static in a medium close-up.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。将角色的装扮更换为镶嵌红蓝宝石的华丽金色发冠、红蓝珠串耳环、带银色饰件的彩色珠串项链，以及带精美金色刺绣和黑色薄纱衣袖的红色传统服装。角色端坐在画面中央，背景为带粉色莲花装饰的白墙。角色起初低头望向一侧，随后抬眼直视前方，以严肃神情开口说话。镜头保持固定中近景。"
+      }
+    },
+    {
+      "case_id": "character/054",
+      "task_id": "character",
+      "sample_id": "054",
+      "category": "Customized",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/character/references/054/reference_image_01.jpg"
+        ],
+        "text_en": "Generate a video featuring the character from the reference image, keeping the character's identity and recognizable facial features consistent with the reference. Restyle the character with a high ponytail and straight bangs, a white turtleneck sweater under a blue-and-white houndstooth blazer, and long tassel earrings. In a close-up, place the main character on the right side of the frame, speaking naturally to a person on the left whose back of the head and shoulder occupy the foreground. Keep the outdoor background softly blurred.",
+        "text_cn": "使用参考图中的角色生成一段视频，确保主体身份及可辨识面部特征与参考图一致。将角色的发型改为带齐刘海的高马尾，换上白色高领毛衣和蓝白相间的千鸟格西装外套，并佩戴长款流苏耳环。采用近景，角色位于画面右侧，自然地与左侧人物交谈；对方只在前景露出后脑和部分肩膀。背景为轻微虚化的户外环境。"
+      }
+    }
+  ]
+}

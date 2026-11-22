@@ -1,0 +1,1183 @@
+{
+  "task_family": "Motion",
+  "subtask": "Action reference",
+  "path_base": "task_assets",
+  "sample_count": 47,
+  "samples": [
+    {
+      "case_id": "action_reference/001",
+      "task_id": "action_reference",
+      "sample_id": "001",
+      "category": "行走位移",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/001/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a corridor of desolate ruins, a hooded medieval monk, dust-suffused amber light.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在荒废的遗迹长廊中，一位披着斗篷的中世纪修士置身于弥漫的昏黄尘光中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/002",
+      "task_id": "action_reference",
+      "sample_id": "002",
+      "category": "行走位移",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/002/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a dim convent corridor, a young nun, gentle sacred light atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在光线昏黄的修道院走廊里，一位年轻修女沐浴在柔和的圣光中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/003",
+      "task_id": "action_reference",
+      "sample_id": "003",
+      "category": "行走位移",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/003/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Blue-moonlit sky-island garden path, gauze-clad winged elves and a robed priestess, fragrant blooms.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在蓝色月光照耀的云端岛屿花园小径上，一对身披薄纱的翼族恋人与一位长袍祭司置身于浓郁的花香中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/004",
+      "task_id": "action_reference",
+      "sample_id": "004",
+      "category": "上肢操作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/004/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: At an ice cave mouth, two fluffy young yetis with pointed teeth, icy cool ambience.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在冰洞穴入口处，两只毛茸茸的雪怪幼崽露出尖牙，周围笼罩着冰蓝色的冷调光线。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/005",
+      "task_id": "action_reference",
+      "sample_id": "005",
+      "category": "上肢操作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/005/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a hive chamber, a pair of humanoid beetles, dim bioluminescent ambience.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在虫巢般的舱室内，一对人形甲虫置身于昏暗的生物荧光中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/006",
+      "task_id": "action_reference",
+      "sample_id": "006",
+      "category": "上肢操作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/006/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a hive workshop, a giant beetle, dim bioluminescent eerie ambience.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在虫巢般的工坊内，一只巨大的甲虫置身于幽暗的生物荧光中，周围弥漫着诡异的气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/007",
+      "task_id": "action_reference",
+      "sample_id": "007",
+      "category": "日常生活",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/007/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Martian canyon with bare rock strata, a white-suited astronaut, violet skylight.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在火星裂谷裸露的岩层之间，一位身穿白色宇航服的宇航员被紫色天光笼罩。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/008",
+      "task_id": "action_reference",
+      "sample_id": "008",
+      "category": "日常生活",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/008/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a retro American backyard, a housewife wearing a 1950s housedress and a man perform the above-described motion in warm sunlight, creating a nostalgic atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在复古的美式后院里，一位身穿二十世纪五十年代家居裙的家庭主妇和一名男子在温暖阳光中做上述动作，画面洋溢着怀旧气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/009",
+      "task_id": "action_reference",
+      "sample_id": "009",
+      "category": "日常生活",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/009/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Inside a Dunhuang cave, an ancient mural painter performs the above-described motion in dim lantern light, in a serene focused atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在敦煌石窟内，一位古代石窟画师在昏黄灯笼的照耀下做上述动作，氛围宁静。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/010",
+      "task_id": "action_reference",
+      "sample_id": "010",
+      "category": "劳动工作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/010/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Inside a starship cabin, a silver-haired elven girl in a pale blue uniform and a man appear in starlight streaming through the window; the main subject performs the above-described motion.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在星舰船舱内，一位身穿淡蓝色制服的银发精灵少女和一名男子出现在透窗而入的星光中，画面主体做上述动作。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/011",
+      "task_id": "action_reference",
+      "sample_id": "011",
+      "category": "劳动工作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/011/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a dim crystal cavern, a small furry animal is surrounded by prismatic light from the crystal clusters.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在幽暗的水晶洞穴中，一只毛茸茸的小动物被四周晶簇散发的七彩光芒环绕。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/012",
+      "task_id": "action_reference",
+      "sample_id": "012",
+      "category": "劳动工作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/012/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Deep in a dim stone chamber, a white-haired old wizard, amber candlelight, mystic atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在幽暗石屋的深处，一位白发老巫师置身于昏黄烛光中，周围气氛神秘。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/013",
+      "task_id": "action_reference",
+      "sample_id": "013",
+      "category": "儿童玩耍",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/013/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Starlit shallows of a starlight lake, three glowing crystal sprites, dreamy fantasy style.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在星光照耀的湖岸浅滩上，三只发光的水晶精灵置身于梦幻的奇幻景象中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/014",
+      "task_id": "action_reference",
+      "sample_id": "014",
+      "category": "儿童玩耍",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/014/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In an Indian temple garden, Hanuman the monkey god and two small celestial children, bright mythic atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在明亮的印度神庙花园中，猴神哈努曼与两位小仙童置身于充满神话色彩的氛围里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/015",
+      "task_id": "action_reference",
+      "sample_id": "015",
+      "category": "儿童玩耍",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/015/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a twilight fairy-tale forest, Little Red Riding Hood and the Big Bad Wolf, dim dusk mood.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在暮色笼罩的童话森林中，小红帽与大灰狼置身于昏黄柔和的暮光里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/016",
+      "task_id": "action_reference",
+      "sample_id": "016",
+      "category": "儿童玩耍",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/016/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: By a Ming-Qing old-town stone bridge, a wandering female swordsman and a young scholar, dappled sunlight, quaint mood.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在明清古镇的石桥旁，一位江湖女侠与一名蹲坐的小书生置身于斑驳日光下，画面古朴宁静。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/017",
+      "task_id": "action_reference",
+      "sample_id": "017",
+      "category": "宠物动作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/017/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Lava stream shallows, a huge rock-beast in crimson mineral plates, glowing magma all around, fiery fantasy tone.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在熔岩遍布的溪流浅滩上，一只披着赤色矿甲的巨型岩兽置身于橙红色熔浆之间，画面充满火焰般的奇幻气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/018",
+      "task_id": "action_reference",
+      "sample_id": "018",
+      "category": "宠物动作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/018/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a lush bamboo forest, a fluffy red fox cub is bathed in soft natural light, creating a warm and peaceful atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在翠绿的竹林中，一只毛茸茸的红狐狸幼崽沐浴在柔和的自然光里，画面温馨宁静。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/019",
+      "task_id": "action_reference",
+      "sample_id": "019",
+      "category": "宠物动作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/019/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: On a golden African savanna, two lion cubs, warm sunset light and atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在非洲金色草原上，两只小狮子幼崽置身于温暖的夕阳光影中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/020",
+      "task_id": "action_reference",
+      "sample_id": "020",
+      "category": "宠物动作",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/020/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Above a vast deep-blue sea, a silver-scaled dragon, epic fantasy style.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在广阔的深蓝海面上空，一条银鳞巨龙呈现出宏大而奇幻的史诗气势。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/021",
+      "task_id": "action_reference",
+      "sample_id": "021",
+      "category": "精细手指",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/021/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In an ice cavern, a crystalline giant, cold natural light, tranquil atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在冰洞穴中，一位晶莹剔透的水晶巨人置身于冷调自然光下，周围氛围宁静。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/022",
+      "task_id": "action_reference",
+      "sample_id": "022",
+      "category": "精细手指",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/022/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a moonlit forest, a starlight sprite and an ancient treant guardian, mystical tender ambience.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在月光笼罩的森林中，一位星光精灵与一位古老的树人守护者置身于神秘而温柔的氛围里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/023",
+      "task_id": "action_reference",
+      "sample_id": "023",
+      "category": "精细手指",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/023/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a dim classical train cabin, a Republican-era qipao lady and a suited gentleman, warm oil-lamp light, retro atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在昏暗的古典火车包厢内，一位身穿民国旗袍的女子与一位西装绅士置身于暖黄煤油灯下，画面充满复古气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/024",
+      "task_id": "action_reference",
+      "sample_id": "024",
+      "category": "精细手指",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/024/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a brightly lit futuristic maintenance bay beside an inspection table, a silver humanoid robot and a technician in orange coveralls perform the above-described motion, with cool white light reflecting off the robot’s metal shell.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在明亮的未来维修舱检修台旁，一台银白色人形机器人和一名身穿橙色工装的维修员做上述动作，冷白灯光映在机器人的金属外壳上。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/025",
+      "task_id": "action_reference",
+      "sample_id": "025",
+      "category": "精细手指",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/025/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a candle-lit crypt, an undead diviner, dark mystical atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在烛光摇曳的地下墓室中，一位亡灵占卜师置身于幽暗而神秘的氛围里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/026",
+      "task_id": "action_reference",
+      "sample_id": "026",
+      "category": "微表情",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/026/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: At a Republican-era Shanghai bank counter, a young woman in a qipao, warm nostalgic tone.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在民国时期的上海银行柜台前，一位身穿旗袍的年轻女子置身于暖色光线中，画面充满怀旧气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/027",
+      "task_id": "action_reference",
+      "sample_id": "027",
+      "category": "微表情",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/027/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Close-up of an anthropomorphic stone statue with lava tear-trails on its cheeks, somber oppressive tone.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：近景画面中，一尊面颊留有岩浆泪痕的人形石雕置身于昏暗环境里，氛围悲怆而压抑。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/028",
+      "task_id": "action_reference",
+      "sample_id": "028",
+      "category": "微表情",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/028/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Over-the-shoulder near shot of an orc warrior, rugged features, dim heavy atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在近景过肩镜头中，一名五官粗犷的兽人战士置身于昏暗而厚重的氛围里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/029",
+      "task_id": "action_reference",
+      "sample_id": "029",
+      "category": "舞蹈",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/029/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Wide shot of a skeleton knight in a bright living room, worn scuffed armor, relaxed casual home atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在明亮的客厅中，一具铠甲斑驳磨损的骷髅骑士置身于松弛慵懒的居家氛围里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/030",
+      "task_id": "action_reference",
+      "sample_id": "030",
+      "category": "舞蹈",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/030/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a wide shot on a sunlit meadow, a mushroom sprite with a mushroom-cap head, an off-white linen shirt, and brown suspender shorts appears in a warm folk-style setting.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在阳光明媚的草地全景中，一只头顶菌盖、身穿米白色亚麻上衣和棕色背带短裤的蘑菇精灵置身于温暖的民俗风格画面里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/031",
+      "task_id": "action_reference",
+      "sample_id": "031",
+      "category": "舞蹈",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/031/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In an ancient Roman arena, two male gladiators in armor perform the above-described motion amid golden dust in a classical atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在古罗马斗兽场中，两位身穿铠甲的男性角斗士在金色沙尘里做上述动作，画面充满古典气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/032",
+      "task_id": "action_reference",
+      "sample_id": "032",
+      "category": "舞蹈",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/032/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Before Dunhuang murals, a celestial apsara wrapped in flowing ribbons, warm serene fresco atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在敦煌壁画前，一位身缠飘带的飞天仙女置身于暖色光线中，画面宁静而富有壁画质感。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/033",
+      "task_id": "action_reference",
+      "sample_id": "033",
+      "category": "舞蹈",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/033/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a bar at night, a flower fairy wearing a floral crown and a translucent petal-shaped skirt performs the above-described motion amid the mixed glow of neon lights and warm bar lighting.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在夜晚的酒吧里，一位头戴花冠、裙摆如通透花瓣般展开的花仙子在霓虹灯与暖色吧台灯交织的光影中做上述动作。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/034",
+      "task_id": "action_reference",
+      "sample_id": "034",
+      "category": "舞蹈",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/034/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Wide shot of a plush teddy bear, soft fluffy fabric, in a beige minimal room, bright cheerful atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在简洁的米色房间中，一只由柔软绒布制成的毛绒熊玩偶置身于明亮而充满童趣的氛围里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/035",
+      "task_id": "action_reference",
+      "sample_id": "035",
+      "category": "体育竞技",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/035/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: On a starlit stage, Norse thunder god Thor performs the above-described motion using his thunder hammer as the prop, in a cold mythic tone.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在星空舞台上，北欧雷神托尔以雷霆之锤作为动作中的道具做上述动作，置身于充满神话气息的冷调光线中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/036",
+      "task_id": "action_reference",
+      "sample_id": "036",
+      "category": "体育竞技",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/036/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: On an amber forest planet's lawn, a vine-woven sprite, fantasy nature style.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在琥珀色星球的森林草坪上，一位由藤蔓编织而成的少年精灵置身于奇幻的自然景象中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/037",
+      "task_id": "action_reference",
+      "sample_id": "037",
+      "category": "体育竞技",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/037/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Above a vast cloud sea, a crimson swordsman's figure, oriental xianxia style.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在苍茫云海之上，一位红衣侠客置身于充满东方玄幻色彩的仙侠景象中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/038",
+      "task_id": "action_reference",
+      "sample_id": "038",
+      "category": "体育竞技",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/038/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: By a moonlit mirror-still lake, a cloaked star-ranger, cosmic fantasy style.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在月光如洗的镜面湖畔，一位身披斗篷的星际游侠置身于奇幻的星际景象中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/039",
+      "task_id": "action_reference",
+      "sample_id": "039",
+      "category": "体育竞技",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/039/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a medieval castle courtyard, a knight performs the above-described motion in a warm classical atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在中世纪城堡的内院中，一位骑士在暖调古典氛围里做上述动作。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/040",
+      "task_id": "action_reference",
+      "sample_id": "040",
+      "category": "格斗对抗",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/040/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In the Roman Colosseum, two gladiators and a Roman judge, torch-lit tense atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在古罗马斗兽场中，两位角斗士与一位罗马裁判置身于火把光下，周围弥漫着肃杀气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/041",
+      "task_id": "action_reference",
+      "sample_id": "041",
+      "category": "格斗对抗",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/041/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: On a bright starship training deck, a red-helmed duelist with a blue lightsaber and a black-helmed duelist with a red lightsaber perform the above-described motion in a tense atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在明亮的星舰训练甲板上，一名戴红盔、手持蓝色光剑的剑士与一名戴黑盔、手持红色光剑的剑士在紧张氛围中做上述动作。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/042",
+      "task_id": "action_reference",
+      "sample_id": "042",
+      "category": "格斗对抗",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/042/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a Ming-dynasty martial hall, two kungfu masters, dim candlelight, tense atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在明代演武场内，两位武林高手置身于昏黄烛光中，周围弥漫着肃杀气息。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/043",
+      "task_id": "action_reference",
+      "sample_id": "043",
+      "category": "格斗对抗",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/043/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a star-shrine hall, a silver-scaled dragonoid with a longsword and a beast-headed titan with a green-glowing halberd perform the above-described motion in a solemn, majestic atmosphere.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在星辉神殿内，一名手持长剑的银鳞龙人与一尊手持绿色光钺戟的兽首巨神做上述动作，画面庄严而威严。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/044",
+      "task_id": "action_reference",
+      "sample_id": "044",
+      "category": "格斗对抗",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/044/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: Inside a brightly lit modern mixed-martial-arts gym, two young men in black-and-white training gear perform the above-described motion on a padded ring surrounded by metal barriers and an electronic timer display.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在灯光明亮的现代综合格斗训练馆内，两名身穿黑白运动训练服的年轻男子在软垫擂台上做上述动作，周围设有金属护栏和电子计时屏。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/045",
+      "task_id": "action_reference",
+      "sample_id": "045",
+      "category": "杂技特技",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/045/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: On a black stone platform in a temple plaza, a bronze warrior statue, solemn classical sculpture style.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在神殿广场的黑色高台上，一尊青铜战士石像呈现出庄严的古典雕塑质感。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/046",
+      "task_id": "action_reference",
+      "sample_id": "046",
+      "category": "杂技特技",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/046/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a dim sanctum, a robed priest and a blonde green-gowned fairy, mysterious arcane style.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在幽暗的神殿内，一位黑袍祭司与一名身穿绿裙的金发女精灵置身于神秘幽深的氛围里。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "action_reference/047",
+      "task_id": "action_reference",
+      "sample_id": "047",
+      "category": "杂技特技",
+      "modalities": [
+        "video",
+        "text"
+      ],
+      "inputs": {
+        "video": [
+          "motion/action_reference/references/047/ref_1.mp4"
+        ],
+        "text_en": "Strictly reproduce the subject's exact motion from the reference video, including action order, body poses, limb trajectories, range, speed, and rhythm. Do not merely generate an action with the same meaning or category, and do not improvise. Do not reproduce any subtitles, channel logos, or watermarks from the reference video in the output. Generate a video depicting the following: In a dim water pool, a silver-robed moonlight priestess and four blue-scaled mermen, mystic underwater stage style.",
+        "text_cn": "请严格复现参考视频中主体的具体动作，包括动作顺序、身体姿态、肢体轨迹、动作幅度、速度与节奏；不得仅生成语义或类别相同的动作，也不得自行改编。生成结果中不得出现参考视频里的字幕、台标或水印。请生成一段呈现以下内容的视频：在幽暗的水池中，一位银袍月光祭司与四位蓝鳞鲛人置身于幽深玄妙的水下舞台景象中。",
+        "reference_mapping": [
+          {
+            "ref_index": 1,
+            "type": "motion_video",
+            "subject_en": "action reference video",
+            "role_en": "serve as the action reference for the video—the subject's actions must be reproduced exactly from Reference Video 1"
+          }
+        ]
+      }
+    }
+  ]
+}

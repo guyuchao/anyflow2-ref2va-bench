@@ -1,0 +1,569 @@
+{
+  "task_family": "Content",
+  "subtask": "Object reference",
+  "path_base": "task_assets",
+  "sample_count": 33,
+  "samples": [
+    {
+      "case_id": "object/001",
+      "task_id": "object",
+      "sample_id": "001",
+      "category": "Pattern",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/001/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the pattern on the Chinese tunic in the image, generate a realistic video: In a close-up, a scarf printed with this pattern is draped over a wooden coat rack. A gentle breeze makes the scarf flutter. A hand reaches in, picks up the scarf, and shakes it out in the air, with sunlight casting shadows on the patterned fabric folds.",
+        "text_cn": "参考图中中式长衫上的图案，生成一段写实风格的视频：特写镜头下，一条印有该图案的围巾搭在木制衣帽架上。微风吹过，围巾轻轻飘动。一只手伸入画面，将围巾拿起并在空中抖开，阳光洒在带有图案的布料褶皱上。"
+      }
+    },
+    {
+      "case_id": "object/002",
+      "task_id": "object",
+      "sample_id": "002",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/002/reference_image_01.jpg"
+        ],
+        "text_en": "The object in the reference image, generate a realistic style video: keep the object's features consistent with the reference image. The main character is wearing a camouflage uniform and the object on their head, holding a silver smartphone to their right ear with their right hand to make a call. The character initially smiles and listens, then speaks attentively with natural eye movements. The background is a blurred bright outdoor environment, close-up shot.",
+        "text_cn": "参考图中的物品，生成一段写实风格的视频：保持物品特征和参考图一致。主角身穿迷彩军装，头戴该物品，右手举着一部银色智能手机贴在右耳处通话。主角最初微笑倾听，随后神情专注地开口说话，视线自然移动。背景为虚化的明亮户外环境，近景特写镜头。"
+      }
+    },
+    {
+      "case_id": "object/003",
+      "task_id": "object",
+      "sample_id": "003",
+      "category": "Pattern",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/003/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the sofa pattern in the image, generate an epic-style video: A low-angle shot of a soldier on an ancient castle's stone tower, vigorously waving a flag featuring this pattern. Dark storm clouds roll in the background as strong winds whip the flag violently. The camera slowly zooms in, highlighting the soldier's dynamic struggle against the gale.",
+        "text_cn": "参考图中的沙发图案，生成一段史诗风格的视频：低角度仰拍，一名士兵在古老城堡的石头塔楼上，用力挥舞着一面带有该图案的旗帜。背景中乌云翻滚，狂风呼啸，旗帜在阴沉天空下猛烈翻飞。镜头缓慢拉近，展现士兵与狂风的对抗动态。"
+      }
+    },
+    {
+      "case_id": "object/004",
+      "task_id": "object",
+      "sample_id": "004",
+      "category": "Pattern",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/004/reference_image_01.jpg"
+        ],
+        "text_en": "Reference the fabric pattern in the image to generate a realistic video: In a bustling farmers market, a tote bag printed with this pattern is placed on a wooden stall. A hand reaches in and lifts the bag by its handles. The bag sways slightly against a blurred background of crowds and fruits, with the camera panning up slightly.",
+        "text_cn": "参考图中的布料图案，生成一段写实风格的视频：在熙熙攘攘的农贸市场里，一个印有该图案的手提袋被放在木质摊位上。一只手伸进画面，握住提手将其稳稳提起。袋身微微晃动，背景是模糊的人群和水果，镜头轻微上移。"
+      }
+    },
+    {
+      "case_id": "object/005",
+      "task_id": "object",
+      "sample_id": "005",
+      "category": "Pattern",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/005/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the children's drawing pattern in the image, generate a realistic video: A close-up of a mug featuring this exact pattern resting on a wooden desk. Sunlight filters through the blinds. A hand reaches into the frame, gently grasps the mug's handle, and lifts it up as the background gradually blurs.",
+        "text_cn": "参考图中的儿童画图案，生成一段写实风格的视频：特写镜头展示一个放在木制办公桌上的马克杯，杯身上印着该图案。阳光透过百叶窗洒在桌面上。一只手伸入画面，轻轻握住马克杯的把手并将其端起，背景逐渐模糊。"
+      }
+    },
+    {
+      "case_id": "object/006",
+      "task_id": "object",
+      "sample_id": "006",
+      "category": "Material",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/006/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the object material in the provided image, generate a realistic style video: A mailbox made of this material stands in a gloomy, dilapidated outdoor courtyard during a rainstorm. A person approaches the mailbox and reaches out to open its door. The background features muddy ground and scattered debris, with visible raindrops. The camera smoothly and slowly records this interaction.",
+        "text_cn": "参考图中的物体材质，生成一段写实风格的视频：在阴郁破败、下着雨的户外庭院中，立着一个由该材质制成的信箱。一个人走近信箱，伸手打开信箱的门。背景是泥泞的地面和散落的杂物，雨丝清晰可见。"
+      }
+    },
+    {
+      "case_id": "object/007",
+      "task_id": "object",
+      "sample_id": "007",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/007/reference_image_01.jpg"
+        ],
+        "text_en": "The item in the reference image, generate a realistic video: keep the item's features consistent with the reference image. A young woman with dark brown curly hair and exquisite makeup is wearing the item and jewelry. She sits on an indoor sofa, with her hands folded on her lap holding a small white handbag, talking naturally. The background is a blurred red and white wall, with bright and soft lighting. Fixed camera, medium shot.",
+        "text_cn": "参考图中的物品，生成一段写实风格的视频：保持物品特征和参考图一致。一位年轻女性留着深棕色卷发，妆容精致，身穿该物品并佩戴首饰。她坐在室内沙发上，双手交叠放在腿上，手中拿着一个白色小手包，正在自然地说话。背景为模糊的红白墙面，光线明亮柔和。固定镜头，中景构图。"
+      }
+    },
+    {
+      "case_id": "object/008",
+      "task_id": "object",
+      "sample_id": "008",
+      "category": "Pattern",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/008/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the pattern in the image, generate a realistic video: On a grassy field, a child is holding a large kite printed with this pattern. A gust of wind blows, the child lets go, and the kite shoots up into the clear blue sky. The camera tilts up, tracking the kite soaring among the clouds. The taut string vibrates in the wind, and sunlight illuminates the pattern on the kite.",
+        "text_cn": "参考图中的图案，生成一段写实风格的视频：草地上，一个小孩正拿着一只印有该图案的大风筝。一阵风吹来，小孩松开手，风筝直冲入蔚蓝的天空。镜头仰拍，追踪风筝在云层中盘旋翻飞，紧绷的风筝线在风中震颤。"
+      }
+    },
+    {
+      "case_id": "object/009",
+      "task_id": "object",
+      "sample_id": "009",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/009/reference_image_01.jpg"
+        ],
+        "text_en": "Classical realistic style video. Keep the object's features consistent with the reference image. In a softly lit room by a window, a female character emerges from behind the object, slowly walking to its front. Her expression shifts from a gentle smile to a focused, affectionate gaze, leaning forward to look closely. The camera cuts between the character and the object, with slight pan, tilt, and zoom movements. Quiet and nostalgic atmosphere.",
+        "text_cn": "参考图中的物体，生成一段古典写实风格的视频：保持物体特征和参考图一致。在光线柔和的室内窗边，一位女性角色从该物体背后出现，缓缓走向该物体正面，神情由微笑转为专注深情，身体前倾凝视。镜头在人物与物体间切换，伴随轻微推拉摇移，氛围静谧怀旧。"
+      }
+    },
+    {
+      "case_id": "object/010",
+      "task_id": "object",
+      "sample_id": "010",
+      "category": "Material",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/010/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the object material in the reference image, generate a realistic style video: In a campsite, a cup made of this material stands quietly on a wooden picnic table. Slow camera push-in. A gloved hand reaches into the frame, firmly grasps the cup, and lifts it up. A thick plume of steam rises from the cup and dissipates in the crisp air.",
+        "text_cn": "参考图中的物体材质，生成一段写实风格的视频：露营地中，一个由该材质制成的杯子静静立在木质野餐桌上。镜头缓慢推进，一只戴着手套的手伸入画面，稳稳握住杯子并将其端起，一股浓郁的热气从杯中升腾并在清冷的空气中消散。"
+      }
+    },
+    {
+      "case_id": "object/011",
+      "task_id": "object",
+      "sample_id": "011",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/011/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the pair of ornaments mounted on the left and right sides of the hairstyle in the reference image; ignore the hairstyle and all other accessories. Generate a realistic video of a dark solid-wood vanity with two narrow drawers, each using one referenced ornament as its pull while keeping the selected parts' appearance and structure consistent with the reference. In dim warm light, a hand gently grips the pull on the right drawer and slowly opens it, revealing a dark red velvet interior. Use a close shot with a subtle forward camera push.",
+        "text_cn": "只参考图中安装在发髻左右两侧的一对饰品，忽略发型及其他所有饰品。生成一段写实视频：一张深色实木梳妆台设有两个并排的窄抽屉，每个抽屉各使用一个参考饰品作为拉手，并保持所选局部的外观与结构和参考图一致。昏暗暖光下，一只手轻轻握住右侧抽屉的拉手并缓慢拉开抽屉，露出暗红色天鹅绒内衬。采用近景拍摄，镜头随动作轻微向前推进。"
+      }
+    },
+    {
+      "case_id": "object/012",
+      "task_id": "object",
+      "sample_id": "012",
+      "category": "Material",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/012/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the material of the object in the reference image, generate a realistic style video: A hand picks up the handset of a vintage telephone made of this material from the table and brings it to the ear. Sunlight reflects off the glossy body. Close-up shot following the hand's motion slightly upward.",
+        "text_cn": "参考图中的物体材质，生成一段写实风格的视频：一只手拿起桌上一部由该材质制成的复古电话的听筒并贴近耳边，镜头特写并跟随手部动作微微上移。"
+      }
+    },
+    {
+      "case_id": "object/013",
+      "task_id": "object",
+      "sample_id": "013",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/013/reference_image_01.jpg"
+        ],
+        "text_en": "The object in the reference image, generate a realistic photography style video: keep the object features consistent with the reference image. A person sits on an outdoor stone bench, hands folded on their lap holding the object, turning their head slightly to look to the side. Blurred park background, fixed camera.",
+        "text_cn": "参考图中的物体，生成一段真实摄影风格的视频：保持物体特征和参考图一致。人物坐在户外石质长椅上，双手交叠放在腿上拿着该物体，头部微微转动看向一侧。背景为模糊的公园环境，镜头固定。"
+      }
+    },
+    {
+      "case_id": "object/014",
+      "task_id": "object",
+      "sample_id": "014",
+      "category": "Pattern",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/014/reference_image_01.jpg"
+        ],
+        "text_en": "Referring to the pattern of the handbag in the reference image, generate a tranquil and warm style video: The camera slowly pans from a low angle, with sunlight streaming through blinds onto a rug in the center of the living room featuring this exact pattern. A white cat is lying on the rug, stretching and rolling over. A foot wearing indoor slippers enters the frame and gently steps on a slightly curled edge of the rug to flatten it.",
+        "text_cn": "参考图中的手提包图案，生成一段宁静温馨风格的视频：镜头从低角度缓缓平移，阳光透过百叶窗洒在客厅中央一张带有该图案的地毯上。一只白猫正趴在地毯上伸懒腰并翻滚。一只穿着居家拖鞋的脚走入画面，轻轻踩平了地毯微微翘起的一角。"
+      }
+    },
+    {
+      "case_id": "object/015",
+      "task_id": "object",
+      "sample_id": "015",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/015/reference_image_01.jpg"
+        ],
+        "text_en": "Realistic filming style, keep the item's features consistent with the reference image. A man wearing the item around his neck, holding a transparent wine glass filled with amber liquid in his right hand. He first shows an expression of surprise and awe, then engages in a conversation. Close-up shot, shallow depth of field, slightly blurred background featuring a staircase with a red carpet and black railings.",
+        "text_cn": "参考图中的物品，生成一段真实拍摄风格的视频：保持物品特征和参考图一致。一名男子颈部佩戴该物品，右手持握一只盛有琥珀色液体的透明高脚酒杯。男子先是面露惊讶与感叹，随后与人交谈。背景为铺有红地毯的楼梯与黑色栏杆，近景拍摄，背景略有虚化。"
+      }
+    },
+    {
+      "case_id": "object/016",
+      "task_id": "object",
+      "sample_id": "016",
+      "category": "Material",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/016/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the material of the object in the image, generate a realistic video: Sunlight streams through the floor-to-ceiling windows of a cozy bedroom, where a bed canopy made of this material gently sways in the morning breeze. A young woman approaches with a smile, reaches out to gently lift the canopy, and looks down at a sleeping orange cat on the duvet below.",
+        "text_cn": "参考图中的物体材质，生成一段写实风格的视频：阳光透过落地窗洒入温馨卧室，一顶由该材质制成的床幔在晨风中轻轻摇曳。一位年轻女子微笑着走近，伸手轻轻掀开床幔，低头看着下方被子上熟睡的橘猫。"
+      }
+    },
+    {
+      "case_id": "object/017",
+      "task_id": "object",
+      "sample_id": "017",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/017/reference_image_01.jpg"
+        ],
+        "text_en": "The object in the reference image, generate a realistic style video: keep the object's features consistent with the reference image. In a medium shot on a bright, blurred outdoor street, a girl on the left is carrying it on her back. She turns sideways, looking and talking to the boy on the right whose back is to the camera. Then, the girl closes her eyes and playfully sticks her tongue out to make a funny face at the boy. The boy on the right is standing with a black backpack.",
+        "text_cn": "参考图中的物品，生成一段真实拍摄风格的视频：保持物品特征和参考图一致。中景镜头下，明亮自然的虚化户外街道上，左侧一名女孩背着它，正侧身看着右侧背对镜头的男孩说话，随后女孩闭上眼睛，调皮地向男孩吐舌头做鬼脸。右侧的男孩背着黑色书包站立。"
+      }
+    },
+    {
+      "case_id": "object/018",
+      "task_id": "object",
+      "sample_id": "018",
+      "category": "Pattern",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/018/reference_image_01.jpg"
+        ],
+        "text_en": "Referencing the pattern of the accessory in the image, generate a realistic video: A close-up of a canvas tote bag printed with this pattern resting on a wooden park bench. The handles sway gently in the breeze as the camera slowly pulls back to reveal trees and dappled sunlight. A hand enters the frame, unzips the bag, and takes out a book, with shifting shadows playing across the bag's surface.",
+        "text_cn": "参考图中的饰品图案，生成一段写实风格的视频：特写镜头下，一个印有该图案的帆布手提袋放在公园木椅上。微风中提手轻摇，镜头缓慢拉远展现树木与斑驳阳光。随后一只手伸入画面，拉开手提袋拉链并拿出一本书，阳光透过树叶洒在包上，光影变幻。"
+      }
+    },
+    {
+      "case_id": "object/019",
+      "task_id": "object",
+      "sample_id": "019",
+      "category": "Material",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/019/reference_image_01.jpg"
+        ],
+        "text_en": "Use the material from the reference image to generate a realistic video. A heavy door made entirely from the reference material stands at the end of a dim stone corridor; its color, surface relief, weathering, and sheen remain consistent with the reference. Flickering wall torches cast moving highlights across the door. A leather-gloved hand enters the frame and slowly pushes the heavy door open. Brilliant golden light spills through the widening gap, revealing fine dust drifting in the beam. Use a medium shot with a subtle forward camera push.",
+        "text_cn": "使用参考图中的材质生成一段写实视频。昏暗的石质走廊尽头矗立着一扇完全由参考材质制成的沉重门扇，其颜色、表面起伏、风化痕迹与光泽均和参考图保持一致。墙上火把闪烁，在门面投下流动的高光。一只戴着皮手套的手伸入画面，缓慢而用力地推开重门；耀眼的金色光线从逐渐扩大的门缝中涌出，细小尘埃在光束里飘动。采用中景构图，镜头轻微向前推进。"
+      }
+    },
+    {
+      "case_id": "object/020",
+      "task_id": "object",
+      "sample_id": "020",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/020/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the ornament at the exact center of the hairstyle in the reference image; ignore the person, hairstyle, and all other ornaments. Generate a classical realistic video. In close-up, a hand slowly opens a carved mahogany jewelry box, revealing the selected ornament alone on a dark red velvet cushion, with its appearance and structure consistent with the reference. Morning sunlight slants through a lattice window and glints across the ornament while the camera gently pushes closer.",
+        "text_cn": "只参考图中发髻正中央的饰品，忽略人物、发型及其他所有饰品。生成一段古典写实视频：特写镜头中，一只手缓缓打开雕花红木首饰盒，盒内深红色天鹅绒软垫上单独放着所选饰品，其外观与结构和参考图保持一致。清晨阳光透过窗棂斜射进来，在饰品表面形成闪动高光，镜头轻微向前推进。"
+      }
+    },
+    {
+      "case_id": "object/021",
+      "task_id": "object",
+      "sample_id": "021",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/021/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the necklace displayed separately below the hairstyle in the reference image. Generate a realistic video in which a person sits on a wooden park bench and carefully wraps the referenced necklace around the crown of a plain wide-brimmed straw hat, keeping the selected necklace consistent with the reference. The person lifts and slowly rotates the finished hat for inspection. A gentle breeze moves the surrounding leaves as dappled sunlight crosses the hat, and the camera gradually pushes in.",
+        "text_cn": "只参考图中发型下方单独展示的项链。生成一段写实视频：一名角色坐在公园木质长椅上，将参考项链仔细缠绕在一顶纯色宽檐草帽的帽冠处，并保持所选项链与参考图一致。完成后，角色举起草帽缓慢转动查看。微风吹动周围树叶，斑驳阳光掠过帽面，镜头逐渐向前推进。"
+      }
+    },
+    {
+      "case_id": "object/022",
+      "task_id": "object",
+      "sample_id": "022",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/022/reference_image_01.jpg"
+        ],
+        "text_en": "At the entrance of a convenience store, a middle-aged man in a dark green short-sleeved Polo shirt is sitting on the steps, wearing it on his left wrist. He is holding a piece of pink paper, initially looking down at it, then looking up at a boy on the right whose back is to the camera. The two appear to be having a conversation.",
+        "text_cn": "参考图中的物体，生成一段视频：在便利店入口处，一位身穿深绿色短袖Polo衫的中年男性坐在台阶上，左手腕佩戴着它，手中拿着粉红色纸张，起初低头查看，随后抬头看向右侧背对镜头的男孩，两人似乎在对话。"
+      }
+    },
+    {
+      "case_id": "object/023",
+      "task_id": "object",
+      "sample_id": "023",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/023/reference_image_01.jpg"
+        ],
+        "text_en": "Cinematic style. Inside the object from the reference image, maintaining its exact features, a man on the right wearing a black suit jacket and a white clerical collar shirt turns his head to gaze at his companion on the left, then turns to look forward and starts speaking. Medium close-up shot.",
+        "text_cn": "参考图中的物品，生成一段电影风格的视频：保持物品特征和参考图一致。在它的内部，右侧身穿黑色西装外套内搭白色牧师领衬衫的男子正侧头凝视左侧的同伴，随后转头向前看并开口说话。镜头采用中近景拍摄。"
+      }
+    },
+    {
+      "case_id": "object/024",
+      "task_id": "object",
+      "sample_id": "024",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/024/reference_image_01.jpg"
+        ],
+        "text_en": "Based on the object in the reference image, generate a realistic style video: keep the object's features consistent with the reference image. Under natural soft outdoor lighting, a young woman wearing a white tweed coat has the brooch pinned to her chest. She has a sad expression, slightly red eyes, and is speaking. Behind her on the left stands a man in a suit with a serious expression. The camera is fixed in a close-up shot.",
+        "text_cn": "参考图中的物体，生成一段写实风格的视频：保持物体特征和参考图一致。室外自然柔和光线下，一位年轻女性身穿白色粗花呢外套，胸前佩戴着该胸针。她神情悲伤，眼眶微红，正在开口说话。身后左侧站着一位神情严肃的西装男性。镜头近景固定拍摄。"
+      }
+    },
+    {
+      "case_id": "object/025",
+      "task_id": "object",
+      "sample_id": "025",
+      "category": "Identity",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/025/reference_image_01.jpg"
+        ],
+        "text_en": "Realistic live-action video. In an indoor clothing store, the main character looks down and takes the object out of a black bag, then looks up and holds it up in front of them with one hand to display it. The object's features remain consistent with the reference image. Static close-up shot, focusing on the character's actions.",
+        "text_cn": "参考图中的物体，生成一段真实拍摄风格的视频：保持物体特征和参考图一致。在室内服装店场景中，主角低头从黑色包袋中取出该物体，随后抬头，单手将其举在身前展示。镜头为近景固定拍摄，聚焦于主角的动作。"
+      }
+    },
+    {
+      "case_id": "object/026",
+      "task_id": "object",
+      "sample_id": "026",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/026/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the pull handle mounted at the center of the travel trunk's front panel in the reference image; ignore the trunk body, lock, and all other fittings. Generate a realistic video of a pale sage-green kitchen cabinet with a wide wooden drawer fitted with the referenced handle, keeping the selected part's appearance, structure, and proportions consistent with the reference. In soft morning light, a hand grips the handle and smoothly pulls the drawer open to reveal neatly arranged cutlery. Use a close shot with a slight downward camera move following the drawer.",
+        "text_cn": "只参考图中旅行箱正面中央的拉手，忽略箱体、锁扣及其他五金件。生成一段写实视频：一组浅鼠尾草绿色的厨房橱柜设有宽木抽屉，抽屉安装参考图中的拉手，并保持所选局部的外观、结构和比例与参考图一致。柔和晨光下，一只手握住拉手，平稳拉开抽屉，露出内部排列整齐的餐具。采用近景拍摄，镜头随抽屉轻微向下移动。"
+      }
+    },
+    {
+      "case_id": "object/027",
+      "task_id": "object",
+      "sample_id": "027",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/027/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the large speaker grille on the upper front of the vintage radio in the reference image; ignore the cabinet, control knobs, and all other parts. Generate a realistic product video of a compact matte-navy portable speaker fitted with the referenced grille as its front panel, keeping the selected part's appearance, structure, and proportions consistent with the reference. A hand places the speaker on a concrete tabletop and presses a small top button; a subtle indicator light turns on as the camera makes a slow three-quarter arc around the product.",
+        "text_cn": "只参考图中复古收音机正面上方的大面积扬声器格栅，忽略机箱、控制旋钮及其他所有部件。生成一段写实产品视频：一台紧凑的哑光深蓝色便携音箱将参考格栅安装为前面板，并保持所选局部的外观、结构和比例与参考图一致。一只手把音箱放在混凝土桌面上并按下顶部小按钮，指示灯随即微微亮起，镜头以三分之四视角围绕产品缓慢弧形移动。"
+      }
+    },
+    {
+      "case_id": "object/028",
+      "task_id": "object",
+      "sample_id": "028",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/028/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the finial at the exact top center of the incense burner's lid in the reference image; ignore the burner body, lid, legs, and all other decoration. Generate a classical realistic video of a dark carved-mahogany jewelry box fitted with the referenced finial as the knob at the center of its lid, keeping the selected part's appearance, structure, and proportions consistent with the reference. In a close shot, a hand gently grips the knob and lifts the hinged lid, revealing a deep red velvet interior with a single ring inside. Warm candlelight moves across the polished wood as the camera subtly pushes forward.",
+        "text_cn": "只参考图中香炉盖顶部正中央的顶饰，忽略香炉主体、盖体、支脚及其他所有装饰。生成一段古典写实视频：一只深色雕花红木首饰盒将参考顶饰安装在盒盖中央作为旋钮，并保持所选局部的外观、结构和比例与参考图一致。近景镜头中，一只手轻轻握住旋钮并掀开铰链盒盖，露出深红色天鹅绒内衬和其中的一枚戒指。温暖烛光在木质表面流动，镜头轻微向前推进。"
+      }
+    },
+    {
+      "case_id": "object/029",
+      "task_id": "object",
+      "sample_id": "029",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/029/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the object worn on the runner's wrist in the reference image; ignore the reference person's identity, appearance, clothing, pose, and scene. Generate a realistic video at the entrance of a convenience store. A middle-aged man in a dark green short-sleeved polo shirt sits on the steps with the selected object on his left wrist, keeping the object's identity and recognizable features consistent with the reference. The man holds a piece of pink paper, initially looks down at it, then looks up toward a boy on the right whose back faces the camera as they appear to converse. Use a static medium shot in natural light.",
+        "text_cn": "只参考图中跑步者手腕上佩戴的物体，忽略参考人物的身份、外貌、服装、姿态和场景。生成一段写实视频：在便利店入口处，一位身穿深绿色短袖Polo衫的中年男性坐在台阶上，左手腕佩戴所选物体，并保持该物体的身份及可辨识特征与参考图一致。该男性手中拿着粉红色纸张，起初低头查看，随后抬头看向右侧背对镜头的男孩，两人似乎正在对话。采用自然光下的固定中景拍摄。"
+      }
+    },
+    {
+      "case_id": "object/030",
+      "task_id": "object",
+      "sample_id": "030",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/030/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the ornament worn on the reference person's left lapel; ignore the reference person's identity, appearance, clothing, and scene. Generate a realistic video in soft natural outdoor light. A young woman wearing a white tweed coat has the selected ornament pinned to the chest, keeping the ornament's identity and recognizable features consistent with the reference. The character looks sad, with slightly red eyes, and is speaking. A serious-looking man in a suit stands behind on the left. Use a static close shot.",
+        "text_cn": "只参考图中人物左侧翻领上佩戴的饰品，忽略参考人物的身份、外貌、服装和场景。生成一段写实视频：室外自然柔和光线下，一位年轻女性身穿白色粗花呢外套，胸前佩戴所选饰品，并保持该饰品的身份及可辨识特征与参考图一致。角色神情悲伤、眼眶微红，正在开口说话；身后左侧站着一位神情严肃的西装男性。镜头采用固定近景拍摄。"
+      }
+    },
+    {
+      "case_id": "object/031",
+      "task_id": "object",
+      "sample_id": "031",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/031/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the hat worn by the elderly man in the reference image; ignore the reference person's identity, appearance, clothing, pose, and scene. Generate a realistic video. The main character wears a camouflage uniform and the selected hat, keeping the hat's identity and recognizable features consistent with the reference. The character holds a silver smartphone to the right ear, initially smiling while listening and then speaking with a focused expression as the gaze moves naturally. Use a close-up shot against a bright, softly blurred outdoor background.",
+        "text_cn": "只参考图中老人头上佩戴的帽子，忽略参考人物的身份、外貌、服装、姿态和场景。生成一段写实风格的视频：主角身穿迷彩军装，头戴所选帽子，并保持该帽子的身份及可辨识特征与参考图一致。主角右手举着一部银色智能手机贴在右耳处通话，最初微笑倾听，随后神情专注地开口说话，视线自然移动。背景为虚化的明亮户外环境，采用近景特写镜头。"
+      }
+    },
+    {
+      "case_id": "object/032",
+      "task_id": "object",
+      "sample_id": "032",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/032/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the dress worn by the dress form in the reference image; ignore the dress form, furnishings, and scene. Generate a realistic video. A young woman with dark brown curly hair and refined makeup wears the selected dress, keeping the dress's identity and recognizable features consistent with the reference. She sits on an indoor sofa, speaking naturally with her hands folded over her lap while holding a small white handbag. The red-and-white wall behind her is softly blurred under bright, gentle light. Use a static medium shot.",
+        "text_cn": "只参考图中人台模特身上穿着的连衣裙，忽略人台、室内陈设和场景。生成一段写实风格的视频：一位年轻女性留着深棕色卷发，妆容精致，身穿所选连衣裙，并保持该连衣裙的身份及可辨识特征与参考图一致。她坐在室内沙发上，双手交叠放在腿上，手中拿着一个白色小手包，正在自然地说话。背景为模糊的红白墙面，光线明亮柔和。采用固定中景构图。"
+      }
+    },
+    {
+      "case_id": "object/033",
+      "task_id": "object",
+      "sample_id": "033",
+      "category": "Part",
+      "modalities": [
+        "image",
+        "text"
+      ],
+      "inputs": {
+        "image": [
+          "content/object/references/033/reference_image_01.jpg"
+        ],
+        "text_en": "Use only the long necklace worn around the elderly person's neck in the reference image; ignore the reference person's identity, appearance, clothing, action, and scene. Generate a realistic live-action video. A young man wears the selected necklace, keeping its identity and recognizable features consistent with the reference. He holds a clear stemmed glass containing an amber liquid in his right hand, first reacting with surprise and admiration and then speaking with someone. Use a close shot with a slightly blurred staircase, red carpet, and black railing in the background.",
+        "text_cn": "只参考图中老人颈部佩戴的长项链，忽略参考人物的身份、外貌、服装、动作和场景。生成一段真实拍摄风格的视频：一名年轻男子颈部佩戴所选项链，并保持该项链的身份及可辨识特征与参考图一致。男子右手持握一只盛有琥珀色液体的透明高脚酒杯，先是面露惊讶与感叹，随后与人交谈。背景为铺有红地毯的楼梯与黑色栏杆，采用背景略微虚化的近景拍摄。"
+      }
+    }
+  ]
+}
