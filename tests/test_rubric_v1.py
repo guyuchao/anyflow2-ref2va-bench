@@ -33,8 +33,9 @@ class RubricTests(unittest.TestCase):
         cfg = load_runtime({'protocol': RUBRIC_V1})
         self.assertEqual(cfg['judge_model'], 'gcp/google/gemini-4-argon')
         self.assertEqual(Ref2VABench(protocol=RUBRIC_V1).runtime['protocol'], RUBRIC_V1)
-        self.assertNotEqual(protocol_hash(), protocol_hash(RUBRIC_V1))
-        for config in ({'protocol': 'unknown'}, {'protocol': RUBRIC_V1, 'judge_model': PROTOCOL['judge_model']}):
+        self.assertEqual(protocol_hash(), protocol_hash(RUBRIC_V1))
+        self.assertEqual(load_runtime()['protocol'], RUBRIC_V1)
+        for config in ({'protocol': 'unknown'}, {'protocol': RUBRIC_V1, 'judge_model': 'another-model'}):
             with self.assertRaises(ValueError): load_runtime(config)
         for dim, spec in rubric.SPEC['dimensions'].items():
             original = spec['rubric'] + '\n\nCASE AND CHECKLIST\n{"fixture":true}'
@@ -42,6 +43,21 @@ class RubricTests(unittest.TestCase):
             self.assertTrue(text.startswith(spec['rubric']))
             self.assertTrue(text.endswith('{"fixture":true}'))
             with self.assertRaises(ValueError): rubric.prompt(dim, 'changed rubric\nCASE AND CHECKLIST\n{}')
+
+    def test_api_endpoint_must_be_configured_and_keys_stay_external(self):
+        with patch.dict(os.environ, {}, clear=True):
+            cfg=load_runtime()
+            self.assertIsNone(cfg['base_url'])
+            self.assertEqual(cfg['api_key_env'], 'OPENAI_API_KEY')
+            with patch.dict('sys.modules', {'openai':SimpleNamespace(OpenAI=Mock())}):
+                with self.assertRaisesRegex(ValueError, 'OPENAI_BASE_URL'):
+                    run_api('unused',cfg,[],{'protocol':get_protocol()})
+        with patch.dict(os.environ, {'OPENAI_BASE_URL':'https://example.invalid/v1'}):
+            self.assertEqual(load_runtime()['base_url'],'https://example.invalid/v1')
+            self.assertEqual(load_runtime({'base_url':'https://other.invalid/v1'})['base_url'],
+                             'https://other.invalid/v1')
+        with self.assertRaisesRegex(ValueError, 'Credentials'):
+            load_runtime({'custom_api_key':'do-not-store'})
 
     def test_all_categories_mapping_and_original_aggregation(self):
         for dim, spec in rubric.SPEC['dimensions'].items():
@@ -83,7 +99,7 @@ class RubricControllerTests(unittest.TestCase):
         record = dict(id=key, case_id=cid, caption='generation caption', instruction='will be canonicalized',
                       references=[dict(type='video', path=str(ref), label='<Video 1>', start_sec=1., end_sec=2.)],
                       video_path=video.name)
-        bench = Ref2VABench(protocol=RUBRIC_V1, devices=['cpu'], runtime=dict(reference_root=str(root), anchors_dir=str(root)))
+        bench = Ref2VABench(protocol=RUBRIC_V1, devices=['cpu'], runtime=dict(reference_root=str(root), anchors_dir=str(root), base_url='https://example.invalid/v1'))
         output = root/'evaluation'
         def prepare(b):
             with patch('anyflow_ref2va_bench.api.probe', return_value=dict(height=64,width=64,num_frames=24,fps=24.,has_audio=False)), \
@@ -126,7 +142,7 @@ class RubricControllerTests(unittest.TestCase):
             self.assertEqual(read_json(output/'rubric_answers.json')['cases'][0]['reference_windows'][0]['start_sec'],1.)
             self.assertTrue((output/'metrics_summary.csv').read_text().startswith('protocol,'))
             # Reusing a v1 output directory for the legacy protocol must fail.
-            legacy=Ref2VABench(runtime=dict(reference_root=str(root),anchors_dir=str(root)))
+            legacy=Ref2VABench(protocol=PROTOCOL['name'],runtime=dict(reference_root=str(root),anchors_dir=str(root)))
             with self.assertRaisesRegex(ValueError,'use a new evaluation directory'): prepare(legacy)
             # Changing a mapped score cannot be hidden by retaining the category.
             raw['result']['RF']['answers'][0]['score']=1

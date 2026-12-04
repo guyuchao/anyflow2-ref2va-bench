@@ -19,9 +19,8 @@ records the official VQ resource origins.
 
 The surrounding model-independent API, organized-dataset adapter, distributed
 controller, fingerprints and report wrapper are provided by this repository.
-The legacy API judge is Gemini 3.5 Flash through a user-configured endpoint. The explicit
-`anyflow2-rubric-v1` protocol uses Gemini 4 Argon. This chosen judge
-is explicitly recorded and is not a claim of matching the paper's API service.
+The API judge is Gemini 4 Argon through a user-configured endpoint. The default
+anyflow2-rubric-v1 protocol retains its original categorical RF/IR rubric and mapping.
 
 T-DINO retains the previous user's extension: DINOv2-base CLS cosine on sixteen
 matched frames against supplied teacher videos. It is auxiliary and does not

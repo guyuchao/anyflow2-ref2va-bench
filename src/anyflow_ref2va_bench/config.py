@@ -13,10 +13,10 @@ def load_runtime(runtime=None, cache_dir='experiments/pretrained_models', protoc
         cfg = dict(runtime)
     else:
         cfg = read_json(Path(runtime).expanduser()) if runtime else {}
-    forbidden = {'api_key', 'token', 'nvidia_api_key', 'hf_token'}
+    forbidden = {'api_key', 'token', 'hf_token'}
     if 'checklist_cache' in cfg:
         raise ValueError('checklist_cache is unsupported; official OmniVBench checklists are bundled')
-    if forbidden & {key.lower() for key in cfg}:
+    if any(key.lower() in forbidden or key.lower().endswith(('_api_key', '_token')) for key in cfg):
         raise ValueError('Credentials belong in the environment, not runtime JSON')
     weights = Path(cache_dir).expanduser().resolve() / 'omnivbench_ref2va'
     cfg.setdefault('weights_dir', str(weights))
@@ -69,6 +69,7 @@ def doctor(cfg, metrics='all'):
     if 'api' in metrics:
         checks['official_checklists'] = len(catalog()) == 813
         checks['api_key_present'] = bool(os.environ.get(cfg['api_key_env']))
+        checks['api_base_url'] = bool(cfg.get('base_url'))
     if 'api' in metrics:
         checks['official_reference_media'] = (Path(cfg['reference_root']) / 'task_assets').is_dir()
         checks['storyboard_anchors'] = (Path(cfg['anchors_dir']) / 'manifest.json').is_file()

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "anyflow2-ref2va-bench"
-version = "0.3.0"
+version = "0.3.1"
 description = "Standalone Ref2VA evaluation with Gemini and automatic VQ, using the official OmniVBench protocol and auxiliary T-DINO"
 requires-python = ">=3.10"
 dependencies = ["PyYAML>=6", "numpy>=1.24", "requests>=2.31"]

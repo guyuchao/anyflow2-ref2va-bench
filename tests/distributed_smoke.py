@@ -9,6 +9,7 @@ from anyflow_ref2va_bench import Ref2VABench
 from anyflow_ref2va_bench.io import file_hash, read_json, write_json
 from anyflow_ref2va_bench.upstream import case_for_record
 from test_bench import dimension_result, fixture_record
+from anyflow_ref2va_bench.protocol import PROTOCOL
 
 
 def main():
@@ -22,7 +23,7 @@ def main():
             (root/'teacher'/f'ovb_character__{i:03}.mp4').write_bytes(b'teacher')
     dist.barrier()
     records=[fixture_record(f'character/{i:03}',root/'ref.jpg') for i in (1,2)]
-    bench=Ref2VABench(runtime=dict(weights_dir=str(root),teacher_dir=str(root/'teacher'),ffprobe='mock'))
+    bench=Ref2VABench(protocol=PROTOCOL['name'],runtime=dict(weights_dir=str(root),teacher_dir=str(root/'teacher'),ffprobe='mock'))
     def task(output,metric,shard,nshards,device):
         manifest=read_json(output/'evaluation_manifest.json')
         for record in records[shard::nshards]:

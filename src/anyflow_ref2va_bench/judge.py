@@ -1,4 +1,4 @@
-"""Official RF/IR judging with a user-configured Gemini transport adapter."""
+"""Official RF/IR judging through a user-configured OpenAI-compatible endpoint."""
 import os
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -16,6 +16,8 @@ def run_api(run, cfg, records, manifest):
     protocol = get_protocol(cfg.get('protocol'))
     if manifest['protocol'] != protocol or cfg['judge_model'] != protocol['judge_model']:
         raise ValueError('Scoring protocol changed; use a new evaluation directory')
+    if not cfg.get('base_url'):
+        raise ValueError('Set OPENAI_BASE_URL or base_url in runtime JSON')
     if not os.environ.get(cfg['api_key_env']):
         raise ValueError(f'Set {cfg["api_key_env"]} in the environment')
     client = OpenAI(base_url=cfg['base_url'], api_key=os.environ[cfg['api_key_env']],

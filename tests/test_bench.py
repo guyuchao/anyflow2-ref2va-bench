@@ -42,7 +42,7 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual(sum(len(c['questions']) for c in cases.values()), 12172)
         self.assertEqual({c['family'] for c in cases.values()},
                          {'content', 'motion', 'style', 'structure', 'narrative', 'multi_content', 'cross_aspect'})
-        self.assertEqual(PROTOCOL['judge_model'], 'gcp/google/gemini-3.5-flash')
+        self.assertEqual(PROTOCOL['judge_model'], 'gcp/google/gemini-4-argon')
 
     def test_official_l2_weighting_with_unequal_criteria_and_questions(self):
         answers = [dict(dimension='RF', criterion=c, l2=g, scale=5, score=s, uncertainty='')
@@ -119,7 +119,7 @@ class ControllerTests(unittest.TestCase):
         for record in self.records:
             (self.samples/record['video_path']).symlink_to(self.video)
             (self.teacher/record['video_path']).symlink_to(self.video)
-        self.bench=Ref2VABench(runtime=dict(weights_dir=str(self.root),teacher_dir=str(self.teacher),ffprobe='mock'))
+        self.bench=Ref2VABench(protocol=PROTOCOL['name'],runtime=dict(weights_dir=str(self.root),teacher_dir=str(self.teacher),ffprobe='mock'))
         self.output=self.root/'evaluation'
 
     def prepare(self,metrics=METRICS):
@@ -213,7 +213,7 @@ class JudgeTests(unittest.TestCase):
         media=dict(reference_roles={},mode='nonaligned',timing_note='fixture',generated_frame_count=8,reference_frame_counts={},
                    media=[dict(label='Generated Video',sha256=file_hash(video))])
         manifest=dict(protocol=PROTOCOL,signature='fixture',model='fixture',files={record['id']:dict(path=str(video))})
-        cfg=dict(api_key_env='REF2VA_TEST_KEY',base_url='https://example.invalid',judge_model=PROTOCOL['judge_model'],api_timeout=300,api_workers=1,anchors_dir=str(root),reference_root=str(root))
+        cfg=dict(protocol=PROTOCOL['name'],api_key_env='REF2VA_TEST_KEY',base_url='https://example.invalid',judge_model=PROTOCOL['judge_model'],api_timeout=300,api_workers=1,anchors_dir=str(root),reference_root=str(root))
         with patch.dict(os.environ,{'REF2VA_TEST_KEY':'test-fixture'}), \
                 patch.dict('sys.modules',{'openai':SimpleNamespace(OpenAI=Mock(return_value=client))}), \
                 patch('anyflow_ref2va_bench.official.engine.rfir.run.prepare_evidence',return_value=([],media)), \
@@ -226,7 +226,7 @@ class JudgeTests(unittest.TestCase):
         calls,result=self.run_fixture()
         self.assertEqual(len(calls),2);self.assertEqual([v['dimension'] for _,v in calls],['RF','IR'])
         for kwargs,data in calls:
-            self.assertEqual(kwargs['model'],'gcp/google/gemini-3.5-flash')
+            self.assertEqual(kwargs['model'],'gcp/google/gemini-4-argon')
             self.assertEqual(kwargs['messages'][0]['content'],SYSTEM)
             self.assertEqual(kwargs['temperature'],0)
         self.assertEqual(set(result['result']),{'RF','IR'})

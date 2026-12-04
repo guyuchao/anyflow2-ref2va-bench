@@ -1,7 +1,7 @@
 # anyflow2-ref2va-bench
 
 Score existing Ref2VA videos with the **official OmniVBench evaluation implementation**,
-with versioned RF/IR judging and **T-DINO** as a separate metric. The legacy default uses Gemini 3.5 Flash; `anyflow2-rubric-v1` uses Gemini 4 Argon.
+with versioned RF/IR judging and **T-DINO** as a separate metric. Gemini 4 Argon is used throughout; `anyflow2-rubric-v1` is the default scoring protocol.
 
 ```python
 from anyflow_ref2va_bench import Ref2VABench
@@ -22,7 +22,9 @@ The organized index and per-case `metadata.json` interface remain supported.
 
 ## anyflow2-rubric-v1
 
-Select this protocol explicitly; omitting it retains `omnivbench-gemini35-tdino-v1`.
+This is the default protocol. It can also be selected explicitly. The optional
+`omnivbench-gemini4-tdino-v1` protocol retains numeric-answer judging with the same
+Gemini 4 model. Use a new output directory when changing protocols.
 
 ```python
 bench = Ref2VABench(
@@ -100,8 +102,8 @@ Package adaptations cover relative imports, resource locations and FFmpeg-compat
 for the display-frame fallback; frame selection and scoring functions are unchanged.
 
 - RF and IR use separate calls with the official system prompt, rubric, case notes and
-  reference-role annotations. The API transport uses a user-configured endpoint with
-  `gcp/google/gemini-3.5-flash`, temperature 0 and official retry token budgets.
+  reference-role annotations. The user-configured API endpoint runs
+  `gcp/google/gemini-4-argon` at temperature 0 with the selected protocol's retry token budgets.
 - Evidence follows official ordinary/aligned/storyboard/continuation modes. The original
   reference dataset and unchanged storyboard JPEG bundle are required for API scoring.
 - RF/IR aggregate question → criterion → L2 → case. The combined report uses each
@@ -165,12 +167,20 @@ bench = Ref2VABench(runtime={
     'vq_weights_dir': '/data/OmniVBench/evaluation/VQ/weights',
     'vq_upstream_dir': '/data/omnivbench-upstream',
     'physics_url': 'http://physics-server:8080',
+    'base_url': 'https://api.example.com/v1',
 })
 ```
 
 `reference_root` defaults to `datasets/OmniVBench`. `worker_python` and metric-specific
 `python` interpreters can be configured for isolated scoring environments. Credentials
 are read only from `OPENAI_API_KEY` (or the configured `api_key_env`), never JSON.
+Set `OPENAI_BASE_URL` or runtime `base_url` to an endpoint that serves
+`gcp/google/gemini-4-argon`; no service address is bundled.
+
+The optional `examples/recaption_h3.py` rewrite/review tool also uses Gemini 4
+Argon. It uses the native generateContent API: set `GEMINI_BASE_URL` to the
+versioned API root and `GEMINI_API_KEY` in the environment. These credentials
+are never written to its configuration or request records.
 
 ## CLI, stages and resume
 

@@ -13,7 +13,7 @@ import requests
 
 from anyflow_ref2va_bench.records import generation_samples, export_far_prompts, write_jsonl
 
-MODEL = 'gcp/google/gemini-3.5-flash'
+MODEL = 'gcp/google/gemini-4-argon'
 SECTIONS = ('subject_definitions', 'summary', 'retention_analysis', 'detailed_description',
             'overall_soundscape', 'non_diegetic_music')
 LABEL = re.compile(r'<(?:Picture|Video|Audio|Subject) \d+>')
@@ -139,7 +139,7 @@ def call(client, system, text, media, folder, name):
     started = time.monotonic()
     for retry in range(3):
         response = client.post(os.environ['GEMINI_BASE_URL'].rstrip('/') + '/models/' + MODEL + ':generateContent',
-            headers={'Authorization': 'Bearer ' + os.environ['OPENAI_API_KEY']}, json=body, timeout=300)
+            headers={'Authorization': 'Bearer ' + os.environ['GEMINI_API_KEY']}, json=body, timeout=300)
         if response.status_code not in (429, 500, 502, 503, 504) or retry == 2:
             break
         time.sleep(2 ** retry)
@@ -260,7 +260,8 @@ def main():
     args = parser.parse_args()
     if args.workers < 1 or (args.limit is not None and args.limit < 1):
         parser.error('workers and limit must be positive')
-    os.environ['OPENAI_API_KEY']  # Fail before touching output when the key is absent.
+    os.environ['GEMINI_API_KEY']  # Fail before touching output when credentials are absent.
+    os.environ['GEMINI_BASE_URL']
     guides = [args.guide_dir / f'VIDEO_PROMPT_WRITING_GUIDE_{kind}_en.md' for kind in ('base', 'ref')]
     template = Path(__file__).with_name('h3_recaption_prompt.md')
     system = '\n\n'.join(p.read_text() for p in guides) + '\n\n' + template.read_text()
@@ -276,7 +277,7 @@ def main():
     if not records:
         raise ValueError('Empty selection')
     args.output.mkdir(parents=True, exist_ok=True)
-    config = dict(model=MODEL, root=str(args.root.resolve()), source_sha256=sha(args.h3_source),
+    config = dict(model=MODEL, base_url=os.environ['GEMINI_BASE_URL'], root=str(args.root.resolve()), source_sha256=sha(args.h3_source),
                   guide_sha256={p.name: sha(p) for p in guides}, template_sha256=sha(template),
                   script_sha256=sha(__file__), video_mode=args.video_mode, media_cache=str(args.media_cache.resolve()))
     config_path = args.output / 'run_config.json'
